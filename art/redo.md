@@ -51,34 +51,31 @@ and the roster reviews in `art/ledger.jsonl`, October 18, 2026.
   stone or iron.
 - **The giant's recolour ramp** covers a small area, so the per-row colour barely shows (see family-g-cap above).
 
-## Batch 3: not approved, below the bar (17)
+## Batch 3: not approved, below the bar (13)
 
-Task 6.7 ran one capped revision per asset (October 23, 2026). Robert approved the 21 above the bar and sent these 24 here. The art redo wave 1 (November 20, 2026) approved 7 more (coins, gems, weapon, book, bolt, push, die lost); the 5 floor items and effects it left below the bar carry its notes. They are not exported, so the game draws their glyph until a redo is approved.
+Task 6.7 ran one capped revision per asset (October 23, 2026). Robert approved the 21 above the bar and sent these 24 here. The art redo wave 1 (November 20, 2026) approved 7 more (coins, gems, weapon, book, bolt, push, die lost); the 5 floor items and effects it left below the bar carry its notes. Wave 2 (November 21, 2026) approved 4 more (sign, sarcophagus, Spirit Totem, cursed); the 3 features and 5 status icons it left carry its notes, after one revision and one retry each. They are not exported, so the game draws their glyph until a redo is approved.
 
 | Asset | Final | Score | Proposed fix |
 | --- | --- | --- | --- |
-| feature-altar | base.v3 | 6 / 5.5 | issue: blind re-score 5.5 is under 6.5: Works: clean stone ramp, correct iso top-lit, outline and ground contact fine, offered state's candles add the only light. Biggest problem: reads as a squat stone cube/crate, not an altar - near-cubic two-tier block with no overhanging mensa slab, no recessed pedestal, the brown-red top/left-face patch reads as rust or a stain rather than an altar cloth; silhouette is a rounded hexagon blob. Next: widen and lower into a long slab (like the anchor) overhanging a narrower stepped plinth, make the cloth a clear draped runner with a hanging fold on the front face, make offerings small candles/bowl rather than square blocks. |
-| feature-sarcophagus | finish.v1 | 6.5 / 5 | base revision: taper the body (wider at head end, coffin profile), add a carved effigy/cross relief and banded plinth on the lid, and for open slide the lid diagonally off one end showing a dark interior cavity |
-| feature-rune | finish.v1 | 7 / 6 | base revision: redraw as an open angular rune (straight strokes, no creature-like body loop) inside a faint foreshortened circle, drop the outer outline for a carved inner-shadow edge (selective line), keep the glow core to 1-2 bright pixels |
-| feature-sign | finish.v2 | 7 / 5.5 | base revision: put the face on the mid wood steps with a darker grain line, cut the letters as 2 rows of 1 px dark strokes along the plane, thicken the rim to 2 px with corner nails |
-| feature-wall-rune | finish.v1 | 7.5 / 6 | base revision: cut the rune in (dark inner groove + 1px light lower lip, no full outer outline) so spent reads as an engraving on stone, give it a more angular multi-stroke rune shape, and keep the dormant glow to the groove core with a one-step accent halo |
-| feature-spirit-totem | finish.v1 | 7.5 / 5.5 | base revision: narrow the shaft to ~10-12px with wings only at the top, separate 2-3 faces with lit brow/nose planes and fewer dark interior lines, sit it on a wider stone plinth reading on the floor diamond's bottom 16 rows |
+| feature-altar | base.v6 | 6 / - | Wave 2: v6 (cloth runner, candles) still a crate at 1x; retry v7 went long and low and read as a bench (own 6). Reviewers disagree on proportion: try the anchor's height with a clearly recessed pedestal and an offering bowl. |
+| feature-rune | base.v5 | 6.5 / 5.5 | Wave 2: v5 lies flat (no longer a creature) but the zigzag reads as a crack and the dark ring vanishes; retry v6 (own 6) became a pressure plate with an arrow, because the line check (85% of edge pixels outline) forced a filled disc. Needs a carved look the line check allows. |
+| feature-wall-rune | base.v7 | 6.5 / 5.5 | Wave 2: v6 dagaz read as a bow tie, v7 fehu as a twig on a pole; both look pasted on, not carved, because the line check keeps the full outline. Same blocker as the floor rune. |
 | family-armour | base.v1 | 6 / 6 | Wave 1 (Nov 20): v3 front-on shirt (blind 5) and v4 1px checker (own 4.5, a speckled rock) both lost to v1. Keep v1's flat folded pose, smaller; mail as 2px ring clusters, not a 1px checker; sleeves, collar notch and hem |
 | family-clothing | base.v4 | 7 / 5.5 | Wave 1: still reads as a pillow or flat stone. Stacked fold layers with a darker band, a hood or collar flap at the gold clasp, highlight only on the lit rim |
 | family-ammunition | base.v2 | 7 / 6 | Wave 1: flat bundles v3/v4 (blind 5.5) read as sticks with the same pale ends. Distinct metal arrowheads at one end, splayed cloth or accent fletching at the other, 3-4 clean shafts with dark gaps, ends fanned like a sheaf |
 | family-quest-item | base.v2 | 7 / 6 | Wave 1: v3 read as a bottle, v4 as rubble (own 5). Big cloth planes (light top, mid side, dark under), one unbroken cord with a knot, a raised tied end or tag |
 | fx-miss | base.v4 | 6.5 / 6 | Wave 1: reads as snow or rock mounds. Needs warm dusty grey-brown and an open (not closed) outline; effects lack stone/dirt ramps and the line gate wants a dark outline, so this needs a direction decision first |
-| icon-poisoned | base.v2 | 5 / 6 | curve the fang (hooked tip, 1px narrower near the root) and colour the two drips in the brightest green/grass step so they read as venom, keep them separate from the tip by 1px |
-| icon-slowed | base.v2 | 6.5 / 6 | round the shell's corners (cut x3,y1 and x7,y5 to outline), lengthen the body forward and add a 1px eye-stalk pair above the head at x1,y0-1 |
-| icon-hasted | base.v2 | 5.5 / 5 | draw an L-shaped boot (3px shaft up the left, toe pointing right along the bottom row) in the leather ramp and attach a smaller 2-3 feather wing to the heel/back of the shaft |
-| icon-asleep | base.v1 | 4.5 / 6 | cut it to a downward-curving lid arc (top half only, open below), make the lash line a single curved dark row with 3 ticks, and lift the top edge to the highlight step so the lid shape leads |
-| icon-held | base.v2 | 6 / 5.5 | draw a U-shaped shackle (rounded 1px-thick bar over an open cuff) with one short chain link hanging off it, round the ring corners and give the metal one highlight pixel on the upper left |
-| icon-cursed | base.v1 | 7 / 5.5 | round the ring's corners, end both arcs cleanly at a 1-2px diagonal gap at upper right with the outline closing each end, and drop the outline around the empty gap |
+| icon-poisoned | base.v3 | 6 / - | Wave 2: the curved fang reads, but the palette has no saturated green, so the venom is grey-teal (v3) or pale olive (v4, own 5.5). Needs a venom green step for icons (a direction change). |
+| icon-slowed | base.v3 | 6.5 / 5 | Wave 2: v3 reads as a boot or tag (tall grey body, slash spiral); retry v4 made the shell boxy (own 5.5). v2 is still the best snail. |
+| icon-hasted | base.v3 | 6.5 / 5.5 | Wave 2: the L boot reads, the wing reads as speed lines; retry v4 lost the L (own 6). Feathers need more room than 9 x 9 gives with the outline. |
+| icon-asleep | base.v4 | 6.5 / 6 | Wave 2: v4 (lid arc plus a z) is the first to read as sleep; the z's dark plate is heavy. Closest to the bar: shrink the z, widen the lid, three lashes. |
+| icon-held | base.v4 | 5.5 / - | Wave 2: v3 read as a ring on a stem, v4 as a chair or padlock; the line check leaves no room for an open cuff at 9 x 9. |
 
 Open lineup notes from batch 3:
 
 - **Coins:** Robert chose gold on October 24, 2026. `art/direction.json` now has a `gold` ramp for props (the gold material maps to it), so the redo draws the coins in `gold`, not the metal or accent ramp.
-- **fx-hit and icon-blessed** (both approved) are four-point stars. Redraw icon-blessed as a disc with eight rays.
+- **fx-hit and icon-blessed:** done in wave 2 (November 21, 2026): icon-blessed is now a sun with eight rays (base.v4, blind 6.5).
+- **The outline check and small art:** the line check needs 85% of edge pixels in the outline colour. Carved runes and 9 x 9 icons can't meet it and still read; a per-kind exception would need Robert's approval.
 
 ## Batch 4: approved below the bar (16)
 
@@ -105,8 +102,8 @@ The common complaint: boxy bodies, thin or small for a boss, facings that differ
 | boss-varn-ironmouth | base.v5 | 6 | Thick legs and a hulking torso; a bigger head and iron jaw |
 | boss-qorra-of-the-lake | base.v2 | 6 | A thick neck and a large coil in idle and walk, as strong as the attack pose |
 
-## Lineup notes only (7)
+## Lineup notes only (6)
 
 Above the bar, but redrawn in the same pass for the lineup notes above: class-illusionist, class-warlock,
-class-necromancer, npc-hermit (the casters), npc-bandit (looks hostile), family-c-cap (stone or iron golem, not a mech)
-and icon-blessed (a disc with eight rays, apart from fx-hit).
+class-necromancer, npc-hermit (the casters), npc-bandit (looks hostile), family-c-cap (stone or iron golem, not a mech).
+icon-blessed was redrawn and approved in wave 2.

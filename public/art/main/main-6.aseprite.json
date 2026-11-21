@@ -31063,6 +31063,94 @@
         "h": 40
       },
       "duration": 125
+    },
+    {
+      "filename": "feature-sign/left/s/0",
+      "frame": {
+        "x": 1419,
+        "y": 492,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
+    },
+    {
+      "filename": "feature-sign/right/s/0",
+      "frame": {
+        "x": 1419,
+        "y": 533,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
+    },
+    {
+      "filename": "feature-sign/cap/s/0",
+      "frame": {
+        "x": 1419,
+        "y": 574,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
+    },
+    {
+      "filename": "feature-spirit-totem/idle/s/0",
+      "frame": {
+        "x": 1419,
+        "y": 615,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
     }
   ],
   "meta": {
@@ -33750,6 +33838,30 @@
         "name": "feature-weapon-rack/looted/s",
         "from": 1411,
         "to": 1411,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-sign/left/s",
+        "from": 1412,
+        "to": 1412,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-sign/right/s",
+        "from": 1413,
+        "to": 1413,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-sign/cap/s",
+        "from": 1414,
+        "to": 1414,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-spirit-totem/idle/s",
+        "from": 1415,
+        "to": 1415,
         "direction": "forward"
       }
     ]
