@@ -100,8 +100,8 @@
         "v2",
         "v3"
       ],
-      "version": "finish.v2",
-      "sourceHash": "f52c56d3290869e9",
+      "version": "finish.v5",
+      "sourceHash": "513b5ff06e4ae88b",
       "tile": 32,
       "normals": true
     },
@@ -387,8 +387,8 @@
       "variants": [
         "base"
       ],
-      "version": "finish.v2",
-      "sourceHash": "9cbca0708770beb5",
+      "version": "finish.v3",
+      "sourceHash": "62d617ea1e8608ae",
       "tile": 32,
       "normals": true
     },
@@ -430,8 +430,8 @@
       "variants": [
         "base"
       ],
-      "version": "finish.v2",
-      "sourceHash": "4e756a0f7bf2f899",
+      "version": "base.v5",
+      "sourceHash": "9a29c2c072bcdc0d",
       "tile": 32,
       "normals": true
     },
@@ -493,7 +493,7 @@
         ],
         [
           1,
-          99,
+          165,
           2017,
           32,
           16,
@@ -506,8 +506,8 @@
       "variants": [
         "base"
       ],
-      "version": "finish.v1",
-      "sourceHash": "8748391d51ccca8e",
+      "version": "base.v7",
+      "sourceHash": "c6f081a0bc990b59",
       "tile": 32
     },
     "terrain-water-deep": {
@@ -535,24 +535,13 @@
       "frames": [
         [
           1,
-          165,
-          2017,
-          32,
-          16,
-          0,
-          "idle",
-          0,
-          0
-        ],
-        [
-          1,
           198,
           2017,
           32,
           16,
           0,
           "idle",
-          1,
+          0,
           0
         ],
         [
@@ -563,12 +552,23 @@
           16,
           0,
           "idle",
-          2,
+          1,
           0
         ],
         [
           1,
           264,
+          2017,
+          32,
+          16,
+          0,
+          "idle",
+          2,
+          0
+        ],
+        [
+          1,
+          297,
           2017,
           32,
           16,
@@ -581,8 +581,8 @@
       "variants": [
         "base"
       ],
-      "version": "finish.v2",
-      "sourceHash": "a68eb09e358ddc44",
+      "version": "finish.v3",
+      "sourceHash": "228f8be733df8148",
       "tile": 32,
       "normals": true
     },
@@ -611,24 +611,13 @@
       "frames": [
         [
           1,
-          297,
-          2017,
-          32,
-          16,
-          0,
-          "idle",
-          0,
-          0
-        ],
-        [
-          1,
           330,
           2017,
           32,
           16,
           0,
           "idle",
-          1,
+          0,
           0
         ],
         [
@@ -639,12 +628,23 @@
           16,
           0,
           "idle",
+          1,
+          0
+        ],
+        [
+          1,
+          396,
+          2017,
+          32,
+          16,
+          0,
+          "idle",
           2,
           0
         ],
         [
           1,
-          330,
+          363,
           2017,
           32,
           16,
@@ -733,8 +733,8 @@
       "variants": [
         "base"
       ],
-      "version": "finish.v2",
-      "sourceHash": "f43fbc9ae0360ef9",
+      "version": "base.v8",
+      "sourceHash": "98748d9da998352e",
       "normals": true
     },
     "terrain-debris": {
@@ -799,8 +799,8 @@
         "v1",
         "v2"
       ],
-      "version": "finish.v2",
-      "sourceHash": "bd6272f19e1b7f4a",
+      "version": "finish.v3",
+      "sourceHash": "13b76eca05c7138a",
       "normals": true
     },
     "class-warrior": {

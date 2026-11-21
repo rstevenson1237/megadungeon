@@ -157,7 +157,7 @@
     {
       "filename": "terrain-water-shallow/idle/s/3",
       "frame": {
-        "x": 99,
+        "x": 165,
         "y": 2017,
         "w": 32,
         "h": 16
@@ -179,7 +179,7 @@
     {
       "filename": "terrain-water-deep/idle/s/0",
       "frame": {
-        "x": 165,
+        "x": 198,
         "y": 2017,
         "w": 32,
         "h": 16
@@ -201,7 +201,7 @@
     {
       "filename": "terrain-water-deep/idle/s/1",
       "frame": {
-        "x": 198,
+        "x": 231,
         "y": 2017,
         "w": 32,
         "h": 16
@@ -223,7 +223,7 @@
     {
       "filename": "terrain-water-deep/idle/s/2",
       "frame": {
-        "x": 231,
+        "x": 264,
         "y": 2017,
         "w": 32,
         "h": 16
@@ -245,7 +245,7 @@
     {
       "filename": "terrain-water-deep/idle/s/3",
       "frame": {
-        "x": 264,
+        "x": 297,
         "y": 2017,
         "w": 32,
         "h": 16
@@ -267,7 +267,7 @@
     {
       "filename": "terrain-lava/idle/s/0",
       "frame": {
-        "x": 297,
+        "x": 330,
         "y": 2017,
         "w": 32,
         "h": 16
@@ -289,7 +289,7 @@
     {
       "filename": "terrain-lava/idle/s/1",
       "frame": {
-        "x": 330,
+        "x": 363,
         "y": 2017,
         "w": 32,
         "h": 16
@@ -311,7 +311,7 @@
     {
       "filename": "terrain-lava/idle/s/2",
       "frame": {
-        "x": 363,
+        "x": 396,
         "y": 2017,
         "w": 32,
         "h": 16
@@ -333,7 +333,7 @@
     {
       "filename": "terrain-lava/idle/s/3",
       "frame": {
-        "x": 330,
+        "x": 363,
         "y": 2017,
         "w": 32,
         "h": 16

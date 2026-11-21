@@ -9,17 +9,16 @@ asset contracts only grow.
 Scores are own / blind, out of 10; the bar (`review.approveMin`) is 6.5 on the blind score. Source: `artgen status`
 and the roster reviews in `art/ledger.jsonl`, October 18, 2026.
 
-## Below the bar (28)
+## Below the bar (21)
+
+The art redo wave 3 (November 21, 2026) took the 7 terrain rows: Robert approved the new teleporter (base.v8, 7 / 6.5),
+stairs down (base.v5, 7 / 6.5) and shallow water (base.v7, 6.5 / 6), and kept the shipped floor, stairs up, deep water
+and rubble, so none of the terrain is on this list any more.
 
 | Asset | What it is | Final | Score | Proposed fix |
 | --- | --- | --- | --- | --- |
-| terrain-water-shallow | shallow water | finish.v1 | 6 / 4.5 | Start again from `artgen texture water`; lighter, clearer ripples so it reads apart from deep water |
 | family-l | lizards and lizardmen | finish.v1 | 5 / 4.5 | Redraw on the quadruped rig: splayed legs and a long tail that separate from the body |
-| terrain-water-deep | deep water | finish.v2 | 6.5 / 5 | Start again from `artgen texture water`, darker and calmer than shallow |
-| terrain-teleporter | teleporter ring | finish.v2 | 6.5 / 5 | Lower the two back stones to the 0.1 m brief so it reads as a ring on the floor, not an altar |
 | family-k | kobolds | finish.v2 | 5.5 / 5 | Thicken the body and push the snout and tail so it holds up at 1x |
-| terrain-stairs-down | stairs down | finish.v2 | 6 / 5.5 | Ship the best version (base.v3 scored 7) or redraw with a darker, clearer opening |
-| terrain-debris | rubble | finish.v2 | 6.5 / 5.5 | Add dirt clumps between the stones now that props have the dirt ramp; tone down the white highlights |
 | class-thief | thief | finish.v1 | 6.5 / 5.5 | Darken the torso to cloth or leather so it no longer reads as bare skin |
 | family-g-cap | giants | finish.v2 | 6.5 / 5.5 | Grim, not villager: armour or hides, and the colour token (not skin) as the main body colour |
 | family-i-cap | insect swarms | finish.v2 | 6.5 / 5.5 | Redraw on the flyer rig: a loose cloud of wings over a ground shadow |
@@ -29,8 +28,6 @@ and the roster reviews in `art/ledger.jsonl`, October 18, 2026.
 | family-e | eels | finish.v2 | 5.5 / 5.5 | Redraw on the serpent rig with a fin and gape; check contrast on dark floors in the scene view |
 | family-f | fungus horrors | finish.v1 | 6 / 5.5 | A clear mushroom cap and stalk silhouette, not a small humanoid |
 | family-r | rats | finish.v2 | 5 / 5.5 | Redraw on the quadruped rig: ears, snout and a thin tail apart from the lizard |
-| terrain-floor | floor | finish.v2 | 7 / 6 | Keep unless the in-game screenshot shows banding; the blind miss is small |
-| terrain-stairs-up | stairs up | finish.v2 | 7 / 6 | Keep, or ship the best version |
 | class-priest | priest | finish.v1 | 6.5 / 6 | A flowing robe with a tapered hem; the straight striped box breaks the robe rule |
 | class-sorcerer | sorcerer | finish.v1 | 7 / 6 | Its own silhouette among the casters (see the caster note below); smaller, dimmer glow |
 | class-beastmaster | beastmaster | finish.v2 | 6.5 / 6 | Drop the horned helm (the barbarian's); a bigger bird or a beast at heel that reads at 1x |
