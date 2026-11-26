@@ -9,17 +9,18 @@ asset contracts only grow.
 Scores are own / blind, out of 10; the bar (`review.approveMin`) is 6.5 on the blind score. Source: `artgen status`
 and the roster reviews in `art/ledger.jsonl`, October 18, 2026.
 
-## Below the bar (21)
+## Below the bar (18)
 
 The art redo wave 3 (November 21, 2026) took the 7 terrain rows: Robert approved the new teleporter (base.v8, 7 / 6.5),
 stairs down (base.v5, 7 / 6.5) and shallow water (base.v7, 6.5 / 6), and kept the shipped floor, stairs up, deep water
-and rubble, so none of the terrain is on this list any more.
+and rubble, so none of the terrain is on this list any more. Wave 4 (November 26, 2026) took the thief and
+beastmaster (approved, 6 / 6.5 and 6.5 / 6.5) and the sorcerer (Robert kept the shipped one after the bareheaded
+redraw missed the blind check twice); the priest and trader wait for Robert's answer on their new outlines.
 
 | Asset | What it is | Final | Score | Proposed fix |
 | --- | --- | --- | --- | --- |
 | family-l | lizards and lizardmen | finish.v1 | 5 / 4.5 | Redraw on the quadruped rig: splayed legs and a long tail that separate from the body |
 | family-k | kobolds | finish.v2 | 5.5 / 5 | Thicken the body and push the snout and tail so it holds up at 1x |
-| class-thief | thief | finish.v1 | 6.5 / 5.5 | Darken the torso to cloth or leather so it no longer reads as bare skin |
 | family-g-cap | giants | finish.v2 | 6.5 / 5.5 | Grim, not villager: armour or hides, and the colour token (not skin) as the main body colour |
 | family-i-cap | insect swarms | finish.v2 | 6.5 / 5.5 | Redraw on the flyer rig: a loose cloud of wings over a ground shadow |
 | family-t-cap | trolls | finish.v2 | 6.5 / 5.5 | Lankier than the ogre: longer arms, stooped, a thinner trunk |
@@ -29,8 +30,6 @@ and rubble, so none of the terrain is on this list any more.
 | family-f | fungus horrors | finish.v1 | 6 / 5.5 | A clear mushroom cap and stalk silhouette, not a small humanoid |
 | family-r | rats | finish.v2 | 5 / 5.5 | Redraw on the quadruped rig: ears, snout and a thin tail apart from the lizard |
 | class-priest | priest | finish.v1 | 6.5 / 6 | A flowing robe with a tapered hem; the straight striped box breaks the robe rule |
-| class-sorcerer | sorcerer | finish.v1 | 7 / 6 | Its own silhouette among the casters (see the caster note below); smaller, dimmer glow |
-| class-beastmaster | beastmaster | finish.v2 | 6.5 / 6 | Drop the horned helm (the barbarian's); a bigger bird or a beast at heel that reads at 1x |
 | family-d-cap | dragons | finish.v1 | 5 / 6 | Redraw on the large rig at the full 4 m: a clear neck, head and wings, taller than the hydra |
 | family-h-cap | hydras | finish.v2 | 5.5 / 6 | Redraw on the large rig with separate necks |
 | family-v-cap | vampires | finish.v1 | 6 / 6 | A tall cloaked figure; shrink the wings and make the colour token the main body colour |
@@ -41,9 +40,9 @@ and rubble, so none of the terrain is on this list any more.
 
 ## Lineup notes on assets above the bar
 
-- **The casters look alike:** illusionist, sorcerer, warlock (and necromancer and hermit) share a hooded robe and a
-  glowing hand. Give each its own headgear or held item, and let only one carry a bright glow.
-- **The bandit** doesn't read as hostile next to the other people.
+- **The casters look alike:** done in wave 4 for the illusionist (brimmed hat, half mask, split cape, mirror),
+  necromancer (deep cowl, skull staff) and hermit (bent old man, beard, stick); the sorcerer keeps its red robe and
+  orb as the one glowing caster; the warlock waits on its new outline.
 - **The golem** (family-c-cap) reads as a mech; with the metal and stone ramps now allowed for creatures, redraw it in
   stone or iron.
 - **The giant's recolour ramp** covers a small area, so the per-row colour barely shows (see family-g-cap above).
@@ -99,8 +98,9 @@ The common complaint: boxy bodies, thin or small for a boss, facings that differ
 | boss-varn-ironmouth | base.v5 | 6 | Thick legs and a hulking torso; a bigger head and iron jaw |
 | boss-qorra-of-the-lake | base.v2 | 6 | A thick neck and a large coil in idle and walk, as strong as the attack pose |
 
-## Lineup notes only (6)
+## Lineup notes only (2)
 
-Above the bar, but redrawn in the same pass for the lineup notes above: class-illusionist, class-warlock,
-class-necromancer, npc-hermit (the casters), npc-bandit (looks hostile), family-c-cap (stone or iron golem, not a mech).
+Above the bar, but redrawn in the same pass for the lineup notes above: class-warlock (the casters, waiting on its new
+outline) and family-c-cap (stone or iron golem, not a mech). Wave 4 approved the illusionist, necromancer, hermit and
+bandit (masked, blade raised).
 icon-blessed was redrawn and approved in wave 2.
