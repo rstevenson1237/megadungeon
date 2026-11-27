@@ -9,40 +9,31 @@ asset contracts only grow.
 Scores are own / blind, out of 10; the bar (`review.approveMin`) is 6.5 on the blind score. Source: `artgen status`
 and the roster reviews in `art/ledger.jsonl`, October 18, 2026.
 
-## Below the bar (18)
+## Below the bar (9)
 
 The art redo wave 3 (November 21, 2026) took the 7 terrain rows: Robert approved the new teleporter (base.v8, 7 / 6.5),
 stairs down (base.v5, 7 / 6.5) and shallow water (base.v7, 6.5 / 6), and kept the shipped floor, stairs up, deep water
 and rubble, so none of the terrain is on this list any more. Wave 4 (November 26, 2026) took the thief and
 beastmaster (approved, 6 / 6.5 and 6.5 / 6.5) and the sorcerer (Robert kept the shipped one after the bareheaded
-redraw missed the blind check twice); the priest and trader wait for Robert's answer on their new outlines.
+redraw missed the blind check twice); Robert approved the new priest and trader (and warlock), but artgen cannot record it until its shape-gate bug is fixed (image_tools issue #68), so they stay here for now. Wave 5 (November 27, 2026) took the nine small families: Robert approved the new lizard (6 / 6.5), rat (6.5 / 7), bat (5.5 / 6.5), eel (5.5 / 6.5), fungus horror (6.5 / 6.5), kobold (5 / 5.5) and insect swarm (6 / 6), and kept the shipped wolf and bear after their redraws only tied them on the blind check.
 
 | Asset | What it is | Final | Score | Proposed fix |
 | --- | --- | --- | --- | --- |
-| family-l | lizards and lizardmen | finish.v1 | 5 / 4.5 | Redraw on the quadruped rig: splayed legs and a long tail that separate from the body |
-| family-k | kobolds | finish.v2 | 5.5 / 5 | Thicken the body and push the snout and tail so it holds up at 1x |
 | family-g-cap | giants | finish.v2 | 6.5 / 5.5 | Grim, not villager: armour or hides, and the colour token (not skin) as the main body colour |
-| family-i-cap | insect swarms | finish.v2 | 6.5 / 5.5 | Redraw on the flyer rig: a loose cloud of wings over a ground shadow |
 | family-t-cap | trolls | finish.v2 | 6.5 / 5.5 | Lankier than the ogre: longer arms, stooped, a thinner trunk |
 | family-w-cap | wraiths | finish.v1 | 6.5 / 5.5 | Ragged trailing hem and a clear hooded head; check it in the scene view against dark floors |
-| family-b | bats | finish.v1 | 5.5 / 5.5 | Redraw on the flyer rig with a wider wingspan and ears |
-| family-e | eels | finish.v2 | 5.5 / 5.5 | Redraw on the serpent rig with a fin and gape; check contrast on dark floors in the scene view |
-| family-f | fungus horrors | finish.v1 | 6 / 5.5 | A clear mushroom cap and stalk silhouette, not a small humanoid |
-| family-r | rats | finish.v2 | 5 / 5.5 | Redraw on the quadruped rig: ears, snout and a thin tail apart from the lizard |
 | class-priest | priest | finish.v1 | 6.5 / 6 | A flowing robe with a tapered hem; the straight striped box breaks the robe rule |
 | family-d-cap | dragons | finish.v1 | 5 / 6 | Redraw on the large rig at the full 4 m: a clear neck, head and wings, taller than the hydra |
 | family-h-cap | hydras | finish.v2 | 5.5 / 6 | Redraw on the large rig with separate necks |
 | family-v-cap | vampires | finish.v1 | 6 / 6 | A tall cloaked figure; shrink the wings and make the colour token the main body colour |
-| family-y-cap | bears | finish.v2 | 6 / 6 | Redraw on the quadruped rig at its 1.6 m: a shoulder hump, head, snout and ears |
 | family-o | orcs | finish.v2 | 6.5 / 6 | A clear upright warrior silhouette with a weapon; lose the winged or big-eared look |
-| family-q | wolves and hounds | finish.v2 | 5.5 / 6 | Redraw on the quadruped rig with the head and legs raised, apart from the lizard |
 | npc-trader | trader | finish.v1 | 6 / 6 | A pack or laden frame on the back so the role reads at 1x |
 
 ## Lineup notes on assets above the bar
 
 - **The casters look alike:** done in wave 4 for the illusionist (brimmed hat, half mask, split cape, mirror),
   necromancer (deep cowl, skull staff) and hermit (bent old man, beard, stick); the sorcerer keeps its red robe and
-  orb as the one glowing caster; the warlock waits on its new outline.
+  orb as the one glowing caster; the new warlock is approved but waits on the artgen fix (image_tools #68).
 - **The golem** (family-c-cap) reads as a mech; with the metal and stone ramps now allowed for creatures, redraw it in
   stone or iron.
 - **The giant's recolour ramp** covers a small area, so the per-row colour barely shows (see family-g-cap above).
@@ -100,7 +91,7 @@ The common complaint: boxy bodies, thin or small for a boss, facings that differ
 
 ## Lineup notes only (2)
 
-Above the bar, but redrawn in the same pass for the lineup notes above: class-warlock (the casters, waiting on its new
-outline) and family-c-cap (stone or iron golem, not a mech). Wave 4 approved the illusionist, necromancer, hermit and
+Above the bar, but redrawn in the same pass for the lineup notes above: class-warlock (the casters, approved, waiting on the artgen
+fix) and family-c-cap (stone or iron golem, not a mech). Wave 4 approved the illusionist, necromancer, hermit and
 bandit (masked, blade raised).
 icon-blessed was redrawn and approved in wave 2.
