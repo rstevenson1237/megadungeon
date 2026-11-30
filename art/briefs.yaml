@@ -952,7 +952,7 @@
         - 60
   notes: "glyph A: aberrations: eye tyrants and mind horrors (mind reaver, star-eater, sea of eyes, mind tyrant, ancient
     horror, world-eater, void sovereign, The Ninefold Eye, …). Recoloured per row by its colour token, which stays the
-    dominant hue"
+    dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-c-cap
   kind: creature
   batch: 2
@@ -988,7 +988,8 @@
         - 120
         - 60
   notes: "glyph C: golems and constructs (stone golem, iron sentinel, iron colossus, adamant guardian, iron titan, molten
-    colossus, void colossus, final guardian, …). Recoloured per row by its colour token, which stays the dominant hue"
+    colossus, void colossus, final guardian, …). Recoloured per row by its colour token, which stays the dominant hue.
+    Uses no gold (the gold ramp is for bosses)"
 - id: family-d-cap
   kind: creature
   batch: 2
@@ -1025,7 +1026,8 @@
         - 120
         - 60
   notes: "glyph D: drakes and dragons (cave drake, wyvern, rust drake, cave dragon, bone dragon, shadow dragon, lava
-    drake, ancient dragon, …). Recoloured per row by its colour token, which stays the dominant hue"
+    drake, ancient dragon, …). Recoloured per row by its colour token, which stays the dominant hue. Uses no gold (the
+    gold ramp is for bosses)"
 - id: family-e-cap
   kind: creature
   batch: 2
@@ -1061,7 +1063,7 @@
         - 120
         - 60
   notes: "glyph E: elementals (flame guardian, crystal elemental, The Crystal Warden). Recoloured per row by its colour
-    token, which stays the dominant hue"
+    token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-f-cap
   kind: creature
   batch: 2
@@ -1097,7 +1099,7 @@
         - 120
         - 60
   notes: "glyph F: stalkers (cave stalker, void stalker). Recoloured per row by its colour token, which stays the dominant
-    hue"
+    hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-g-cap
   kind: creature
   batch: 2
@@ -1133,7 +1135,8 @@
         - 120
         - 60
   notes: "glyph G: giants and titans (gargoyle, hill giant, stone giant, frost giant, fire giant, storm giant, granite
-    titan, grave titan, …). Recoloured per row by its colour token, which stays the dominant hue"
+    titan, grave titan, …). Recoloured per row by its colour token, which stays the dominant hue. Uses no gold (the gold
+    ramp is for bosses)"
 - id: family-h-cap
   kind: creature
   batch: 2
@@ -1170,7 +1173,7 @@
         - 120
         - 60
   notes: "glyph H: many-headed beasts (chimera, hydra, Old Mawkin). Recoloured per row by its colour token, which stays
-    the dominant hue"
+    the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-i-cap
   kind: creature
   batch: 2
@@ -1205,7 +1208,8 @@
         - 40
         - 120
         - 60
-  notes: "glyph I: insect swarms (giant wasp swarm). Recoloured per row by its colour token, which stays the dominant hue"
+  notes: "glyph I: insect swarms (giant wasp swarm). Recoloured per row by its colour token, which stays the dominant hue.
+    Uses no gold (the gold ramp is for bosses)"
 - id: family-k-cap
   kind: creature
   batch: 2
@@ -1242,7 +1246,7 @@
         - 60
   notes: "glyph K: death knights and dread lords (death knight, dread knight, death lord, reaper, dread emperor, death
     incarnate, The Tallow King, The Drowned Duke, …). Recoloured per row by its colour token, which stays the dominant
-    hue"
+    hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-l-cap
   kind: creature
   batch: 2
@@ -1277,7 +1281,7 @@
         - 120
         - 60
   notes: "glyph L: liches (lich acolyte, lich, arch lich, elder lich, eternal lich, Sovereign Aurelian). Recoloured per
-    row by its colour token, which stays the dominant hue"
+    row by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-m-cap
   kind: creature
   batch: 2
@@ -1311,7 +1315,8 @@
         - 40
         - 120
         - 60
-  notes: "glyph M: mummies (mummy, The Hollow Abbot). Recoloured per row by its colour token, which stays the dominant hue"
+  notes: "glyph M: mummies (mummy, The Hollow Abbot). Recoloured per row by its colour token, which stays the dominant
+    hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-o-cap
   kind: creature
   batch: 2
@@ -1347,7 +1352,7 @@
         - 120
         - 60
   notes: "glyph O: ogres (ogre, ogre mage, Grask the Pale, Kharn the Unbowed). Recoloured per row by its colour token,
-    which stays the dominant hue"
+    which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-p-cap
   kind: creature
   batch: 2
@@ -1383,7 +1388,8 @@
         - 120
         - 60
   notes: "glyph P: fiends and demon lords (pit fiend, fire lord, demon prince, archdevil, hellfire lord, lord of ashes,
-    Azhul Emberheart, Nethys the Forgotten). Recoloured per row by its colour token, which stays the dominant hue"
+    Azhul Emberheart, Nethys the Forgotten). Recoloured per row by its colour token, which stays the dominant hue. Uses
+    no gold (the gold ramp is for bosses)"
 - id: family-s-cap
   kind: creature
   batch: 2
@@ -1419,7 +1425,7 @@
         - 120
         - 60
   notes: "glyph S: snakes, serpents and spiders (sewer snake, giant spider, lake serpent, Qorra of the Lake). Recoloured
-    per row by its colour token, which stays the dominant hue"
+    per row by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-t-cap
   kind: creature
   batch: 2
@@ -1455,7 +1461,7 @@
         - 120
         - 60
   notes: "glyph T: trolls (troll, cave troll, war troll, ancient troll). Recoloured per row by its colour token, which
-    stays the dominant hue"
+    stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-v-cap
   kind: creature
   batch: 2
@@ -1490,7 +1496,7 @@
         - 120
         - 60
   notes: "glyph V: vampires (vampire spawn, vampire, elder vampire, Lord Vael of the Deep). Recoloured per row by its
-    colour token, which stays the dominant hue"
+    colour token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-w-cap
   kind: creature
   batch: 2
@@ -1526,7 +1532,8 @@
         - 120
         - 60
   notes: "glyph W: wraiths and shades (shade, wight, wraith, mirror shade, shadow assassin, banshee, spirit lord, flame
-    wraith, …). Recoloured per row by its colour token, which stays the dominant hue"
+    wraith, …). Recoloured per row by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for
+    bosses)"
 - id: family-y-cap
   kind: creature
   batch: 2
@@ -1561,7 +1568,8 @@
         - 40
         - 120
         - 60
-  notes: "glyph Y: bears (cave bear). Recoloured per row by its colour token, which stays the dominant hue"
+  notes: "glyph Y: bears (cave bear). Recoloured per row by its colour token, which stays the dominant hue. Uses no gold
+    (the gold ramp is for bosses)"
 - id: family-a
   kind: creature
   batch: 2
@@ -1596,7 +1604,7 @@
         - 120
         - 60
   notes: "glyph a: giant insects and scorpions (giant roach, giant scorpion). Recoloured per row by its colour token,
-    which stays the dominant hue"
+    which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-b
   kind: creature
   batch: 2
@@ -1631,7 +1639,8 @@
         - 40
         - 120
         - 60
-  notes: "glyph b: cave bats (cave bat). Recoloured per row by its colour token, which stays the dominant hue"
+  notes: "glyph b: cave bats (cave bat). Recoloured per row by its colour token, which stays the dominant hue. Uses no
+    gold (the gold ramp is for bosses)"
 - id: family-c
   kind: creature
   batch: 2
@@ -1667,7 +1676,7 @@
         - 120
         - 60
   notes: "glyph c: giant centipedes and crayfish (giant centipede, giant crayfish). Recoloured per row by its colour
-    token, which stays the dominant hue"
+    token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-e
   kind: creature
   batch: 2
@@ -1704,7 +1713,7 @@
         - 60
   notes: "glyph e: eels and deep things of the water (pit eel, sewer lurker, giant eel, lake horror, abyssal eel, tide
     lord, horror of the deep, abyssal leviathan, …). Recoloured per row by its colour token, which stays the dominant
-    hue"
+    hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-f
   kind: creature
   batch: 2
@@ -1739,7 +1748,8 @@
         - 120
         - 60
   notes: "glyph f: fungus horrors and spore beasts (fungus horror, spore mother, mushroom lord, spore tyrant, The Spore
-    Queen). Recoloured per row by its colour token, which stays the dominant hue"
+    Queen). Recoloured per row by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for
+    bosses)"
 - id: family-g
   kind: creature
   batch: 2
@@ -1774,7 +1784,7 @@
         - 120
         - 60
   notes: "glyph g: goblins with slings, bows and war-chants (goblin slinger, goblin archer, goblin warchanter). Recoloured
-    per row by its colour token, which stays the dominant hue"
+    per row by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-h
   kind: creature
   batch: 2
@@ -1810,7 +1820,7 @@
         - 60
   notes: "glyph h: men and dwarves: acolytes, priests, mages, crossbowmen (hobgoblin, dark acolyte, dwarf crossbowman,
     dark mage, dark priest, dwarven ironclad, mind weaver, archmage, …). Recoloured per row by its colour token, which
-    stays the dominant hue"
+    stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-j
   kind: creature
   batch: 2
@@ -1845,7 +1855,8 @@
         - 40
         - 120
         - 60
-  notes: "glyph j: gelatinous cubes (gelatinous cube). Recoloured per row by its colour token, which stays the dominant hue"
+  notes: "glyph j: gelatinous cubes (gelatinous cube). Recoloured per row by its colour token, which stays the dominant
+    hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-k
   kind: creature
   batch: 2
@@ -1880,7 +1891,7 @@
         - 120
         - 60
   notes: "glyph k: kobolds (kobold scrapper, kobold shaman). Recoloured per row by its colour token, which stays the
-    dominant hue"
+    dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-l
   kind: creature
   batch: 2
@@ -1916,7 +1927,7 @@
         - 120
         - 60
   notes: "glyph l: lizards, frogs and lizardmen (cave lizard, bog frog, lizardman spearman, basilisk). Recoloured per row
-    by its colour token, which stays the dominant hue"
+    by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-n
   kind: creature
   batch: 2
@@ -1952,7 +1963,8 @@
         - 40
         - 120
         - 60
-  notes: "glyph n: bone nagas (bone naga). Recoloured per row by its colour token, which stays the dominant hue"
+  notes: "glyph n: bone nagas (bone naga). Recoloured per row by its colour token, which stays the dominant hue. Uses no
+    gold (the gold ramp is for bosses)"
 - id: family-o
   kind: creature
   batch: 2
@@ -1987,7 +1999,7 @@
         - 120
         - 60
   notes: "glyph o: orcs (orc raider, orc archer, orc warlord). Recoloured per row by its colour token, which stays the
-    dominant hue"
+    dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-q
   kind: creature
   batch: 2
@@ -2023,7 +2035,7 @@
         - 120
         - 60
   notes: "glyph q: wolves, boars and hounds (wolf, dire boar, wild boar herd, chaos hound pack, nightmare). Recoloured per
-    row by its colour token, which stays the dominant hue"
+    row by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-r
   kind: creature
   batch: 2
@@ -2059,7 +2071,7 @@
         - 120
         - 60
   notes: "glyph r: rats (cave rat, plague rat swarm, grave rat). Recoloured per row by its colour token, which stays the
-    dominant hue"
+    dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-s
   kind: creature
   batch: 2
@@ -2094,7 +2106,8 @@
         - 120
         - 60
   notes: "glyph s: skeletons (crypt skeleton, bone archer, bone wolf pack, bone colossus, bone sovereign, The Bone
-    Regent). Recoloured per row by its colour token, which stays the dominant hue"
+    Regent). Recoloured per row by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for
+    bosses)"
 - id: family-w
   kind: creature
   batch: 2
@@ -2130,7 +2143,7 @@
         - 120
         - 60
   notes: "glyph w: worms, leeches and crawlers (mud crawler, giant leech, carrion crawler, magma worm). Recoloured per row
-    by its colour token, which stays the dominant hue"
+    by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: family-z
   kind: creature
   batch: 2
@@ -2165,7 +2178,7 @@
         - 120
         - 60
   notes: "glyph z: ghouls and zombies (ghoul, rot zombie). Recoloured per row by its colour token, which stays the
-    dominant hue"
+    dominant hue. Uses no gold (the gold ramp is for bosses)"
 - id: npc-rival
   kind: character
   batch: 2
