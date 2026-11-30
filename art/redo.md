@@ -9,34 +9,28 @@ asset contracts only grow.
 Scores are own / blind, out of 10; the bar (`review.approveMin`) is 6.5 on the blind score. Source: `artgen status`
 and the roster reviews in `art/ledger.jsonl`, October 18, 2026.
 
-## Below the bar (9)
+## Below the bar (0)
 
 The art redo wave 3 (November 21, 2026) took the 7 terrain rows: Robert approved the new teleporter (base.v8, 7 / 6.5),
 stairs down (base.v5, 7 / 6.5) and shallow water (base.v7, 6.5 / 6), and kept the shipped floor, stairs up, deep water
 and rubble, so none of the terrain is on this list any more. Wave 4 (November 26, 2026) took the thief and
 beastmaster (approved, 6 / 6.5 and 6.5 / 6.5) and the sorcerer (Robert kept the shipped one after the bareheaded
-redraw missed the blind check twice); Robert approved the new priest and trader (and warlock), but artgen cannot record it until its shape-gate bug is fixed (image_tools issue #68), so they stay here for now. Wave 5 (November 27, 2026) took the nine small families: Robert approved the new lizard (6 / 6.5), rat (6.5 / 7), bat (5.5 / 6.5), eel (5.5 / 6.5), fungus horror (6.5 / 6.5), kobold (5 / 5.5) and insect swarm (6 / 6), and kept the shipped wolf and bear after their redraws only tied them on the blind check.
-
-| Asset | What it is | Final | Score | Proposed fix |
-| --- | --- | --- | --- | --- |
-| family-g-cap | giants | finish.v2 | 6.5 / 5.5 | Grim, not villager: armour or hides, and the colour token (not skin) as the main body colour |
-| family-t-cap | trolls | finish.v2 | 6.5 / 5.5 | Lankier than the ogre: longer arms, stooped, a thinner trunk |
-| family-w-cap | wraiths | finish.v1 | 6.5 / 5.5 | Ragged trailing hem and a clear hooded head; check it in the scene view against dark floors |
-| class-priest | priest | finish.v1 | 6.5 / 6 | A flowing robe with a tapered hem; the straight striped box breaks the robe rule |
-| family-d-cap | dragons | finish.v1 | 5 / 6 | Redraw on the large rig at the full 4 m: a clear neck, head and wings, taller than the hydra |
-| family-h-cap | hydras | finish.v2 | 5.5 / 6 | Redraw on the large rig with separate necks |
-| family-v-cap | vampires | finish.v1 | 6 / 6 | A tall cloaked figure; shrink the wings and make the colour token the main body colour |
-| family-o | orcs | finish.v2 | 6.5 / 6 | A clear upright warrior silhouette with a weapon; lose the winged or big-eared look |
-| npc-trader | trader | finish.v1 | 6 / 6 | A pack or laden frame on the back so the role reads at 1x |
+redraw missed the blind check twice), and Robert approved the new priest (6.5 / 6.5), warlock (7 / 6.5) and trader
+(6.5 / 6). artgen's shape gate (image_tools issue #68) held those three back until November 30, 2026, when Robert
+approved the outline the gate was waiting on, and they shipped. Wave 5 (November 27, 2026) took the nine small families: Robert approved the new lizard (6 / 6.5), rat (6.5 / 7), bat (5.5 / 6.5), eel (5.5 / 6.5), fungus horror (6.5 / 6.5), kobold (5 / 5.5) and insect swarm (6 / 6), and kept the shipped wolf and bear after their redraws only tied them on the blind check.
+Wave 6 (November 30, 2026) took the eight large families: Robert approved the new giant (6.5 / 6.5), troll (6 / 6.5),
+vampire (6.5 / 6.5), hydra (6.5 / 6.5), golem (6 / 6.5), dragon (6.5 / 6.5), orc (6.5 / 6.5) and wraith (6.5 / 6). The
+wraith is still under the bar: both reviewers find it small, and its brief height (2 m) caps it at 36 px; a larger
+brief height (about 2.7 m) would let it grow.
 
 ## Lineup notes on assets above the bar
 
 - **The casters look alike:** done in wave 4 for the illusionist (brimmed hat, half mask, split cape, mirror),
   necromancer (deep cowl, skull staff) and hermit (bent old man, beard, stick); the sorcerer keeps its red robe and
-  orb as the one glowing caster; the new warlock is approved but waits on the artgen fix (image_tools #68).
+  orb as the one glowing caster; the new warlock (horned hood) shipped on November 30, 2026.
 - **The golem** (family-c-cap) reads as a mech; with the metal and stone ramps now allowed for creatures, redraw it in
-  stone or iron.
-- **The giant's recolour ramp** covers a small area, so the per-row colour barely shows (see family-g-cap above).
+  stone or iron. Done in wave 6 (stone, glowing eye slits).
+- **The giant's recolour ramp** covers a small area, so the per-row colour barely shows. Wave 6 made the hides and jerkin the leather recolour ramp.
 
 ## Batch 3: not approved, below the bar (13)
 
@@ -89,9 +83,9 @@ The common complaint: boxy bodies, thin or small for a boss, facings that differ
 | boss-varn-ironmouth | base.v5 | 6 | Thick legs and a hulking torso; a bigger head and iron jaw |
 | boss-qorra-of-the-lake | base.v2 | 6 | A thick neck and a large coil in idle and walk, as strong as the attack pose |
 
-## Lineup notes only (2)
+## Lineup notes only (0)
 
-Above the bar, but redrawn in the same pass for the lineup notes above: class-warlock (the casters, approved, waiting on the artgen
-fix) and family-c-cap (stone or iron golem, not a mech). Wave 4 approved the illusionist, necromancer, hermit and
+Above the bar, but redrawn in the same pass for the lineup notes above: class-warlock (the casters, shipped November 30,
+2026) and family-c-cap (stone golem, not a mech, approved in wave 6). Wave 4 approved the illusionist, necromancer, hermit and
 bandit (masked, blade raised).
 icon-blessed was redrawn and approved in wave 2.
