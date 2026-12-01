@@ -58,22 +58,21 @@ Open lineup notes from batch 3:
 - **fx-hit and icon-blessed:** done in wave 2 (November 21, 2026): icon-blessed is now a sun with eight rays (base.v4, blind 6.5).
 - **The outline check and small art:** the line check needs 85% of edge pixels in the outline colour. Carved runes and 9 x 9 icons can't meet it and still read; a per-kind exception would need Robert's approval.
 
-## Batch 4: approved below the bar (16)
+## Batch 4: approved below the bar (9)
 
 Robert approved all 44 task 6.9 assets on November 18, 2026. These 16 carried a blind score under 6.5 in their approval
 warnings (`art/ledger.jsonl`). Robert asked on November 20, 2026 to work through the whole list, so they are added here.
 The common complaint: boxy bodies, thin or small for a boss, facings that differ little.
 
+Wave 7 (December 1, 2026) redrew the first eight: Robert approved the new Drowned Duke (base.v9, 6.5 / 6.5), Tallow King
+(base.v7, 6.5 / 6.5), Grask (base.v7, 7 / 6.5), Hexmother Yarrow (base.v7, 7 / 7), Azhul (base.v5, 6.5 / 6.5), Hrolf
+(base.v5, 6.5 / 6.5) and Morrigan Dusk (base.v7, 6.5 / 6.5), and kept the shipped Eshkal after both redraws missed the
+blind check. The reviewers' remaining notes on the seven: tube-like arms and legs, and Morrigan's staff touches the
+frame edge in two attack frames.
+
 | Asset | Final | Blind | Proposed fix |
 | --- | --- | --- | --- |
-| boss-the-drowned-duke | base.v5 | 5 | Read as drowned: a bloated, weed-hung body, split legs, a coat that drips; drop the grey pillar legs |
-| boss-the-tallow-king | base.v4 | 5.5 | Keep the candle crown; a melting, sagging body that is taller than wide |
-| boss-morrigan-dusk | base.v3 | 5.5 | Open the mantle so the arms show; make the four facings differ; a second ramp beside the teal |
-| boss-azhul-emberheart | base.v2 | 6 | Simplify the wing and arm masses; distinct facings; clearly bigger than its family |
-| boss-eshkal-the-unmaker | base.v2 | 6 | Something that unmakes: a broken or dissolving outline, not a generic red dragon |
-| boss-grask-the-pale | base.v4 | 6 | Rounder head and limbs; bone-pale skin, not salmon |
-| boss-hexmother-yarrow | base.v3 | 6 | Bulk her up to boss size: a wide hat and robe, a big staff, a bright accent |
-| boss-hrolf-the-hammerlord | base.v2 | 6 | Break the boxy body and the cloak slab; bigger, with more contrast |
+| boss-eshkal-the-unmaker | base.v6 (= v2) | 6 | Wave 7 missed twice (v4 6.5 / 5.5, v5 6 / 5.5): front and back read as a horned frog, wings as bare struts or straw; needs membrane wings, a wedge head on a neck, one joined body mass, and something that unmakes |
 | boss-old-mawkin | base.v5 | 6 | Jointed, splayed legs on the quadruped rig |
 | boss-sister-gloam | base.v4 | 6 | A flowing robe with a tapered, ragged hem |
 | boss-the-gilded-wyrm | base.v3 | 6 | Gold scales and horns in the gold ramp (Spec 01b, art redo clarification); a bigger footprint |

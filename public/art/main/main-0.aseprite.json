@@ -3083,7 +3083,7 @@
     {
       "filename": "boss-morrigan-dusk/walk/w/3",
       "frame": {
-        "x": 387,
+        "x": 129,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3105,7 +3105,7 @@
     {
       "filename": "boss-morrigan-dusk/walk/n/0",
       "frame": {
-        "x": 516,
+        "x": 387,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3127,7 +3127,7 @@
     {
       "filename": "boss-morrigan-dusk/walk/n/1",
       "frame": {
-        "x": 645,
+        "x": 516,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3149,7 +3149,7 @@
     {
       "filename": "boss-morrigan-dusk/walk/n/2",
       "frame": {
-        "x": 774,
+        "x": 645,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3171,7 +3171,7 @@
     {
       "filename": "boss-morrigan-dusk/walk/n/3",
       "frame": {
-        "x": 903,
+        "x": 516,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3193,7 +3193,7 @@
     {
       "filename": "boss-morrigan-dusk/walk/e/0",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3215,7 +3215,7 @@
     {
       "filename": "boss-morrigan-dusk/walk/e/1",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3237,7 +3237,7 @@
     {
       "filename": "boss-morrigan-dusk/walk/e/2",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3259,7 +3259,7 @@
     {
       "filename": "boss-morrigan-dusk/walk/e/3",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3281,7 +3281,7 @@
     {
       "filename": "boss-morrigan-dusk/attack/s/0",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3303,7 +3303,7 @@
     {
       "filename": "boss-morrigan-dusk/attack/s/1",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3325,7 +3325,7 @@
     {
       "filename": "boss-morrigan-dusk/attack/s/2",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3347,7 +3347,7 @@
     {
       "filename": "boss-morrigan-dusk/attack/s/3",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3369,8 +3369,8 @@
     {
       "filename": "boss-morrigan-dusk/attack/w/0",
       "frame": {
-        "x": 129,
-        "y": 161,
+        "x": 1677,
+        "y": 0,
         "w": 128,
         "h": 160
       },
@@ -3391,8 +3391,8 @@
     {
       "filename": "boss-morrigan-dusk/attack/w/1",
       "frame": {
-        "x": 129,
-        "y": 322,
+        "x": 1806,
+        "y": 0,
         "w": 128,
         "h": 160
       },
@@ -3414,7 +3414,7 @@
       "filename": "boss-morrigan-dusk/attack/w/2",
       "frame": {
         "x": 129,
-        "y": 483,
+        "y": 161,
         "w": 128,
         "h": 160
       },
@@ -3436,7 +3436,7 @@
       "filename": "boss-morrigan-dusk/attack/w/3",
       "frame": {
         "x": 129,
-        "y": 644,
+        "y": 322,
         "w": 128,
         "h": 160
       },
@@ -3458,7 +3458,7 @@
       "filename": "boss-morrigan-dusk/attack/n/0",
       "frame": {
         "x": 129,
-        "y": 805,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -3480,7 +3480,7 @@
       "filename": "boss-morrigan-dusk/attack/n/1",
       "frame": {
         "x": 129,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -3502,7 +3502,7 @@
       "filename": "boss-morrigan-dusk/attack/n/2",
       "frame": {
         "x": 129,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -3524,7 +3524,7 @@
       "filename": "boss-morrigan-dusk/attack/n/3",
       "frame": {
         "x": 129,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -3546,7 +3546,7 @@
       "filename": "boss-morrigan-dusk/attack/e/0",
       "frame": {
         "x": 129,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -3568,7 +3568,7 @@
       "filename": "boss-morrigan-dusk/attack/e/1",
       "frame": {
         "x": 129,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -3590,7 +3590,7 @@
       "filename": "boss-morrigan-dusk/attack/e/2",
       "frame": {
         "x": 129,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -3611,8 +3611,8 @@
     {
       "filename": "boss-morrigan-dusk/attack/e/3",
       "frame": {
-        "x": 258,
-        "y": 161,
+        "x": 129,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -3633,8 +3633,8 @@
     {
       "filename": "boss-the-hungering-dark/idle/s/0",
       "frame": {
-        "x": 387,
-        "y": 161,
+        "x": 129,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -3655,7 +3655,7 @@
     {
       "filename": "boss-the-hungering-dark/idle/s/1",
       "frame": {
-        "x": 516,
+        "x": 258,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3677,7 +3677,7 @@
     {
       "filename": "boss-the-hungering-dark/idle/w/0",
       "frame": {
-        "x": 645,
+        "x": 387,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3699,7 +3699,7 @@
     {
       "filename": "boss-the-hungering-dark/idle/w/1",
       "frame": {
-        "x": 774,
+        "x": 516,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3721,7 +3721,7 @@
     {
       "filename": "boss-the-hungering-dark/idle/n/0",
       "frame": {
-        "x": 903,
+        "x": 645,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3743,7 +3743,7 @@
     {
       "filename": "boss-the-hungering-dark/idle/n/1",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3765,7 +3765,7 @@
     {
       "filename": "boss-the-hungering-dark/idle/e/0",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3787,7 +3787,7 @@
     {
       "filename": "boss-the-hungering-dark/idle/e/1",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3809,7 +3809,7 @@
     {
       "filename": "boss-the-hungering-dark/walk/s/0",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3831,7 +3831,7 @@
     {
       "filename": "boss-the-hungering-dark/walk/s/1",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3853,7 +3853,7 @@
     {
       "filename": "boss-the-hungering-dark/walk/s/2",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3875,7 +3875,7 @@
     {
       "filename": "boss-the-hungering-dark/walk/s/3",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 161,
         "w": 128,
         "h": 160
@@ -3897,8 +3897,8 @@
     {
       "filename": "boss-the-hungering-dark/walk/w/0",
       "frame": {
-        "x": 258,
-        "y": 322,
+        "x": 1677,
+        "y": 161,
         "w": 128,
         "h": 160
       },
@@ -3919,8 +3919,8 @@
     {
       "filename": "boss-the-hungering-dark/walk/w/1",
       "frame": {
-        "x": 258,
-        "y": 483,
+        "x": 1806,
+        "y": 161,
         "w": 128,
         "h": 160
       },
@@ -3942,7 +3942,7 @@
       "filename": "boss-the-hungering-dark/walk/w/2",
       "frame": {
         "x": 258,
-        "y": 644,
+        "y": 322,
         "w": 128,
         "h": 160
       },
@@ -3964,7 +3964,7 @@
       "filename": "boss-the-hungering-dark/walk/w/3",
       "frame": {
         "x": 258,
-        "y": 805,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -3986,7 +3986,7 @@
       "filename": "boss-the-hungering-dark/walk/n/0",
       "frame": {
         "x": 258,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -4008,7 +4008,7 @@
       "filename": "boss-the-hungering-dark/walk/n/1",
       "frame": {
         "x": 258,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -4030,7 +4030,7 @@
       "filename": "boss-the-hungering-dark/walk/n/2",
       "frame": {
         "x": 258,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -4052,7 +4052,7 @@
       "filename": "boss-the-hungering-dark/walk/n/3",
       "frame": {
         "x": 258,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -4074,7 +4074,7 @@
       "filename": "boss-the-hungering-dark/walk/e/0",
       "frame": {
         "x": 258,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -4096,7 +4096,7 @@
       "filename": "boss-the-hungering-dark/walk/e/1",
       "frame": {
         "x": 258,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -4117,8 +4117,8 @@
     {
       "filename": "boss-the-hungering-dark/walk/e/2",
       "frame": {
-        "x": 387,
-        "y": 322,
+        "x": 258,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -4139,8 +4139,8 @@
     {
       "filename": "boss-the-hungering-dark/walk/e/3",
       "frame": {
-        "x": 516,
-        "y": 322,
+        "x": 258,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -4161,7 +4161,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/s/0",
       "frame": {
-        "x": 645,
+        "x": 387,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4183,7 +4183,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/s/1",
       "frame": {
-        "x": 774,
+        "x": 516,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4205,7 +4205,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/s/2",
       "frame": {
-        "x": 903,
+        "x": 645,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4227,7 +4227,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/s/3",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4249,7 +4249,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/w/0",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4271,7 +4271,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/w/1",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4293,7 +4293,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/w/2",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4315,7 +4315,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/w/3",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4337,7 +4337,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/n/0",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4359,7 +4359,7 @@
     {
       "filename": "boss-the-hungering-dark/attack/n/1",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4381,8 +4381,8 @@
     {
       "filename": "boss-the-hungering-dark/attack/n/2",
       "frame": {
-        "x": 387,
-        "y": 483,
+        "x": 1677,
+        "y": 322,
         "w": 128,
         "h": 160
       },
@@ -4403,8 +4403,8 @@
     {
       "filename": "boss-the-hungering-dark/attack/n/3",
       "frame": {
-        "x": 387,
-        "y": 644,
+        "x": 1806,
+        "y": 322,
         "w": 128,
         "h": 160
       },
@@ -4426,7 +4426,7 @@
       "filename": "boss-the-hungering-dark/attack/e/0",
       "frame": {
         "x": 387,
-        "y": 805,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -4448,7 +4448,7 @@
       "filename": "boss-the-hungering-dark/attack/e/1",
       "frame": {
         "x": 387,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -4470,7 +4470,7 @@
       "filename": "boss-the-hungering-dark/attack/e/2",
       "frame": {
         "x": 387,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -4492,7 +4492,7 @@
       "filename": "boss-the-hungering-dark/attack/e/3",
       "frame": {
         "x": 387,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -4514,7 +4514,7 @@
       "filename": "boss-sovereign-aurelian/idle/s/0",
       "frame": {
         "x": 387,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -4536,7 +4536,7 @@
       "filename": "boss-sovereign-aurelian/idle/s/1",
       "frame": {
         "x": 387,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -4558,7 +4558,7 @@
       "filename": "boss-sovereign-aurelian/idle/w/0",
       "frame": {
         "x": 387,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -4579,8 +4579,8 @@
     {
       "filename": "boss-sovereign-aurelian/idle/w/1",
       "frame": {
-        "x": 516,
-        "y": 483,
+        "x": 387,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -4601,8 +4601,8 @@
     {
       "filename": "boss-sovereign-aurelian/idle/n/0",
       "frame": {
-        "x": 516,
-        "y": 644,
+        "x": 387,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -4624,7 +4624,7 @@
       "filename": "boss-sovereign-aurelian/idle/n/1",
       "frame": {
         "x": 516,
-        "y": 805,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -4646,7 +4646,7 @@
       "filename": "boss-sovereign-aurelian/idle/e/0",
       "frame": {
         "x": 516,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -4668,7 +4668,7 @@
       "filename": "boss-sovereign-aurelian/idle/e/1",
       "frame": {
         "x": 516,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -4690,7 +4690,7 @@
       "filename": "boss-sovereign-aurelian/walk/s/0",
       "frame": {
         "x": 516,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -4712,7 +4712,7 @@
       "filename": "boss-sovereign-aurelian/walk/s/1",
       "frame": {
         "x": 516,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -4734,7 +4734,7 @@
       "filename": "boss-sovereign-aurelian/walk/s/2",
       "frame": {
         "x": 516,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -4756,7 +4756,7 @@
       "filename": "boss-sovereign-aurelian/walk/s/3",
       "frame": {
         "x": 516,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -4777,8 +4777,8 @@
     {
       "filename": "boss-sovereign-aurelian/walk/w/0",
       "frame": {
-        "x": 645,
-        "y": 483,
+        "x": 516,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -4799,8 +4799,8 @@
     {
       "filename": "boss-sovereign-aurelian/walk/w/1",
       "frame": {
-        "x": 774,
-        "y": 483,
+        "x": 516,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -4821,7 +4821,7 @@
     {
       "filename": "boss-sovereign-aurelian/walk/w/2",
       "frame": {
-        "x": 903,
+        "x": 645,
         "y": 483,
         "w": 128,
         "h": 160
@@ -4843,7 +4843,7 @@
     {
       "filename": "boss-sovereign-aurelian/walk/w/3",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 483,
         "w": 128,
         "h": 160
@@ -4865,7 +4865,7 @@
     {
       "filename": "boss-sovereign-aurelian/walk/n/0",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 483,
         "w": 128,
         "h": 160
@@ -4887,7 +4887,7 @@
     {
       "filename": "boss-sovereign-aurelian/walk/n/1",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 483,
         "w": 128,
         "h": 160
@@ -4909,7 +4909,7 @@
     {
       "filename": "boss-sovereign-aurelian/walk/n/2",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 483,
         "w": 128,
         "h": 160
@@ -4931,7 +4931,7 @@
     {
       "filename": "boss-sovereign-aurelian/walk/n/3",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 483,
         "w": 128,
         "h": 160
@@ -4953,7 +4953,7 @@
     {
       "filename": "boss-sovereign-aurelian/walk/e/0",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 483,
         "w": 128,
         "h": 160
@@ -4975,7 +4975,7 @@
     {
       "filename": "boss-sovereign-aurelian/walk/e/1",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 483,
         "w": 128,
         "h": 160
@@ -4997,8 +4997,8 @@
     {
       "filename": "boss-sovereign-aurelian/walk/e/2",
       "frame": {
-        "x": 645,
-        "y": 644,
+        "x": 1677,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -5019,8 +5019,8 @@
     {
       "filename": "boss-sovereign-aurelian/walk/e/3",
       "frame": {
-        "x": 645,
-        "y": 805,
+        "x": 1806,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -5042,7 +5042,7 @@
       "filename": "boss-sovereign-aurelian/attack/s/0",
       "frame": {
         "x": 645,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -5064,7 +5064,7 @@
       "filename": "boss-sovereign-aurelian/attack/s/1",
       "frame": {
         "x": 645,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -5086,7 +5086,7 @@
       "filename": "boss-sovereign-aurelian/attack/s/2",
       "frame": {
         "x": 645,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -5108,7 +5108,7 @@
       "filename": "boss-sovereign-aurelian/attack/s/3",
       "frame": {
         "x": 645,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -5130,7 +5130,7 @@
       "filename": "boss-sovereign-aurelian/attack/w/0",
       "frame": {
         "x": 645,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -5152,7 +5152,7 @@
       "filename": "boss-sovereign-aurelian/attack/w/1",
       "frame": {
         "x": 645,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -5173,8 +5173,8 @@
     {
       "filename": "boss-sovereign-aurelian/attack/w/2",
       "frame": {
-        "x": 774,
-        "y": 644,
+        "x": 645,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -5195,8 +5195,8 @@
     {
       "filename": "boss-sovereign-aurelian/attack/w/3",
       "frame": {
-        "x": 903,
-        "y": 644,
+        "x": 645,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -5217,7 +5217,7 @@
     {
       "filename": "boss-sovereign-aurelian/attack/n/0",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 644,
         "w": 128,
         "h": 160
@@ -5239,7 +5239,7 @@
     {
       "filename": "boss-sovereign-aurelian/attack/n/1",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 644,
         "w": 128,
         "h": 160
@@ -5261,7 +5261,7 @@
     {
       "filename": "boss-sovereign-aurelian/attack/n/2",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 644,
         "w": 128,
         "h": 160
@@ -5283,7 +5283,7 @@
     {
       "filename": "boss-sovereign-aurelian/attack/n/3",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 644,
         "w": 128,
         "h": 160
@@ -5305,7 +5305,7 @@
     {
       "filename": "boss-sovereign-aurelian/attack/e/0",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 644,
         "w": 128,
         "h": 160
@@ -5327,7 +5327,7 @@
     {
       "filename": "boss-sovereign-aurelian/attack/e/1",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 644,
         "w": 128,
         "h": 160
@@ -5349,7 +5349,7 @@
     {
       "filename": "boss-sovereign-aurelian/attack/e/2",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 644,
         "w": 128,
         "h": 160
@@ -5371,8 +5371,8 @@
     {
       "filename": "boss-sovereign-aurelian/attack/e/3",
       "frame": {
-        "x": 774,
-        "y": 805,
+        "x": 1677,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -5393,8 +5393,8 @@
     {
       "filename": "boss-nethys-the-forgotten/idle/s/0",
       "frame": {
-        "x": 774,
-        "y": 966,
+        "x": 1806,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -5416,7 +5416,7 @@
       "filename": "boss-nethys-the-forgotten/idle/s/1",
       "frame": {
         "x": 774,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -5438,7 +5438,7 @@
       "filename": "boss-nethys-the-forgotten/idle/w/0",
       "frame": {
         "x": 774,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -5460,7 +5460,7 @@
       "filename": "boss-nethys-the-forgotten/idle/w/1",
       "frame": {
         "x": 774,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -5482,7 +5482,7 @@
       "filename": "boss-nethys-the-forgotten/idle/n/0",
       "frame": {
         "x": 774,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -5504,7 +5504,7 @@
       "filename": "boss-nethys-the-forgotten/idle/n/1",
       "frame": {
         "x": 774,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -5525,8 +5525,8 @@
     {
       "filename": "boss-nethys-the-forgotten/idle/e/0",
       "frame": {
-        "x": 903,
-        "y": 805,
+        "x": 774,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -5547,8 +5547,8 @@
     {
       "filename": "boss-nethys-the-forgotten/idle/e/1",
       "frame": {
-        "x": 1032,
-        "y": 805,
+        "x": 774,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -5569,7 +5569,7 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/s/0",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 805,
         "w": 128,
         "h": 160
@@ -5591,7 +5591,7 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/s/1",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 805,
         "w": 128,
         "h": 160
@@ -5613,7 +5613,7 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/s/2",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 805,
         "w": 128,
         "h": 160
@@ -5635,7 +5635,7 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/s/3",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 805,
         "w": 128,
         "h": 160
@@ -5657,7 +5657,7 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/w/0",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 805,
         "w": 128,
         "h": 160
@@ -5679,7 +5679,7 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/w/1",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 805,
         "w": 128,
         "h": 160
@@ -5701,8 +5701,8 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/w/2",
       "frame": {
-        "x": 903,
-        "y": 966,
+        "x": 1677,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -5723,8 +5723,8 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/w/3",
       "frame": {
-        "x": 903,
-        "y": 1127,
+        "x": 1806,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -5746,7 +5746,7 @@
       "filename": "boss-nethys-the-forgotten/walk/n/0",
       "frame": {
         "x": 903,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -5768,7 +5768,7 @@
       "filename": "boss-nethys-the-forgotten/walk/n/1",
       "frame": {
         "x": 903,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -5790,7 +5790,7 @@
       "filename": "boss-nethys-the-forgotten/walk/n/2",
       "frame": {
         "x": 903,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -5812,7 +5812,7 @@
       "filename": "boss-nethys-the-forgotten/walk/n/3",
       "frame": {
         "x": 903,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -5833,8 +5833,8 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/e/0",
       "frame": {
-        "x": 1032,
-        "y": 966,
+        "x": 903,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -5855,8 +5855,8 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/e/1",
       "frame": {
-        "x": 1161,
-        "y": 966,
+        "x": 903,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -5877,7 +5877,7 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/e/2",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 966,
         "w": 128,
         "h": 160
@@ -5899,7 +5899,7 @@
     {
       "filename": "boss-nethys-the-forgotten/walk/e/3",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 966,
         "w": 128,
         "h": 160
@@ -5921,7 +5921,7 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/s/0",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 966,
         "w": 128,
         "h": 160
@@ -5943,7 +5943,7 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/s/1",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 966,
         "w": 128,
         "h": 160
@@ -5965,7 +5965,7 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/s/2",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 966,
         "w": 128,
         "h": 160
@@ -5987,8 +5987,8 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/s/3",
       "frame": {
-        "x": 1032,
-        "y": 1127,
+        "x": 1677,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -6009,8 +6009,8 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/w/0",
       "frame": {
-        "x": 1032,
-        "y": 1288,
+        "x": 1806,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -6032,7 +6032,7 @@
       "filename": "boss-nethys-the-forgotten/attack/w/1",
       "frame": {
         "x": 1032,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -6054,7 +6054,7 @@
       "filename": "boss-nethys-the-forgotten/attack/w/2",
       "frame": {
         "x": 1032,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -6076,7 +6076,7 @@
       "filename": "boss-nethys-the-forgotten/attack/w/3",
       "frame": {
         "x": 1032,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -6097,8 +6097,8 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/n/0",
       "frame": {
-        "x": 1161,
-        "y": 1127,
+        "x": 1032,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -6119,8 +6119,8 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/n/1",
       "frame": {
-        "x": 1161,
-        "y": 1288,
+        "x": 1032,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -6142,7 +6142,7 @@
       "filename": "boss-nethys-the-forgotten/attack/n/2",
       "frame": {
         "x": 1161,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -6164,7 +6164,7 @@
       "filename": "boss-nethys-the-forgotten/attack/n/3",
       "frame": {
         "x": 1161,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -6186,7 +6186,7 @@
       "filename": "boss-nethys-the-forgotten/attack/e/0",
       "frame": {
         "x": 1161,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -6207,8 +6207,8 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/e/1",
       "frame": {
-        "x": 1290,
-        "y": 1127,
+        "x": 1161,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -6229,8 +6229,8 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/e/2",
       "frame": {
-        "x": 1419,
-        "y": 1127,
+        "x": 1161,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -6251,7 +6251,7 @@
     {
       "filename": "boss-nethys-the-forgotten/attack/e/3",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 1127,
         "w": 128,
         "h": 160
@@ -6273,7 +6273,7 @@
     {
       "filename": "boss-the-magma-sovereign/idle/s/0",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 1127,
         "w": 128,
         "h": 160
@@ -6295,7 +6295,7 @@
     {
       "filename": "boss-the-magma-sovereign/idle/s/1",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 1127,
         "w": 128,
         "h": 160
@@ -6317,8 +6317,8 @@
     {
       "filename": "boss-the-magma-sovereign/idle/w/0",
       "frame": {
-        "x": 1290,
-        "y": 1288,
+        "x": 1677,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -6339,8 +6339,8 @@
     {
       "filename": "boss-the-magma-sovereign/idle/w/1",
       "frame": {
-        "x": 1290,
-        "y": 1449,
+        "x": 1806,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -6362,7 +6362,7 @@
       "filename": "boss-the-magma-sovereign/idle/n/0",
       "frame": {
         "x": 1290,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -6384,7 +6384,7 @@
       "filename": "boss-the-magma-sovereign/idle/n/1",
       "frame": {
         "x": 1290,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -6405,8 +6405,8 @@
     {
       "filename": "boss-the-magma-sovereign/idle/e/0",
       "frame": {
-        "x": 1419,
-        "y": 1288,
+        "x": 1290,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -6427,8 +6427,8 @@
     {
       "filename": "boss-the-magma-sovereign/idle/e/1",
       "frame": {
-        "x": 1548,
-        "y": 1288,
+        "x": 1290,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -6449,7 +6449,7 @@
     {
       "filename": "boss-the-magma-sovereign/walk/s/0",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 1288,
         "w": 128,
         "h": 160
@@ -6471,7 +6471,7 @@
     {
       "filename": "boss-the-magma-sovereign/walk/s/1",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 1288,
         "w": 128,
         "h": 160
@@ -6493,8 +6493,8 @@
     {
       "filename": "boss-the-magma-sovereign/walk/s/2",
       "frame": {
-        "x": 1419,
-        "y": 1449,
+        "x": 1677,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -6515,8 +6515,8 @@
     {
       "filename": "boss-the-magma-sovereign/walk/s/3",
       "frame": {
-        "x": 1419,
-        "y": 1610,
+        "x": 1806,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -6538,7 +6538,7 @@
       "filename": "boss-the-magma-sovereign/walk/w/0",
       "frame": {
         "x": 1419,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -6559,8 +6559,8 @@
     {
       "filename": "boss-the-magma-sovereign/walk/w/1",
       "frame": {
-        "x": 1548,
-        "y": 1449,
+        "x": 1419,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -6581,8 +6581,8 @@
     {
       "filename": "boss-the-magma-sovereign/walk/w/2",
       "frame": {
-        "x": 1677,
-        "y": 1449,
+        "x": 1419,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -6603,7 +6603,7 @@
     {
       "filename": "boss-the-magma-sovereign/walk/w/3",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 1449,
         "w": 128,
         "h": 160
@@ -6625,8 +6625,8 @@
     {
       "filename": "boss-the-magma-sovereign/walk/n/0",
       "frame": {
-        "x": 1548,
-        "y": 1610,
+        "x": 1677,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -6647,8 +6647,8 @@
     {
       "filename": "boss-the-magma-sovereign/walk/n/1",
       "frame": {
-        "x": 1548,
-        "y": 1771,
+        "x": 1806,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -6669,7 +6669,7 @@
     {
       "filename": "boss-the-magma-sovereign/walk/n/2",
       "frame": {
-        "x": 1677,
+        "x": 1548,
         "y": 1610,
         "w": 128,
         "h": 160
@@ -6691,8 +6691,8 @@
     {
       "filename": "boss-the-magma-sovereign/walk/n/3",
       "frame": {
-        "x": 1806,
-        "y": 1610,
+        "x": 1548,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -6714,7 +6714,7 @@
       "filename": "boss-the-magma-sovereign/walk/e/0",
       "frame": {
         "x": 1677,
-        "y": 1771,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -6734,6 +6734,50 @@
     },
     {
       "filename": "boss-the-magma-sovereign/walk/e/1",
+      "frame": {
+        "x": 1806,
+        "y": 1610,
+        "w": 128,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 160
+      },
+      "duration": 120
+    },
+    {
+      "filename": "boss-the-magma-sovereign/walk/e/2",
+      "frame": {
+        "x": 1677,
+        "y": 1771,
+        "w": 128,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 160
+      },
+      "duration": 120
+    },
+    {
+      "filename": "boss-the-magma-sovereign/walk/e/3",
       "frame": {
         "x": 1806,
         "y": 1771,
@@ -7483,7 +7527,7 @@
       {
         "name": "boss-the-magma-sovereign/walk/e",
         "from": 305,
-        "to": 306,
+        "to": 308,
         "direction": "forward"
       }
     ]
