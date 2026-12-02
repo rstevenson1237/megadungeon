@@ -58,7 +58,7 @@ Open lineup notes from batch 3:
 - **fx-hit and icon-blessed:** done in wave 2 (November 21, 2026): icon-blessed is now a sun with eight rays (base.v4, blind 6.5).
 - **The outline check and small art:** the line check needs 85% of edge pixels in the outline colour. Carved runes and 9 x 9 icons can't meet it and still read; a per-kind exception would need Robert's approval.
 
-## Batch 4: approved below the bar (9)
+## Batch 4: approved below the bar (3)
 
 Robert approved all 44 task 6.9 assets on November 18, 2026. These 16 carried a blind score under 6.5 in their approval
 warnings (`art/ledger.jsonl`). Robert asked on November 20, 2026 to work through the whole list, so they are added here.
@@ -70,17 +70,20 @@ Wave 7 (December 1, 2026) redrew the first eight: Robert approved the new Drowne
 blind check. The reviewers' remaining notes on the seven: tube-like arms and legs, and Morrigan's staff touches the
 frame edge in two attack frames.
 
+Wave 8 (December 2, 2026) redrew the other eight: Robert approved the new Varn Ironmouth (base.v8, 6.5 / 7), Hollow Abbot
+(base.v7, 7 / 7), Lantern Man (base.v5, 6.5 / 7), Hungering Dark (base.v5, 6.5 / 6.5), Sister Gloam (base.v8, 7 / 7) and
+Qorra of the Lake (base.v6, 7 / 7). Old Mawkin's detail pass missed the blind check after its retry (v8, 6.5 / 5.5), and
+the Gilded Wyrm's redrawn outline stayed weak (v5, 5.5 / 6), so both keep their shipped sprites. The reviewers' remaining
+notes: Hungering Dark's eye competes with its maw and its body is shaded in flat facets; Qorra's back-view neck is still a
+straight pillar and the coil bands carry dash noise; Gloam's face and hands blur at 1x. Clearing artgen's shape gate
+(image_tools #68) needed the rejected outlines of Gloam (v5), Qorra (v3) and the Wyrm (v4) recorded as approved, with
+Robert's yes on December 2, 2026; none of them ships.
+
 | Asset | Final | Blind | Proposed fix |
 | --- | --- | --- | --- |
 | boss-eshkal-the-unmaker | base.v6 (= v2) | 6 | Wave 7 missed twice (v4 6.5 / 5.5, v5 6 / 5.5): front and back read as a horned frog, wings as bare struts or straw; needs membrane wings, a wedge head on a neck, one joined body mass, and something that unmakes |
-| boss-old-mawkin | base.v5 | 6 | Jointed, splayed legs on the quadruped rig |
-| boss-sister-gloam | base.v4 | 6 | A flowing robe with a tapered, ragged hem |
-| boss-the-gilded-wyrm | base.v3 | 6 | Gold scales and horns in the gold ramp (Spec 01b, art redo clarification); a bigger footprint |
-| boss-the-hollow-abbot | base.v4 | 6 | A flowing robe, not a flat-hemmed trapezoid |
-| boss-the-hungering-dark | base.v2 | 6 | Dark body (deep cloth or stone ramp) with a glowing maw; firmer side and back views |
-| boss-the-lantern-man | base.v2 | 6 | A big, bright lantern as the focus; break the plain robe column |
-| boss-varn-ironmouth | base.v5 | 6 | Thick legs and a hulking torso; a bigger head and iron jaw |
-| boss-qorra-of-the-lake | base.v2 | 6 | A thick neck and a large coil in idle and walk, as strong as the attack pose |
+| boss-old-mawkin | base.v9 (= v5) | 6 | Wave 8 missed (v7 6.5 / 5, v8 6.5 / 5.5): front and back show no readable head and the legs read as pillars; needs one body plan across all facings, the great head hanging forward below the shoulders, side heads pushed out past the shoulders, and one bright accent |
+| boss-the-gilded-wyrm | base.v8 (= v3) | 5.5 | Wave 8 outline redraws stayed weak (v4 rejected, v5 5.5 / 6): no tail in the S and E facings, a periscope head, an attack that only bobs; gold scales and horns in the gold ramp (Spec 01b) and a bigger footprint |
 
 ## Lineup notes only (0)
 
