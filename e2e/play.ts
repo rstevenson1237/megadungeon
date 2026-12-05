@@ -22,7 +22,7 @@ export async function choose(page: Page, label: string): Promise<boolean> {
   return false;
 }
 
-/** Open the page and wait for the title screen to show `item` (New game, or Continue). */
+/** Open the page and wait for the title screen to show `item` (New game, or 'Resume at your last rest' once the save is found). */
 export async function openTitle(page: Page, item = 'New game'): Promise<void> {
   await page.goto('./');
   await page.waitForFunction(
