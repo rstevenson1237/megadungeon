@@ -74,7 +74,7 @@ test('create a Priest, step, cast Heal, rest, reload', async ({ page }) => {
 
   // Reload: Continue resumes at the village of the last rest, with the same Priest.
   await saved(page, before); // the save is written to IndexedDB after the rest
-  await openTitle(page, 'Continue');
+  await openTitle(page, 'Resume at your last rest'); // the title reads the save's presence after it draws
   expect(await choose(page, 'Continue')).toBe(true);
   await expect.poll(() => screen(page)).toContain('Lodging');
   await expectPriestPane(page);
