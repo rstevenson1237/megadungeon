@@ -58,7 +58,7 @@ Open lineup notes from batch 3:
 - **fx-hit and icon-blessed:** done in wave 2 (November 21, 2026): icon-blessed is now a sun with eight rays (base.v4, blind 6.5).
 - **The outline check and small art:** the line check needs 85% of edge pixels in the outline colour. Carved runes and 9 x 9 icons can't meet it and still read; a per-kind exception would need Robert's approval.
 
-## Batch 4: approved below the bar (3)
+## Batch 4: approved below the bar (2)
 
 Robert approved all 44 task 6.9 assets on November 18, 2026. These 16 carried a blind score under 6.5 in their approval
 warnings (`art/ledger.jsonl`). Robert asked on November 20, 2026 to work through the whole list, so they are added here.
@@ -79,11 +79,16 @@ straight pillar and the coil bands carry dash noise; Gloam's face and hands blur
 (image_tools #68) needed the rejected outlines of Gloam (v5), Qorra (v3) and the Wyrm (v4) recorded as approved, with
 Robert's yes on December 2, 2026; none of them ships.
 
+Wave 9 (December 3 to 5, 2026) took the last three. Robert approved the new Gilded Wyrm (base.v12 = v11, 6.5 / 7), now in
+gold, and the new Eshkal (base.v10 = v9, 6.5 / 6). Eshkal ties its shipped sprite on the blind score, but it drops the frog
+read. Old Mawkin missed again (outline v10 4 / 4, retry v11 5 / 5) and keeps its shipped sprite (base.v12 = v5). Shipping
+them needed artgen's redo limit overridden (`feedback --force`) and two outlines Robert never saw (Mawkin v10, Wyrm v9)
+recorded as approved to clear the shape gate (image_tools #68), both with his yes on December 5, 2026. Neither ships.
+
 | Asset | Final | Blind | Proposed fix |
 | --- | --- | --- | --- |
-| boss-eshkal-the-unmaker | base.v6 (= v2) | 6 | Wave 7 missed twice (v4 6.5 / 5.5, v5 6 / 5.5): front and back read as a horned frog, wings as bare struts or straw; needs membrane wings, a wedge head on a neck, one joined body mass, and something that unmakes |
-| boss-old-mawkin | base.v9 (= v5) | 6 | Wave 8 missed (v7 6.5 / 5, v8 6.5 / 5.5): front and back show no readable head and the legs read as pillars; needs one body plan across all facings, the great head hanging forward below the shoulders, side heads pushed out past the shoulders, and one bright accent |
-| boss-the-gilded-wyrm | base.v8 (= v3) | 5.5 | Wave 8 outline redraws stayed weak (v4 rejected, v5 5.5 / 6): no tail in the S and E facings, a periscope head, an attack that only bobs; gold scales and horns in the gold ramp (Spec 01b) and a bigger footprint |
+| boss-eshkal-the-unmaker | base.v10 (= v9) | 6 | The legs are still tubes with capped highlights, the back-view rump reads as a balloon, and the head and wings are small for a 3.7x boss; taper and join the legs into the hips, taper the rump into the tail, and make the frayed wings and echo cracks readable at 1x |
+| boss-old-mawkin | base.v12 (= v5) | 6 | Missed in waves 8 and 9 (v8 6.5 / 5.5, v11 5 / 5): front and back read as a hunched ape whatever the neck layout. Try a different body plan: a long, low, crocodile-like trunk seen mostly from the side, with three slim necks clearly apart, or a brief change to a two-headed beast |
 
 ## Lineup notes only (0)
 
