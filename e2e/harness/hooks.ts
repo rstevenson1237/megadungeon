@@ -5,7 +5,8 @@ import { validTargets } from '../../src/game/targeting.ts';
 import type { Loot } from '../../src/rules/world/level.ts';
 
 // The check pages' helpers on the whole game (tasks 5.5 and 6.10): clear the level of creatures, and put one in the
-// player's sight and take it away again, so a check can target something on any generated level.
+// player's sight and take it away again, so a check can target something on any generated level. The Isometric
+// complete rehearsal adds the run's themes and a visit straight to a level.
 
 export function installHooks(app: App): void {
   /** Take every creature off the level, so nothing interrupts the check. */
@@ -70,5 +71,27 @@ export function installHooks(app: App): void {
     return laid;
   }
 
-  Object.assign(window, { harness: { calm, placeTarget, removeTarget, layItems } });
+  /** Each depth's theme id from the run layout (null for a village), for the Isometric complete rehearsal. */
+  function themes(): (string | null)[] {
+    return [...(app.shell?.run?.layout?.themes ?? [])];
+  }
+
+  /**
+   * Take the player straight to a level, as a teleporter would (the rehearsal visits one level of each theme group
+   * without playing the levels between): the level is left as stairs leave it, the new one built and arrived at on
+   * its up stair, and the shell brought in line as after any move.
+   */
+  function visit(depth: number): boolean {
+    const run = app.shell?.run as unknown as { leave(): void; arrive(d: number, dir: 'down'): void; depth: number; game: unknown } | null | undefined;
+    if (!run) return false;
+    run.leave();
+    run.depth = depth;
+    run.arrive(depth, 'down');
+    (app.shell as unknown as { moved(messages: { kind: string; text: string }[]): void }).moved([
+      { kind: 'discovery', text: `You arrive on level ${depth}.` },
+    ]);
+    return run.game !== null;
+  }
+
+  Object.assign(window, { harness: { calm, placeTarget, removeTarget, layItems, themes, visit } });
 }
