@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "asset": "feature-sign",
+  "facings": [
+    "s"
+  ],
+  "states": {
+    "left": {
+      "frames": 1,
+      "durations": [
+        125
+      ],
+      "loop": true
+    },
+    "right": {
+      "frames": 1,
+      "durations": [
+        125
+      ],
+      "loop": true
+    },
+    "cap": {
+      "frames": 1,
+      "durations": [
+        125
+      ],
+      "loop": true
+    }
+  },
+  "anchors": []
+}

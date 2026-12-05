@@ -216,7 +216,7 @@ export function buildBriefs(tables: Record<string, unknown[]>): ArtBrief[] {
       ...(FAMILY_HEIGHTS[g]! > LARGE_ABOVE ? { size: 'large' } : {}),
       ...(FAMILY_BODIES[g] ? { body: FAMILY_BODIES[g] } : {}),
       directions: 4, states: ['idle', 'walk', 'attack'], anims: fighter,
-      notes: `glyph ${g}: ${FAMILY_NOTES[g] ?? 'monsters'} (${sample(families.get(g)!)}). Recoloured per row by its colour token, which stays the dominant hue`,
+      notes: `glyph ${g}: ${FAMILY_NOTES[g] ?? 'monsters'} (${sample(families.get(g)!)}). Recoloured per row by its colour token, which stays the dominant hue. Uses no gold (the gold ramp is for bosses)`,
     }),
   );
   NPC_ROLES.forEach((role, i) =>
