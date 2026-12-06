@@ -1,0 +1,117 @@
+{
+ "asset": "family-k",
+ "seed": 13,
+ "made": "2026-12-06T21:50:38.366Z",
+ "arms": {
+  "G": {
+   "name": "B",
+   "dir": "assets/creature/family-k",
+   "version": "base.v9"
+  },
+  "Z": {
+   "name": "base",
+   "dir": "assets/creature/family-k",
+   "version": "base.v5"
+  },
+  "N": {
+   "name": "A",
+   "dir": "assets/creature/family-k",
+   "version": "base.v8"
+  }
+ },
+ "order": [
+  "G",
+  "Z",
+  "N"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "layer": "mouth",
+   "op": "mouth",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P2",
+   "layer": "belt",
+   "op": "belt",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P3",
+   "layer": "horn",
+   "op": "specular",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P4",
+   "catch": true
+  },
+  {
+   "pair": "P5",
+   "layer": "form",
+   "op": "formShadow",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P6",
+   "layer": "vol",
+   "op": "reshade",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P7",
+   "layer": "scales",
+   "op": "scales",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P8",
+   "layer": "eyes",
+   "op": "eyes",
+   "full": "left",
+   "identical": false
+  }
+ ],
+ "sheets": [
+  "family-k-1.png",
+  "family-k-2.png"
+ ]
+}

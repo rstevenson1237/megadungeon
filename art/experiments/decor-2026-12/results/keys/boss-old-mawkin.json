@@ -1,0 +1,133 @@
+{
+ "asset": "boss-old-mawkin",
+ "seed": 12,
+ "made": "2026-12-06T21:49:36.254Z",
+ "arms": {
+  "W": {
+   "name": "B",
+   "dir": "assets/creature/boss-old-mawkin",
+   "version": "base.v13"
+  },
+  "Y": {
+   "name": "base",
+   "dir": "assets/creature/boss-old-mawkin",
+   "version": "base.v4"
+  },
+  "R": {
+   "name": "C",
+   "dir": "assets/creature/exp-mawkin-3d",
+   "version": "base.v3"
+  },
+  "X": {
+   "name": "A",
+   "dir": "assets/creature/boss-old-mawkin",
+   "version": "base.v12"
+  }
+ },
+ "order": [
+  "W",
+  "Y",
+  "R",
+  "X"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "layer": "seam",
+   "op": "innerLine",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P2",
+   "layer": "maw",
+   "op": "mouth",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P3",
+   "layer": "eyes",
+   "op": "eyes",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P4",
+   "layer": "hide",
+   "op": "scales",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P5",
+   "catch": true
+  },
+  {
+   "pair": "P6",
+   "layer": "volume",
+   "op": "reshade",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P7",
+   "layer": "rim",
+   "op": "rim",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P8",
+   "layer": "form",
+   "op": "formShadow",
+   "full": "right",
+   "identical": false
+  }
+ ],
+ "sheets": [
+  "boss-old-mawkin-1.png",
+  "boss-old-mawkin-2.png",
+  "boss-old-mawkin-3.png"
+ ]
+}

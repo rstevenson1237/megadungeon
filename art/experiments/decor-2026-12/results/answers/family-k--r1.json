@@ -1,0 +1,21 @@
+{
+  "asset": "family-k",
+  "reviewer": "r1",
+  "rank": ["N", "Z", "G"],
+  "reasons": {
+    "N": "Only version with visible gear (grey blade bits at the hands) so it reads as a scrapper, plus a light loincloth; busier and slightly noisy at 1x but the added props show.",
+    "Z": "Adds a light belly/loincloth patch that gives a little clothing read; otherwise same clean body as G, silhouette still plain.",
+    "G": "Cleanest outline and good red-brown dominance with tail and red eyes, but bare: no clothing, weapon or face detail beyond the eye, so it reads as a generic lizard-imp."
+  },
+  "scores": { "N": 6, "Z": 5.5, "G": 5 },
+  "pairs": {
+    "P1": { "pick": "same", "confidence": 3, "reason": "Differences are a few stray pixels in the floor row; the sprite is unchanged." },
+    "P2": { "pick": "same", "confidence": 3, "reason": "No visible difference in the creature at 1x or 3x." },
+    "P3": { "pick": "same", "confidence": 3, "reason": "No visible difference in the creature." },
+    "P4": { "pick": "same", "confidence": 3, "reason": "Pixel-identical." },
+    "P5": { "pick": "right", "confidence": 1, "reason": "Right adds a light patch on the back-left arm and hip that reads as a wrap or hand-held bit; small gain, no added noise." },
+    "P6": { "pick": "left", "confidence": 1, "reason": "Right adds a bright white blotch at the chest that reads as noise rather than clothing and pulls the eye from the face." },
+    "P7": { "pick": "same", "confidence": 2, "reason": "A few pixels differ on the torso highlights; not readable at 1x." },
+    "P8": { "pick": "same", "confidence": 3, "reason": "No visible difference in the creature." }
+  }
+}

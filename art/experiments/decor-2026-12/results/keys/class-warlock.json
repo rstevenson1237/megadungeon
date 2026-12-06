@@ -1,0 +1,154 @@
+{
+ "asset": "class-warlock",
+ "seed": 14,
+ "made": "2026-12-06T21:51:00.126Z",
+ "arms": {
+  "V": {
+   "name": "base",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v7"
+  },
+  "X": {
+   "name": "B",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v10"
+  },
+  "Q": {
+   "name": "C",
+   "dir": "assets/character/exp-warlock-3d",
+   "version": "base.v3"
+  },
+  "G": {
+   "name": "Ap",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v11"
+  },
+  "Y": {
+   "name": "A",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v9"
+  }
+ },
+ "order": [
+  "V",
+  "X",
+  "Q",
+  "G",
+  "Y"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "w",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "catch": true
+  },
+  {
+   "pair": "P2",
+   "layer": "eyes",
+   "op": "eyes",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P3",
+   "layer": "hem",
+   "op": "trim",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P4",
+   "layer": "horns",
+   "op": "specular",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P5",
+   "layer": "chain",
+   "op": "strap",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P6",
+   "layer": "belt",
+   "op": "belt",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P7",
+   "layer": "coat",
+   "op": "tone",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P8",
+   "layer": "form",
+   "op": "formShadow",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P9",
+   "layer": "rim",
+   "op": "rim",
+   "full": "right",
+   "identical": false
+  }
+ ],
+ "sheets": [
+  "class-warlock-1.png",
+  "class-warlock-2.png"
+ ]
+}

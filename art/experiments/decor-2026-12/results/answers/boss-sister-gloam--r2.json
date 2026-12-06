@@ -1,0 +1,22 @@
+{
+  "asset": "boss-sister-gloam",
+  "reviewer": "r2",
+  "rank": ["T", "M", "B"],
+  "reasons": {
+    "T": "Best volume and lighting: deep hood shadow with eyeshine, belt, fold shading and cool rim light give a moody, believable cultist; minus: staff orb reads as a cold grey blob, not a glowing orb, and a pale grey ground blob under the feet in some facings is off-palette for a floor shadow",
+    "M": "Clean, readable at 1x, glowing cream orb in the crook, pale face with eyes and mouth reads at a glance; flatter shading, boxy hood and a skull-mask look, but no defects",
+    "B": "Same body and lighting as M but the flat orange face with two dots reads as a blob at 1x and as a square in the attack frame; weakest face"
+  },
+  "scores": { "T": 7, "M": 6, "B": 5.5 },
+  "pairs": {
+    "P1": { "pick": "right", "confidence": 3, "reason": "Right adds a rim highlight on the hood and a bright shoulder band; clearly better lit, better hood silhouette at 1x." },
+    "P2": { "pick": "right", "confidence": 2, "reason": "Right adds a dark hood-shadow frame around the face, giving depth; left face edge looks cut out of the hood." },
+    "P3": { "pick": "right", "confidence": 1, "reason": "Pale face reads more clearly at 1x; the orange face is flat and blobby. Close call, the orange is warmer and more in-shadow." },
+    "P4": { "pick": "right", "confidence": 1, "reason": "Right adds a dark navy shade band along the ragged hem, a little more depth; barely visible at 1x." },
+    "P5": { "pick": "left", "confidence": 2, "reason": "Left has extra light rim on the cape tatters and collar zigzag, which sells the lighting; right is flatter and also has a stray light pixel on the brow." },
+    "P6": { "pick": "right", "confidence": 1, "reason": "Right adds one bright highlight pixel on the staff head, a small glint on the metal; invisible at 1x." },
+    "P7": { "pick": "right", "confidence": 2, "reason": "Right adds a red mouth, so the face has a feature; left reads as eyes only." },
+    "P8": { "pick": "same", "confidence": 3, "reason": "No visible difference." },
+    "P9": { "pick": "right", "confidence": 1, "reason": "Right adds light brow or eye-white pixels above the eyes; tiny, adds a bit of expression but could read as noise." }
+  }
+}

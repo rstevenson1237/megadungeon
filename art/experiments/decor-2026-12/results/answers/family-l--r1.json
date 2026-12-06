@@ -1,0 +1,21 @@
+{
+  "asset": "family-l",
+  "reviewer": "r1",
+  "rank": ["B", "G", "K", "U"],
+  "reasons": {
+    "B": "Darkest floor patch, so the teal body and pale limb highlights stand out at 1x; the four facings read as one low reptile and the red mouth shows in the attack frame.",
+    "G": "Nearly the same body and facings as B on a dark floor patch, but slightly softer limb highlights and less separation.",
+    "K": "Crisp bright limb highlights at 3x, but the light grey floor patch lowers contrast and at 1x it reads as a pale smudge. Legs still look spider-like and stiff.",
+    "U": "Flattest, most sprawled pose, which suits a lizard, but the light floor patch and busy pale limb pixels make it noisy and low-contrast at 1x."
+  },
+  "scores": { "B": 5.5, "G": 5, "K": 4.5, "U": 4.5 },
+  "pairs": {
+    "P1": { "pick": "same", "confidence": 1, "reason": "No visible difference in body, face or outline." },
+    "P2": { "pick": "same", "confidence": 1, "reason": "Identical at 3x as far as I can see." },
+    "P3": { "pick": "same", "confidence": 1, "reason": "No difference I can point to." },
+    "P4": { "pick": "same", "confidence": 1, "reason": "Blocks look the same in every facing." },
+    "P5": { "pick": "same", "confidence": 1, "reason": "No visible difference." },
+    "P6": { "pick": "same", "confidence": 1, "reason": "No visible difference." },
+    "P7": { "pick": "same", "confidence": 1, "reason": "No visible difference." }
+  }
+}

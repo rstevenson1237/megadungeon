@@ -1,0 +1,21 @@
+{
+  "asset": "family-l",
+  "reviewer": "r2",
+  "rank": ["U", "G", "K", "B"],
+  "reasons": {
+    "U": "Best volume: dark underside, lit top, eye dots on the head, tail reads at 1x; still reads more spider than lizard",
+    "G": "Clean, clear head highlight and tail wedge, readable on the dark floor, but flat and plain with no face",
+    "K": "Has eyes and a clear head, but the pale floor tile is high contrast and breaks the low-contrast floor rule; legs look like insect sticks",
+    "B": "Darkest body, merges into the dark floor at 1x, little lighting separation, no face"
+  },
+  "scores": { "U": 4.5, "G": 4, "K": 3.5, "B": 3 },
+  "pairs": {
+    "P1": { "pick": "right", "confidence": 1, "reason": "Head slightly brighter and a bit more defined; difference very small" },
+    "P2": { "pick": "right", "confidence": 1, "reason": "Back-left head top is lit a step brighter, giving slightly better form" },
+    "P3": { "pick": "same", "confidence": 1, "reason": "No difference I can see beyond a faint head highlight shift" },
+    "P4": { "pick": "same", "confidence": 1, "reason": "Visually identical at this size" },
+    "P5": { "pick": "left", "confidence": 2, "reason": "Right has a darker, muddier head in front-left and attack frames; left keeps the lit head" },
+    "P6": { "pick": "same", "confidence": 1, "reason": "No visible difference" },
+    "P7": { "pick": "right", "confidence": 1, "reason": "Brighter, cleaner head highlight in the back-left frame and a bit more contrast; otherwise close" }
+  }
+}
