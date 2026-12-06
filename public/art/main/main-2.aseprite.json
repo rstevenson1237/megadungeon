@@ -47,8 +47,8 @@
     {
       "filename": "terrain-door/broken/s/0",
       "frame": {
-        "x": 774,
-        "y": 1095,
+        "x": 2000,
+        "y": 645,
         "w": 32,
         "h": 40
       },
@@ -69,8 +69,8 @@
     {
       "filename": "terrain-door/closed-cap/s/0",
       "frame": {
-        "x": 807,
-        "y": 1095,
+        "x": 2000,
+        "y": 686,
         "w": 32,
         "h": 40
       },
@@ -91,8 +91,8 @@
     {
       "filename": "terrain-door/open-cap/s/0",
       "frame": {
-        "x": 1873,
-        "y": 805,
+        "x": 2000,
+        "y": 727,
         "w": 32,
         "h": 40
       },
@@ -113,8 +113,8 @@
     {
       "filename": "terrain-door/locked-cap/s/0",
       "frame": {
-        "x": 1873,
-        "y": 846,
+        "x": 2000,
+        "y": 768,
         "w": 32,
         "h": 40
       },
@@ -135,8 +135,8 @@
     {
       "filename": "terrain-door/sealed-cap/s/0",
       "frame": {
-        "x": 1001,
-        "y": 1063,
+        "x": 2000,
+        "y": 809,
         "w": 32,
         "h": 40
       },
@@ -157,8 +157,8 @@
     {
       "filename": "terrain-door/broken-cap/s/0",
       "frame": {
-        "x": 1001,
-        "y": 1104,
+        "x": 2000,
+        "y": 850,
         "w": 32,
         "h": 40
       },
@@ -179,8 +179,8 @@
     {
       "filename": "class-warrior/idle/s/0",
       "frame": {
-        "x": 1389,
-        "y": 1450,
+        "x": 1744,
+        "y": 805,
         "w": 32,
         "h": 40
       },
@@ -201,7 +201,95 @@
     {
       "filename": "class-warrior/idle/s/1",
       "frame": {
-        "x": 1389,
+        "x": 1744,
+        "y": 846,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 600
+    },
+    {
+      "filename": "class-warrior/idle/w/0",
+      "frame": {
+        "x": 904,
+        "y": 1063,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 600
+    },
+    {
+      "filename": "class-warrior/idle/w/1",
+      "frame": {
+        "x": 904,
+        "y": 1104,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 600
+    },
+    {
+      "filename": "class-warrior/idle/n/0",
+      "frame": {
+        "x": 1292,
+        "y": 1450,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 600
+    },
+    {
+      "filename": "class-warrior/idle/n/1",
+      "frame": {
+        "x": 1292,
         "y": 1491,
         "w": 32,
         "h": 40
@@ -817,8 +905,8 @@
     {
       "filename": "family-d-cap/walk/w/1",
       "frame": {
-        "x": 1755,
-        "y": 1966,
+        "x": 968,
+        "y": 1192,
         "w": 64,
         "h": 80
       },
@@ -839,8 +927,8 @@
     {
       "filename": "family-d-cap/walk/w/2",
       "frame": {
-        "x": 1820,
-        "y": 1966,
+        "x": 1065,
+        "y": 1321,
         "w": 64,
         "h": 80
       },
@@ -861,8 +949,8 @@
     {
       "filename": "family-d-cap/walk/w/3",
       "frame": {
-        "x": 1970,
-        "y": 903,
+        "x": 1356,
+        "y": 1579,
         "w": 64,
         "h": 80
       },
@@ -883,8 +971,8 @@
     {
       "filename": "family-d-cap/walk/n/0",
       "frame": {
-        "x": 1970,
-        "y": 984,
+        "x": 1453,
+        "y": 1708,
         "w": 64,
         "h": 80
       },
@@ -905,8 +993,8 @@
     {
       "filename": "family-d-cap/walk/n/1",
       "frame": {
-        "x": 1970,
-        "y": 1065,
+        "x": 774,
+        "y": 1063,
         "w": 64,
         "h": 80
       },
@@ -927,8 +1015,8 @@
     {
       "filename": "family-d-cap/walk/n/2",
       "frame": {
-        "x": 1065,
-        "y": 1192,
+        "x": 839,
+        "y": 1063,
         "w": 64,
         "h": 80
       },
@@ -950,7 +1038,7 @@
       "filename": "family-d-cap/walk/n/3",
       "frame": {
         "x": 1162,
-        "y": 1321,
+        "y": 1450,
         "w": 64,
         "h": 80
       },
@@ -971,8 +1059,8 @@
     {
       "filename": "family-d-cap/walk/e/0",
       "frame": {
-        "x": 1453,
-        "y": 1579,
+        "x": 1227,
+        "y": 1450,
         "w": 64,
         "h": 80
       },
@@ -993,8 +1081,8 @@
     {
       "filename": "family-d-cap/walk/e/1",
       "frame": {
-        "x": 1550,
-        "y": 1708,
+        "x": 1755,
+        "y": 1934,
         "w": 64,
         "h": 80
       },
@@ -1015,8 +1103,8 @@
     {
       "filename": "family-d-cap/walk/e/2",
       "frame": {
-        "x": 871,
-        "y": 1063,
+        "x": 1820,
+        "y": 1935,
         "w": 64,
         "h": 80
       },
@@ -1036,72 +1124,6 @@
     },
     {
       "filename": "family-d-cap/walk/e/3",
-      "frame": {
-        "x": 936,
-        "y": 1063,
-        "w": 64,
-        "h": 80
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 64,
-        "h": 80
-      },
-      "sourceSize": {
-        "w": 64,
-        "h": 80
-      },
-      "duration": 120
-    },
-    {
-      "filename": "family-d-cap/attack/s/0",
-      "frame": {
-        "x": 1259,
-        "y": 1450,
-        "w": 64,
-        "h": 80
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 64,
-        "h": 80
-      },
-      "sourceSize": {
-        "w": 64,
-        "h": 80
-      },
-      "duration": 80
-    },
-    {
-      "filename": "family-d-cap/attack/s/1",
-      "frame": {
-        "x": 1324,
-        "y": 1450,
-        "w": 64,
-        "h": 80
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 64,
-        "h": 80
-      },
-      "sourceSize": {
-        "w": 64,
-        "h": 80
-      },
-      "duration": 40
-    },
-    {
-      "filename": "family-d-cap/attack/s/2",
       "frame": {
         "x": 1885,
         "y": 1935,
@@ -1123,7 +1145,7 @@
       "duration": 120
     },
     {
-      "filename": "family-d-cap/attack/s/3",
+      "filename": "family-d-cap/attack/s/0",
       "frame": {
         "x": 1950,
         "y": 1935,
@@ -1142,7 +1164,7 @@
         "w": 64,
         "h": 80
       },
-      "duration": 60
+      "duration": 80
     },
     {
       "filename": "boss-brutus-stonehand/attack/n/2",
@@ -1257,8 +1279,8 @@
     {
       "filename": "boss-brutus-stonehand/attack/e/3",
       "frame": {
-        "x": 1935,
-        "y": 645,
+        "x": 1806,
+        "y": 644,
         "w": 96,
         "h": 128
       },
@@ -1279,8 +1301,8 @@
     {
       "filename": "boss-skarn-the-burning/idle/s/0",
       "frame": {
-        "x": 1935,
-        "y": 774,
+        "x": 1903,
+        "y": 645,
         "w": 96,
         "h": 128
       },
@@ -1301,8 +1323,8 @@
     {
       "filename": "boss-skarn-the-burning/idle/s/1",
       "frame": {
-        "x": 903,
-        "y": 805,
+        "x": 1806,
+        "y": 773,
         "w": 96,
         "h": 128
       },
@@ -1323,8 +1345,8 @@
     {
       "filename": "boss-skarn-the-burning/idle/w/0",
       "frame": {
-        "x": 1000,
-        "y": 805,
+        "x": 1903,
+        "y": 774,
         "w": 96,
         "h": 128
       },
@@ -1345,7 +1367,7 @@
     {
       "filename": "boss-skarn-the-burning/idle/w/1",
       "frame": {
-        "x": 1097,
+        "x": 774,
         "y": 805,
         "w": 96,
         "h": 128
@@ -1367,7 +1389,7 @@
     {
       "filename": "boss-skarn-the-burning/idle/n/0",
       "frame": {
-        "x": 1194,
+        "x": 871,
         "y": 805,
         "w": 96,
         "h": 128
@@ -1389,7 +1411,7 @@
     {
       "filename": "boss-skarn-the-burning/idle/n/1",
       "frame": {
-        "x": 1291,
+        "x": 968,
         "y": 805,
         "w": 96,
         "h": 128
@@ -1411,7 +1433,7 @@
     {
       "filename": "boss-skarn-the-burning/idle/e/0",
       "frame": {
-        "x": 1388,
+        "x": 1065,
         "y": 805,
         "w": 96,
         "h": 128
@@ -1433,7 +1455,7 @@
     {
       "filename": "boss-skarn-the-burning/idle/e/1",
       "frame": {
-        "x": 1485,
+        "x": 1162,
         "y": 805,
         "w": 96,
         "h": 128
@@ -1455,7 +1477,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/s/0",
       "frame": {
-        "x": 1582,
+        "x": 1259,
         "y": 805,
         "w": 96,
         "h": 128
@@ -1477,7 +1499,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/s/1",
       "frame": {
-        "x": 1679,
+        "x": 1356,
         "y": 805,
         "w": 96,
         "h": 128
@@ -1499,7 +1521,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/s/2",
       "frame": {
-        "x": 1776,
+        "x": 1453,
         "y": 805,
         "w": 96,
         "h": 128
@@ -1521,8 +1543,8 @@
     {
       "filename": "boss-skarn-the-burning/walk/s/3",
       "frame": {
-        "x": 1873,
-        "y": 903,
+        "x": 1550,
+        "y": 805,
         "w": 96,
         "h": 128
       },
@@ -1543,8 +1565,8 @@
     {
       "filename": "boss-skarn-the-burning/walk/w/0",
       "frame": {
-        "x": 903,
-        "y": 934,
+        "x": 1647,
+        "y": 805,
         "w": 96,
         "h": 128
       },
@@ -1565,8 +1587,8 @@
     {
       "filename": "boss-skarn-the-burning/walk/w/1",
       "frame": {
-        "x": 774,
-        "y": 966,
+        "x": 1744,
+        "y": 902,
         "w": 96,
         "h": 128
       },
@@ -1587,8 +1609,8 @@
     {
       "filename": "boss-skarn-the-burning/walk/w/2",
       "frame": {
-        "x": 1000,
-        "y": 934,
+        "x": 1841,
+        "y": 903,
         "w": 96,
         "h": 128
       },
@@ -1609,8 +1631,8 @@
     {
       "filename": "boss-skarn-the-burning/walk/w/3",
       "frame": {
-        "x": 1097,
-        "y": 934,
+        "x": 1938,
+        "y": 903,
         "w": 96,
         "h": 128
       },
@@ -1631,7 +1653,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/n/0",
       "frame": {
-        "x": 1194,
+        "x": 774,
         "y": 934,
         "w": 96,
         "h": 128
@@ -1653,7 +1675,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/n/1",
       "frame": {
-        "x": 1291,
+        "x": 871,
         "y": 934,
         "w": 96,
         "h": 128
@@ -1675,7 +1697,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/n/2",
       "frame": {
-        "x": 1388,
+        "x": 968,
         "y": 934,
         "w": 96,
         "h": 128
@@ -1697,7 +1719,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/n/3",
       "frame": {
-        "x": 1485,
+        "x": 1065,
         "y": 934,
         "w": 96,
         "h": 128
@@ -1719,7 +1741,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/e/0",
       "frame": {
-        "x": 1582,
+        "x": 1162,
         "y": 934,
         "w": 96,
         "h": 128
@@ -1741,7 +1763,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/e/1",
       "frame": {
-        "x": 1679,
+        "x": 1259,
         "y": 934,
         "w": 96,
         "h": 128
@@ -1763,7 +1785,7 @@
     {
       "filename": "boss-skarn-the-burning/walk/e/2",
       "frame": {
-        "x": 1776,
+        "x": 1356,
         "y": 934,
         "w": 96,
         "h": 128
@@ -1785,8 +1807,8 @@
     {
       "filename": "boss-skarn-the-burning/walk/e/3",
       "frame": {
-        "x": 1873,
-        "y": 1032,
+        "x": 1453,
+        "y": 934,
         "w": 96,
         "h": 128
       },
@@ -1807,8 +1829,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/s/0",
       "frame": {
-        "x": 774,
-        "y": 1161,
+        "x": 1550,
+        "y": 934,
         "w": 96,
         "h": 128
       },
@@ -1829,8 +1851,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/s/1",
       "frame": {
-        "x": 774,
-        "y": 1290,
+        "x": 1647,
+        "y": 934,
         "w": 96,
         "h": 128
       },
@@ -1851,8 +1873,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/s/2",
       "frame": {
-        "x": 774,
-        "y": 1419,
+        "x": 1744,
+        "y": 1031,
         "w": 96,
         "h": 128
       },
@@ -1873,8 +1895,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/s/3",
       "frame": {
-        "x": 774,
-        "y": 1548,
+        "x": 1841,
+        "y": 1032,
         "w": 96,
         "h": 128
       },
@@ -1895,8 +1917,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/w/0",
       "frame": {
-        "x": 774,
-        "y": 1677,
+        "x": 1938,
+        "y": 1032,
         "w": 96,
         "h": 128
       },
@@ -1918,7 +1940,7 @@
       "filename": "boss-skarn-the-burning/attack/w/1",
       "frame": {
         "x": 774,
-        "y": 1806,
+        "y": 1161,
         "w": 96,
         "h": 128
       },
@@ -1939,8 +1961,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/w/2",
       "frame": {
-        "x": 871,
-        "y": 1161,
+        "x": 774,
+        "y": 1290,
         "w": 96,
         "h": 128
       },
@@ -1961,8 +1983,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/w/3",
       "frame": {
-        "x": 871,
-        "y": 1290,
+        "x": 774,
+        "y": 1419,
         "w": 96,
         "h": 128
       },
@@ -1983,8 +2005,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/n/0",
       "frame": {
-        "x": 871,
-        "y": 1419,
+        "x": 774,
+        "y": 1548,
         "w": 96,
         "h": 128
       },
@@ -2005,8 +2027,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/n/1",
       "frame": {
-        "x": 871,
-        "y": 1548,
+        "x": 774,
+        "y": 1677,
         "w": 96,
         "h": 128
       },
@@ -2027,8 +2049,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/n/2",
       "frame": {
-        "x": 871,
-        "y": 1677,
+        "x": 774,
+        "y": 1806,
         "w": 96,
         "h": 128
       },
@@ -2050,7 +2072,7 @@
       "filename": "boss-skarn-the-burning/attack/n/3",
       "frame": {
         "x": 871,
-        "y": 1806,
+        "y": 1161,
         "w": 96,
         "h": 128
       },
@@ -2071,8 +2093,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/e/0",
       "frame": {
-        "x": 968,
-        "y": 1161,
+        "x": 871,
+        "y": 1290,
         "w": 96,
         "h": 128
       },
@@ -2093,8 +2115,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/e/1",
       "frame": {
-        "x": 968,
-        "y": 1290,
+        "x": 871,
+        "y": 1419,
         "w": 96,
         "h": 128
       },
@@ -2115,8 +2137,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/e/2",
       "frame": {
-        "x": 968,
-        "y": 1419,
+        "x": 871,
+        "y": 1548,
         "w": 96,
         "h": 128
       },
@@ -2137,8 +2159,8 @@
     {
       "filename": "boss-skarn-the-burning/attack/e/3",
       "frame": {
-        "x": 968,
-        "y": 1548,
+        "x": 871,
+        "y": 1677,
         "w": 96,
         "h": 128
       },
@@ -2159,8 +2181,8 @@
     {
       "filename": "boss-the-gilded-wyrm/idle/s/0",
       "frame": {
-        "x": 968,
-        "y": 1677,
+        "x": 871,
+        "y": 1806,
         "w": 96,
         "h": 128
       },
@@ -2182,7 +2204,7 @@
       "filename": "boss-the-gilded-wyrm/idle/s/1",
       "frame": {
         "x": 968,
-        "y": 1806,
+        "y": 1063,
         "w": 96,
         "h": 128
       },
@@ -2358,7 +2380,7 @@
       "filename": "boss-the-gilded-wyrm/walk/s/1",
       "frame": {
         "x": 1744,
-        "y": 1063,
+        "y": 1160,
         "w": 96,
         "h": 128
       },
@@ -2423,7 +2445,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/w/0",
       "frame": {
-        "x": 1065,
+        "x": 968,
         "y": 1290,
         "w": 96,
         "h": 128
@@ -2445,7 +2467,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/w/1",
       "frame": {
-        "x": 1065,
+        "x": 968,
         "y": 1419,
         "w": 96,
         "h": 128
@@ -2467,7 +2489,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/w/2",
       "frame": {
-        "x": 1065,
+        "x": 968,
         "y": 1548,
         "w": 96,
         "h": 128
@@ -2489,7 +2511,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/w/3",
       "frame": {
-        "x": 1065,
+        "x": 968,
         "y": 1677,
         "w": 96,
         "h": 128
@@ -2511,7 +2533,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/n/0",
       "frame": {
-        "x": 1065,
+        "x": 968,
         "y": 1806,
         "w": 96,
         "h": 128
@@ -2533,7 +2555,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/n/1",
       "frame": {
-        "x": 1162,
+        "x": 1065,
         "y": 1192,
         "w": 96,
         "h": 128
@@ -2555,7 +2577,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/n/2",
       "frame": {
-        "x": 1259,
+        "x": 1162,
         "y": 1192,
         "w": 96,
         "h": 128
@@ -2577,7 +2599,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/n/3",
       "frame": {
-        "x": 1356,
+        "x": 1259,
         "y": 1192,
         "w": 96,
         "h": 128
@@ -2599,7 +2621,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/e/0",
       "frame": {
-        "x": 1453,
+        "x": 1356,
         "y": 1192,
         "w": 96,
         "h": 128
@@ -2621,7 +2643,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/e/1",
       "frame": {
-        "x": 1550,
+        "x": 1453,
         "y": 1192,
         "w": 96,
         "h": 128
@@ -2643,7 +2665,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/e/2",
       "frame": {
-        "x": 1647,
+        "x": 1550,
         "y": 1192,
         "w": 96,
         "h": 128
@@ -2665,7 +2687,7 @@
     {
       "filename": "boss-the-gilded-wyrm/walk/e/3",
       "frame": {
-        "x": 1744,
+        "x": 1647,
         "y": 1192,
         "w": 96,
         "h": 128
@@ -2687,8 +2709,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/s/0",
       "frame": {
-        "x": 1841,
-        "y": 1290,
+        "x": 1744,
+        "y": 1289,
         "w": 96,
         "h": 128
       },
@@ -2709,7 +2731,7 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/s/1",
       "frame": {
-        "x": 1938,
+        "x": 1841,
         "y": 1290,
         "w": 96,
         "h": 128
@@ -2731,8 +2753,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/s/2",
       "frame": {
-        "x": 1162,
-        "y": 1419,
+        "x": 1938,
+        "y": 1290,
         "w": 96,
         "h": 128
       },
@@ -2753,8 +2775,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/s/3",
       "frame": {
-        "x": 1162,
-        "y": 1548,
+        "x": 1065,
+        "y": 1419,
         "w": 96,
         "h": 128
       },
@@ -2775,8 +2797,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/w/0",
       "frame": {
-        "x": 1162,
-        "y": 1677,
+        "x": 1065,
+        "y": 1548,
         "w": 96,
         "h": 128
       },
@@ -2797,8 +2819,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/w/1",
       "frame": {
-        "x": 1162,
-        "y": 1806,
+        "x": 1065,
+        "y": 1677,
         "w": 96,
         "h": 128
       },
@@ -2819,8 +2841,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/w/2",
       "frame": {
-        "x": 1259,
-        "y": 1321,
+        "x": 1065,
+        "y": 1806,
         "w": 96,
         "h": 128
       },
@@ -2841,7 +2863,7 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/w/3",
       "frame": {
-        "x": 1356,
+        "x": 1162,
         "y": 1321,
         "w": 96,
         "h": 128
@@ -2863,7 +2885,7 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/n/0",
       "frame": {
-        "x": 1453,
+        "x": 1259,
         "y": 1321,
         "w": 96,
         "h": 128
@@ -2885,7 +2907,7 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/n/1",
       "frame": {
-        "x": 1550,
+        "x": 1356,
         "y": 1321,
         "w": 96,
         "h": 128
@@ -2907,7 +2929,7 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/n/2",
       "frame": {
-        "x": 1647,
+        "x": 1453,
         "y": 1321,
         "w": 96,
         "h": 128
@@ -2929,7 +2951,7 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/n/3",
       "frame": {
-        "x": 1744,
+        "x": 1550,
         "y": 1321,
         "w": 96,
         "h": 128
@@ -2951,8 +2973,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/e/0",
       "frame": {
-        "x": 1841,
-        "y": 1419,
+        "x": 1647,
+        "y": 1321,
         "w": 96,
         "h": 128
       },
@@ -2973,8 +2995,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/e/1",
       "frame": {
-        "x": 1938,
-        "y": 1419,
+        "x": 1744,
+        "y": 1418,
         "w": 96,
         "h": 128
       },
@@ -2995,8 +3017,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/e/2",
       "frame": {
-        "x": 1259,
-        "y": 1548,
+        "x": 1841,
+        "y": 1419,
         "w": 96,
         "h": 128
       },
@@ -3017,8 +3039,8 @@
     {
       "filename": "boss-the-gilded-wyrm/attack/e/3",
       "frame": {
-        "x": 1259,
-        "y": 1677,
+        "x": 1938,
+        "y": 1419,
         "w": 96,
         "h": 128
       },
@@ -3039,8 +3061,8 @@
     {
       "filename": "boss-thorne-ashgrave/idle/s/0",
       "frame": {
-        "x": 1259,
-        "y": 1806,
+        "x": 1162,
+        "y": 1548,
         "w": 96,
         "h": 128
       },
@@ -3061,8 +3083,8 @@
     {
       "filename": "boss-thorne-ashgrave/idle/s/1",
       "frame": {
-        "x": 1356,
-        "y": 1548,
+        "x": 1162,
+        "y": 1677,
         "w": 96,
         "h": 128
       },
@@ -3083,8 +3105,8 @@
     {
       "filename": "boss-thorne-ashgrave/idle/w/0",
       "frame": {
-        "x": 1356,
-        "y": 1677,
+        "x": 1162,
+        "y": 1806,
         "w": 96,
         "h": 128
       },
@@ -3105,8 +3127,8 @@
     {
       "filename": "boss-thorne-ashgrave/idle/w/1",
       "frame": {
-        "x": 1356,
-        "y": 1806,
+        "x": 1259,
+        "y": 1548,
         "w": 96,
         "h": 128
       },
@@ -3127,8 +3149,8 @@
     {
       "filename": "boss-thorne-ashgrave/idle/n/0",
       "frame": {
-        "x": 1453,
-        "y": 1450,
+        "x": 1259,
+        "y": 1677,
         "w": 96,
         "h": 128
       },
@@ -3149,8 +3171,8 @@
     {
       "filename": "boss-thorne-ashgrave/idle/n/1",
       "frame": {
-        "x": 1550,
-        "y": 1450,
+        "x": 1259,
+        "y": 1806,
         "w": 96,
         "h": 128
       },
@@ -3171,7 +3193,7 @@
     {
       "filename": "boss-thorne-ashgrave/idle/e/0",
       "frame": {
-        "x": 1647,
+        "x": 1356,
         "y": 1450,
         "w": 96,
         "h": 128
@@ -3193,7 +3215,7 @@
     {
       "filename": "boss-thorne-ashgrave/idle/e/1",
       "frame": {
-        "x": 1744,
+        "x": 1453,
         "y": 1450,
         "w": 96,
         "h": 128
@@ -3215,8 +3237,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/s/0",
       "frame": {
-        "x": 1841,
-        "y": 1548,
+        "x": 1550,
+        "y": 1450,
         "w": 96,
         "h": 128
       },
@@ -3237,8 +3259,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/s/1",
       "frame": {
-        "x": 1938,
-        "y": 1548,
+        "x": 1647,
+        "y": 1450,
         "w": 96,
         "h": 128
       },
@@ -3259,8 +3281,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/s/2",
       "frame": {
-        "x": 1453,
-        "y": 1677,
+        "x": 1744,
+        "y": 1547,
         "w": 96,
         "h": 128
       },
@@ -3281,8 +3303,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/s/3",
       "frame": {
-        "x": 1453,
-        "y": 1806,
+        "x": 1841,
+        "y": 1548,
         "w": 96,
         "h": 128
       },
@@ -3303,8 +3325,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/w/0",
       "frame": {
-        "x": 1550,
-        "y": 1579,
+        "x": 1938,
+        "y": 1548,
         "w": 96,
         "h": 128
       },
@@ -3325,8 +3347,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/w/1",
       "frame": {
-        "x": 1647,
-        "y": 1579,
+        "x": 1356,
+        "y": 1677,
         "w": 96,
         "h": 128
       },
@@ -3347,8 +3369,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/w/2",
       "frame": {
-        "x": 1744,
-        "y": 1579,
+        "x": 1356,
+        "y": 1806,
         "w": 96,
         "h": 128
       },
@@ -3369,8 +3391,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/w/3",
       "frame": {
-        "x": 1841,
-        "y": 1677,
+        "x": 1453,
+        "y": 1579,
         "w": 96,
         "h": 128
       },
@@ -3391,8 +3413,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/n/0",
       "frame": {
-        "x": 1938,
-        "y": 1677,
+        "x": 1550,
+        "y": 1579,
         "w": 96,
         "h": 128
       },
@@ -3413,8 +3435,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/n/1",
       "frame": {
-        "x": 1550,
-        "y": 1806,
+        "x": 1647,
+        "y": 1579,
         "w": 96,
         "h": 128
       },
@@ -3435,8 +3457,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/n/2",
       "frame": {
-        "x": 1647,
-        "y": 1708,
+        "x": 1744,
+        "y": 1676,
         "w": 96,
         "h": 128
       },
@@ -3457,8 +3479,8 @@
     {
       "filename": "boss-thorne-ashgrave/walk/n/3",
       "frame": {
-        "x": 1744,
-        "y": 1708,
+        "x": 1841,
+        "y": 1677,
         "w": 96,
         "h": 128
       },
@@ -3478,6 +3500,138 @@
     },
     {
       "filename": "boss-thorne-ashgrave/walk/e/0",
+      "frame": {
+        "x": 1938,
+        "y": 1677,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "duration": 120
+    },
+    {
+      "filename": "boss-thorne-ashgrave/walk/e/1",
+      "frame": {
+        "x": 1453,
+        "y": 1806,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "duration": 120
+    },
+    {
+      "filename": "boss-thorne-ashgrave/walk/e/2",
+      "frame": {
+        "x": 1550,
+        "y": 1708,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "duration": 120
+    },
+    {
+      "filename": "boss-thorne-ashgrave/walk/e/3",
+      "frame": {
+        "x": 1647,
+        "y": 1708,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "duration": 120
+    },
+    {
+      "filename": "boss-thorne-ashgrave/attack/s/0",
+      "frame": {
+        "x": 1744,
+        "y": 1805,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "duration": 80
+    },
+    {
+      "filename": "boss-thorne-ashgrave/attack/s/1",
+      "frame": {
+        "x": 1550,
+        "y": 1837,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "duration": 40
+    },
+    {
+      "filename": "boss-thorne-ashgrave/attack/s/2",
       "frame": {
         "x": 1647,
         "y": 1837,
@@ -3499,29 +3653,7 @@
       "duration": 120
     },
     {
-      "filename": "boss-thorne-ashgrave/walk/e/1",
-      "frame": {
-        "x": 1744,
-        "y": 1837,
-        "w": 96,
-        "h": 128
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 96,
-        "h": 128
-      },
-      "sourceSize": {
-        "w": 96,
-        "h": 128
-      },
-      "duration": 120
-    },
-    {
-      "filename": "boss-thorne-ashgrave/walk/e/2",
+      "filename": "boss-thorne-ashgrave/attack/s/3",
       "frame": {
         "x": 1841,
         "y": 1806,
@@ -3540,10 +3672,10 @@
         "w": 96,
         "h": 128
       },
-      "duration": 120
+      "duration": 60
     },
     {
-      "filename": "boss-thorne-ashgrave/walk/e/3",
+      "filename": "boss-thorne-ashgrave/attack/w/0",
       "frame": {
         "x": 1938,
         "y": 1806,
@@ -3562,57 +3694,13 @@
         "w": 96,
         "h": 128
       },
-      "duration": 120
-    },
-    {
-      "filename": "boss-the-king-below/idle/w/0",
-      "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 128,
-        "h": 160
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 128,
-        "h": 160
-      },
-      "sourceSize": {
-        "w": 128,
-        "h": 160
-      },
-      "duration": 600
-    },
-    {
-      "filename": "boss-the-king-below/idle/w/1",
-      "frame": {
-        "x": 0,
-        "y": 161,
-        "w": 128,
-        "h": 160
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 128,
-        "h": 160
-      },
-      "sourceSize": {
-        "w": 128,
-        "h": 160
-      },
-      "duration": 600
+      "duration": 80
     },
     {
       "filename": "boss-the-king-below/idle/n/0",
       "frame": {
         "x": 0,
-        "y": 322,
+        "y": 0,
         "w": 128,
         "h": 160
       },
@@ -3634,7 +3722,7 @@
       "filename": "boss-the-king-below/idle/n/1",
       "frame": {
         "x": 0,
-        "y": 483,
+        "y": 161,
         "w": 128,
         "h": 160
       },
@@ -3656,7 +3744,7 @@
       "filename": "boss-the-king-below/idle/e/0",
       "frame": {
         "x": 0,
-        "y": 644,
+        "y": 322,
         "w": 128,
         "h": 160
       },
@@ -3678,7 +3766,7 @@
       "filename": "boss-the-king-below/idle/e/1",
       "frame": {
         "x": 0,
-        "y": 805,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -3700,7 +3788,7 @@
       "filename": "boss-the-king-below/walk/s/0",
       "frame": {
         "x": 0,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -3722,7 +3810,7 @@
       "filename": "boss-the-king-below/walk/s/1",
       "frame": {
         "x": 0,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -3744,7 +3832,7 @@
       "filename": "boss-the-king-below/walk/s/2",
       "frame": {
         "x": 0,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -3766,7 +3854,7 @@
       "filename": "boss-the-king-below/walk/s/3",
       "frame": {
         "x": 0,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -3788,7 +3876,7 @@
       "filename": "boss-the-king-below/walk/w/0",
       "frame": {
         "x": 0,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -3810,7 +3898,7 @@
       "filename": "boss-the-king-below/walk/w/1",
       "frame": {
         "x": 0,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -3831,8 +3919,8 @@
     {
       "filename": "boss-the-king-below/walk/w/2",
       "frame": {
-        "x": 129,
-        "y": 0,
+        "x": 0,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -3853,8 +3941,8 @@
     {
       "filename": "boss-the-king-below/walk/w/3",
       "frame": {
-        "x": 258,
-        "y": 0,
+        "x": 0,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -3875,7 +3963,7 @@
     {
       "filename": "boss-the-king-below/walk/n/0",
       "frame": {
-        "x": 387,
+        "x": 129,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3897,7 +3985,7 @@
     {
       "filename": "boss-the-king-below/walk/n/1",
       "frame": {
-        "x": 516,
+        "x": 258,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3919,7 +4007,7 @@
     {
       "filename": "boss-the-king-below/walk/n/2",
       "frame": {
-        "x": 645,
+        "x": 387,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3941,7 +4029,7 @@
     {
       "filename": "boss-the-king-below/walk/n/3",
       "frame": {
-        "x": 774,
+        "x": 516,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3963,7 +4051,7 @@
     {
       "filename": "boss-the-king-below/walk/e/0",
       "frame": {
-        "x": 903,
+        "x": 645,
         "y": 0,
         "w": 128,
         "h": 160
@@ -3985,7 +4073,7 @@
     {
       "filename": "boss-the-king-below/walk/e/1",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 0,
         "w": 128,
         "h": 160
@@ -4007,7 +4095,7 @@
     {
       "filename": "boss-the-king-below/walk/e/2",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 0,
         "w": 128,
         "h": 160
@@ -4029,7 +4117,7 @@
     {
       "filename": "boss-the-king-below/walk/e/3",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 0,
         "w": 128,
         "h": 160
@@ -4051,7 +4139,7 @@
     {
       "filename": "boss-the-king-below/attack/s/0",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 0,
         "w": 128,
         "h": 160
@@ -4073,7 +4161,7 @@
     {
       "filename": "boss-the-king-below/attack/s/1",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 0,
         "w": 128,
         "h": 160
@@ -4095,7 +4183,7 @@
     {
       "filename": "boss-the-king-below/attack/s/2",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 0,
         "w": 128,
         "h": 160
@@ -4117,7 +4205,7 @@
     {
       "filename": "boss-the-king-below/attack/s/3",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 0,
         "w": 128,
         "h": 160
@@ -4139,8 +4227,8 @@
     {
       "filename": "boss-the-king-below/attack/w/0",
       "frame": {
-        "x": 129,
-        "y": 161,
+        "x": 1677,
+        "y": 0,
         "w": 128,
         "h": 160
       },
@@ -4161,8 +4249,8 @@
     {
       "filename": "boss-the-king-below/attack/w/1",
       "frame": {
-        "x": 129,
-        "y": 322,
+        "x": 1806,
+        "y": 0,
         "w": 128,
         "h": 160
       },
@@ -4184,7 +4272,7 @@
       "filename": "boss-the-king-below/attack/w/2",
       "frame": {
         "x": 129,
-        "y": 483,
+        "y": 161,
         "w": 128,
         "h": 160
       },
@@ -4206,7 +4294,7 @@
       "filename": "boss-the-king-below/attack/w/3",
       "frame": {
         "x": 129,
-        "y": 644,
+        "y": 322,
         "w": 128,
         "h": 160
       },
@@ -4228,7 +4316,7 @@
       "filename": "boss-the-king-below/attack/n/0",
       "frame": {
         "x": 129,
-        "y": 805,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -4250,7 +4338,7 @@
       "filename": "boss-the-king-below/attack/n/1",
       "frame": {
         "x": 129,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -4272,7 +4360,7 @@
       "filename": "boss-the-king-below/attack/n/2",
       "frame": {
         "x": 129,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -4294,7 +4382,7 @@
       "filename": "boss-the-king-below/attack/n/3",
       "frame": {
         "x": 129,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -4316,7 +4404,7 @@
       "filename": "boss-the-king-below/attack/e/0",
       "frame": {
         "x": 129,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -4338,7 +4426,7 @@
       "filename": "boss-the-king-below/attack/e/1",
       "frame": {
         "x": 129,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -4360,7 +4448,7 @@
       "filename": "boss-the-king-below/attack/e/2",
       "frame": {
         "x": 129,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -4381,8 +4469,8 @@
     {
       "filename": "boss-the-king-below/attack/e/3",
       "frame": {
-        "x": 258,
-        "y": 161,
+        "x": 129,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -4403,8 +4491,8 @@
     {
       "filename": "boss-the-unnamed-regent/idle/s/0",
       "frame": {
-        "x": 387,
-        "y": 161,
+        "x": 129,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -4425,7 +4513,7 @@
     {
       "filename": "boss-the-unnamed-regent/idle/s/1",
       "frame": {
-        "x": 516,
+        "x": 258,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4447,7 +4535,7 @@
     {
       "filename": "boss-the-unnamed-regent/idle/w/0",
       "frame": {
-        "x": 645,
+        "x": 387,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4469,7 +4557,7 @@
     {
       "filename": "boss-the-unnamed-regent/idle/w/1",
       "frame": {
-        "x": 774,
+        "x": 516,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4491,7 +4579,7 @@
     {
       "filename": "boss-the-unnamed-regent/idle/n/0",
       "frame": {
-        "x": 903,
+        "x": 645,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4513,7 +4601,7 @@
     {
       "filename": "boss-the-unnamed-regent/idle/n/1",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4535,7 +4623,7 @@
     {
       "filename": "boss-the-unnamed-regent/idle/e/0",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4557,7 +4645,7 @@
     {
       "filename": "boss-the-unnamed-regent/idle/e/1",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4579,7 +4667,7 @@
     {
       "filename": "boss-the-unnamed-regent/walk/s/0",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4601,7 +4689,7 @@
     {
       "filename": "boss-the-unnamed-regent/walk/s/1",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4623,7 +4711,7 @@
     {
       "filename": "boss-the-unnamed-regent/walk/s/2",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4645,7 +4733,7 @@
     {
       "filename": "boss-the-unnamed-regent/walk/s/3",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 161,
         "w": 128,
         "h": 160
@@ -4667,8 +4755,8 @@
     {
       "filename": "boss-the-unnamed-regent/walk/w/0",
       "frame": {
-        "x": 258,
-        "y": 322,
+        "x": 1677,
+        "y": 161,
         "w": 128,
         "h": 160
       },
@@ -4689,8 +4777,8 @@
     {
       "filename": "boss-the-unnamed-regent/walk/w/1",
       "frame": {
-        "x": 258,
-        "y": 483,
+        "x": 1806,
+        "y": 161,
         "w": 128,
         "h": 160
       },
@@ -4712,7 +4800,7 @@
       "filename": "boss-the-unnamed-regent/walk/w/2",
       "frame": {
         "x": 258,
-        "y": 644,
+        "y": 322,
         "w": 128,
         "h": 160
       },
@@ -4734,7 +4822,7 @@
       "filename": "boss-the-unnamed-regent/walk/w/3",
       "frame": {
         "x": 258,
-        "y": 805,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -4756,7 +4844,7 @@
       "filename": "boss-the-unnamed-regent/walk/n/0",
       "frame": {
         "x": 258,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -4778,7 +4866,7 @@
       "filename": "boss-the-unnamed-regent/walk/n/1",
       "frame": {
         "x": 258,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -4800,7 +4888,7 @@
       "filename": "boss-the-unnamed-regent/walk/n/2",
       "frame": {
         "x": 258,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -4822,7 +4910,7 @@
       "filename": "boss-the-unnamed-regent/walk/n/3",
       "frame": {
         "x": 258,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -4844,7 +4932,7 @@
       "filename": "boss-the-unnamed-regent/walk/e/0",
       "frame": {
         "x": 258,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -4866,7 +4954,7 @@
       "filename": "boss-the-unnamed-regent/walk/e/1",
       "frame": {
         "x": 258,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -4887,8 +4975,8 @@
     {
       "filename": "boss-the-unnamed-regent/walk/e/2",
       "frame": {
-        "x": 387,
-        "y": 322,
+        "x": 258,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -4909,8 +4997,8 @@
     {
       "filename": "boss-the-unnamed-regent/walk/e/3",
       "frame": {
-        "x": 516,
-        "y": 322,
+        "x": 258,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -4931,7 +5019,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/s/0",
       "frame": {
-        "x": 645,
+        "x": 387,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4953,7 +5041,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/s/1",
       "frame": {
-        "x": 774,
+        "x": 516,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4975,7 +5063,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/s/2",
       "frame": {
-        "x": 903,
+        "x": 645,
         "y": 322,
         "w": 128,
         "h": 160
@@ -4997,7 +5085,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/s/3",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 322,
         "w": 128,
         "h": 160
@@ -5019,7 +5107,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/w/0",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 322,
         "w": 128,
         "h": 160
@@ -5041,7 +5129,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/w/1",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 322,
         "w": 128,
         "h": 160
@@ -5063,7 +5151,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/w/2",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 322,
         "w": 128,
         "h": 160
@@ -5085,7 +5173,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/w/3",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 322,
         "w": 128,
         "h": 160
@@ -5107,7 +5195,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/n/0",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 322,
         "w": 128,
         "h": 160
@@ -5129,7 +5217,7 @@
     {
       "filename": "boss-the-unnamed-regent/attack/n/1",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 322,
         "w": 128,
         "h": 160
@@ -5151,8 +5239,8 @@
     {
       "filename": "boss-the-unnamed-regent/attack/n/2",
       "frame": {
-        "x": 387,
-        "y": 483,
+        "x": 1677,
+        "y": 322,
         "w": 128,
         "h": 160
       },
@@ -5173,8 +5261,8 @@
     {
       "filename": "boss-the-unnamed-regent/attack/n/3",
       "frame": {
-        "x": 387,
-        "y": 644,
+        "x": 1806,
+        "y": 322,
         "w": 128,
         "h": 160
       },
@@ -5196,7 +5284,7 @@
       "filename": "boss-the-unnamed-regent/attack/e/0",
       "frame": {
         "x": 387,
-        "y": 805,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -5218,7 +5306,7 @@
       "filename": "boss-the-unnamed-regent/attack/e/1",
       "frame": {
         "x": 387,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -5240,7 +5328,7 @@
       "filename": "boss-the-unnamed-regent/attack/e/2",
       "frame": {
         "x": 387,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -5262,7 +5350,7 @@
       "filename": "boss-the-unnamed-regent/attack/e/3",
       "frame": {
         "x": 387,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -5284,7 +5372,7 @@
       "filename": "boss-the-seat-itself/idle/s/0",
       "frame": {
         "x": 387,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -5306,7 +5394,7 @@
       "filename": "boss-the-seat-itself/idle/s/1",
       "frame": {
         "x": 387,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -5328,7 +5416,7 @@
       "filename": "boss-the-seat-itself/idle/w/0",
       "frame": {
         "x": 387,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -5349,8 +5437,8 @@
     {
       "filename": "boss-the-seat-itself/idle/w/1",
       "frame": {
-        "x": 516,
-        "y": 483,
+        "x": 387,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -5371,8 +5459,8 @@
     {
       "filename": "boss-the-seat-itself/idle/n/0",
       "frame": {
-        "x": 516,
-        "y": 644,
+        "x": 387,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -5394,7 +5482,7 @@
       "filename": "boss-the-seat-itself/idle/n/1",
       "frame": {
         "x": 516,
-        "y": 805,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -5416,7 +5504,7 @@
       "filename": "boss-the-seat-itself/idle/e/0",
       "frame": {
         "x": 516,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -5438,7 +5526,7 @@
       "filename": "boss-the-seat-itself/idle/e/1",
       "frame": {
         "x": 516,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -5460,7 +5548,7 @@
       "filename": "boss-the-seat-itself/walk/s/0",
       "frame": {
         "x": 516,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -5482,7 +5570,7 @@
       "filename": "boss-the-seat-itself/walk/s/1",
       "frame": {
         "x": 516,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -5504,7 +5592,7 @@
       "filename": "boss-the-seat-itself/walk/s/2",
       "frame": {
         "x": 516,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -5526,7 +5614,7 @@
       "filename": "boss-the-seat-itself/walk/s/3",
       "frame": {
         "x": 516,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -5547,8 +5635,8 @@
     {
       "filename": "boss-the-seat-itself/walk/w/0",
       "frame": {
-        "x": 645,
-        "y": 483,
+        "x": 516,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -5569,8 +5657,8 @@
     {
       "filename": "boss-the-seat-itself/walk/w/1",
       "frame": {
-        "x": 774,
-        "y": 483,
+        "x": 516,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -5591,7 +5679,7 @@
     {
       "filename": "boss-the-seat-itself/walk/w/2",
       "frame": {
-        "x": 903,
+        "x": 645,
         "y": 483,
         "w": 128,
         "h": 160
@@ -5613,7 +5701,7 @@
     {
       "filename": "boss-the-seat-itself/walk/w/3",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 483,
         "w": 128,
         "h": 160
@@ -5635,7 +5723,7 @@
     {
       "filename": "boss-the-seat-itself/walk/n/0",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 483,
         "w": 128,
         "h": 160
@@ -5657,7 +5745,7 @@
     {
       "filename": "boss-the-seat-itself/walk/n/1",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 483,
         "w": 128,
         "h": 160
@@ -5679,7 +5767,7 @@
     {
       "filename": "boss-the-seat-itself/walk/n/2",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 483,
         "w": 128,
         "h": 160
@@ -5701,7 +5789,7 @@
     {
       "filename": "boss-the-seat-itself/walk/n/3",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 483,
         "w": 128,
         "h": 160
@@ -5723,7 +5811,7 @@
     {
       "filename": "boss-the-seat-itself/walk/e/0",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 483,
         "w": 128,
         "h": 160
@@ -5745,7 +5833,7 @@
     {
       "filename": "boss-the-seat-itself/walk/e/1",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 483,
         "w": 128,
         "h": 160
@@ -5767,8 +5855,8 @@
     {
       "filename": "boss-the-seat-itself/walk/e/2",
       "frame": {
-        "x": 645,
-        "y": 644,
+        "x": 1677,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -5789,8 +5877,8 @@
     {
       "filename": "boss-the-seat-itself/walk/e/3",
       "frame": {
-        "x": 645,
-        "y": 805,
+        "x": 1806,
+        "y": 483,
         "w": 128,
         "h": 160
       },
@@ -5812,7 +5900,7 @@
       "filename": "boss-the-seat-itself/attack/s/0",
       "frame": {
         "x": 645,
-        "y": 966,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -5834,7 +5922,7 @@
       "filename": "boss-the-seat-itself/attack/s/1",
       "frame": {
         "x": 645,
-        "y": 1127,
+        "y": 805,
         "w": 128,
         "h": 160
       },
@@ -5856,7 +5944,7 @@
       "filename": "boss-the-seat-itself/attack/s/2",
       "frame": {
         "x": 645,
-        "y": 1288,
+        "y": 966,
         "w": 128,
         "h": 160
       },
@@ -5878,7 +5966,7 @@
       "filename": "boss-the-seat-itself/attack/s/3",
       "frame": {
         "x": 645,
-        "y": 1449,
+        "y": 1127,
         "w": 128,
         "h": 160
       },
@@ -5900,7 +5988,7 @@
       "filename": "boss-the-seat-itself/attack/w/0",
       "frame": {
         "x": 645,
-        "y": 1610,
+        "y": 1288,
         "w": 128,
         "h": 160
       },
@@ -5922,7 +6010,7 @@
       "filename": "boss-the-seat-itself/attack/w/1",
       "frame": {
         "x": 645,
-        "y": 1771,
+        "y": 1449,
         "w": 128,
         "h": 160
       },
@@ -5943,8 +6031,8 @@
     {
       "filename": "boss-the-seat-itself/attack/w/2",
       "frame": {
-        "x": 774,
-        "y": 644,
+        "x": 645,
+        "y": 1610,
         "w": 128,
         "h": 160
       },
@@ -5965,8 +6053,8 @@
     {
       "filename": "boss-the-seat-itself/attack/w/3",
       "frame": {
-        "x": 903,
-        "y": 644,
+        "x": 645,
+        "y": 1771,
         "w": 128,
         "h": 160
       },
@@ -5987,7 +6075,7 @@
     {
       "filename": "boss-the-seat-itself/attack/n/0",
       "frame": {
-        "x": 1032,
+        "x": 774,
         "y": 644,
         "w": 128,
         "h": 160
@@ -6009,7 +6097,7 @@
     {
       "filename": "boss-the-seat-itself/attack/n/1",
       "frame": {
-        "x": 1161,
+        "x": 903,
         "y": 644,
         "w": 128,
         "h": 160
@@ -6031,7 +6119,7 @@
     {
       "filename": "boss-the-seat-itself/attack/n/2",
       "frame": {
-        "x": 1290,
+        "x": 1032,
         "y": 644,
         "w": 128,
         "h": 160
@@ -6053,7 +6141,7 @@
     {
       "filename": "boss-the-seat-itself/attack/n/3",
       "frame": {
-        "x": 1419,
+        "x": 1161,
         "y": 644,
         "w": 128,
         "h": 160
@@ -6075,7 +6163,7 @@
     {
       "filename": "boss-the-seat-itself/attack/e/0",
       "frame": {
-        "x": 1548,
+        "x": 1290,
         "y": 644,
         "w": 128,
         "h": 160
@@ -6097,7 +6185,7 @@
     {
       "filename": "boss-the-seat-itself/attack/e/1",
       "frame": {
-        "x": 1677,
+        "x": 1419,
         "y": 644,
         "w": 128,
         "h": 160
@@ -6119,7 +6207,7 @@
     {
       "filename": "boss-the-seat-itself/attack/e/2",
       "frame": {
-        "x": 1806,
+        "x": 1548,
         "y": 644,
         "w": 128,
         "h": 160
@@ -6141,8 +6229,8 @@
     {
       "filename": "boss-the-seat-itself/attack/e/3",
       "frame": {
-        "x": 774,
-        "y": 805,
+        "x": 1677,
+        "y": 644,
         "w": 128,
         "h": 160
       },
@@ -6227,495 +6315,513 @@
         "direction": "forward"
       },
       {
-        "name": "family-c-cap/attack/s",
+        "name": "class-warrior/idle/w",
         "from": 10,
         "to": 11,
         "direction": "forward"
       },
       {
-        "name": "family-c-cap/attack/w",
+        "name": "class-warrior/idle/n",
         "from": 12,
+        "to": 13,
+        "direction": "forward"
+      },
+      {
+        "name": "family-c-cap/attack/s",
+        "from": 14,
         "to": 15,
         "direction": "forward"
       },
       {
-        "name": "family-c-cap/attack/n",
+        "name": "family-c-cap/attack/w",
         "from": 16,
         "to": 19,
         "direction": "forward"
       },
       {
-        "name": "family-c-cap/attack/e",
+        "name": "family-c-cap/attack/n",
         "from": 20,
         "to": 23,
         "direction": "forward"
       },
       {
-        "name": "family-d-cap/idle/s",
+        "name": "family-c-cap/attack/e",
         "from": 24,
-        "to": 25,
-        "direction": "forward"
-      },
-      {
-        "name": "family-d-cap/idle/w",
-        "from": 26,
         "to": 27,
         "direction": "forward"
       },
       {
-        "name": "family-d-cap/idle/n",
+        "name": "family-d-cap/idle/s",
         "from": 28,
         "to": 29,
         "direction": "forward"
       },
       {
-        "name": "family-d-cap/idle/e",
+        "name": "family-d-cap/idle/w",
         "from": 30,
         "to": 31,
         "direction": "forward"
       },
       {
-        "name": "family-d-cap/walk/s",
+        "name": "family-d-cap/idle/n",
         "from": 32,
+        "to": 33,
+        "direction": "forward"
+      },
+      {
+        "name": "family-d-cap/idle/e",
+        "from": 34,
         "to": 35,
         "direction": "forward"
       },
       {
-        "name": "family-d-cap/walk/w",
+        "name": "family-d-cap/walk/s",
         "from": 36,
         "to": 39,
         "direction": "forward"
       },
       {
-        "name": "family-d-cap/walk/n",
+        "name": "family-d-cap/walk/w",
         "from": 40,
         "to": 43,
         "direction": "forward"
       },
       {
-        "name": "family-d-cap/walk/e",
+        "name": "family-d-cap/walk/n",
         "from": 44,
         "to": 47,
         "direction": "forward"
       },
       {
-        "name": "family-d-cap/attack/s",
+        "name": "family-d-cap/walk/e",
         "from": 48,
         "to": 51,
         "direction": "forward"
       },
       {
-        "name": "boss-brutus-stonehand/attack/n",
+        "name": "family-d-cap/attack/s",
         "from": 52,
-        "to": 53,
+        "to": 52,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-brutus-stonehand/attack/n",
+        "from": 53,
+        "to": 54,
         "direction": "forward"
       },
       {
         "name": "boss-brutus-stonehand/attack/e",
-        "from": 54,
-        "to": 57,
+        "from": 55,
+        "to": 58,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/idle/s",
-        "from": 58,
-        "to": 59,
+        "from": 59,
+        "to": 60,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/idle/w",
-        "from": 60,
-        "to": 61,
+        "from": 61,
+        "to": 62,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/idle/n",
-        "from": 62,
-        "to": 63,
+        "from": 63,
+        "to": 64,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/idle/e",
-        "from": 64,
-        "to": 65,
+        "from": 65,
+        "to": 66,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/walk/s",
-        "from": 66,
-        "to": 69,
+        "from": 67,
+        "to": 70,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/walk/w",
-        "from": 70,
-        "to": 73,
+        "from": 71,
+        "to": 74,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/walk/n",
-        "from": 74,
-        "to": 77,
+        "from": 75,
+        "to": 78,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/walk/e",
-        "from": 78,
-        "to": 81,
+        "from": 79,
+        "to": 82,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/attack/s",
-        "from": 82,
-        "to": 85,
+        "from": 83,
+        "to": 86,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/attack/w",
-        "from": 86,
-        "to": 89,
+        "from": 87,
+        "to": 90,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/attack/n",
-        "from": 90,
-        "to": 93,
+        "from": 91,
+        "to": 94,
         "direction": "forward"
       },
       {
         "name": "boss-skarn-the-burning/attack/e",
-        "from": 94,
-        "to": 97,
+        "from": 95,
+        "to": 98,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/idle/s",
-        "from": 98,
-        "to": 99,
+        "from": 99,
+        "to": 100,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/idle/w",
-        "from": 100,
-        "to": 101,
+        "from": 101,
+        "to": 102,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/idle/n",
-        "from": 102,
-        "to": 103,
+        "from": 103,
+        "to": 104,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/idle/e",
-        "from": 104,
-        "to": 105,
+        "from": 105,
+        "to": 106,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/walk/s",
-        "from": 106,
-        "to": 109,
+        "from": 107,
+        "to": 110,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/walk/w",
-        "from": 110,
-        "to": 113,
+        "from": 111,
+        "to": 114,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/walk/n",
-        "from": 114,
-        "to": 117,
+        "from": 115,
+        "to": 118,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/walk/e",
-        "from": 118,
-        "to": 121,
+        "from": 119,
+        "to": 122,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/attack/s",
-        "from": 122,
-        "to": 125,
+        "from": 123,
+        "to": 126,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/attack/w",
-        "from": 126,
-        "to": 129,
+        "from": 127,
+        "to": 130,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/attack/n",
-        "from": 130,
-        "to": 133,
+        "from": 131,
+        "to": 134,
         "direction": "forward"
       },
       {
         "name": "boss-the-gilded-wyrm/attack/e",
-        "from": 134,
-        "to": 137,
+        "from": 135,
+        "to": 138,
         "direction": "forward"
       },
       {
         "name": "boss-thorne-ashgrave/idle/s",
-        "from": 138,
-        "to": 139,
+        "from": 139,
+        "to": 140,
         "direction": "forward"
       },
       {
         "name": "boss-thorne-ashgrave/idle/w",
-        "from": 140,
-        "to": 141,
+        "from": 141,
+        "to": 142,
         "direction": "forward"
       },
       {
         "name": "boss-thorne-ashgrave/idle/n",
-        "from": 142,
-        "to": 143,
+        "from": 143,
+        "to": 144,
         "direction": "forward"
       },
       {
         "name": "boss-thorne-ashgrave/idle/e",
-        "from": 144,
-        "to": 145,
+        "from": 145,
+        "to": 146,
         "direction": "forward"
       },
       {
         "name": "boss-thorne-ashgrave/walk/s",
-        "from": 146,
-        "to": 149,
+        "from": 147,
+        "to": 150,
         "direction": "forward"
       },
       {
         "name": "boss-thorne-ashgrave/walk/w",
-        "from": 150,
-        "to": 153,
+        "from": 151,
+        "to": 154,
         "direction": "forward"
       },
       {
         "name": "boss-thorne-ashgrave/walk/n",
-        "from": 154,
-        "to": 157,
+        "from": 155,
+        "to": 158,
         "direction": "forward"
       },
       {
         "name": "boss-thorne-ashgrave/walk/e",
-        "from": 158,
-        "to": 161,
+        "from": 159,
+        "to": 162,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/idle/w",
-        "from": 162,
-        "to": 163,
+        "name": "boss-thorne-ashgrave/attack/s",
+        "from": 163,
+        "to": 166,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/idle/n",
-        "from": 164,
-        "to": 165,
-        "direction": "forward"
-      },
-      {
-        "name": "boss-the-king-below/idle/e",
-        "from": 166,
+        "name": "boss-thorne-ashgrave/attack/w",
+        "from": 167,
         "to": 167,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/walk/s",
+        "name": "boss-the-king-below/idle/n",
         "from": 168,
+        "to": 169,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-the-king-below/idle/e",
+        "from": 170,
         "to": 171,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/walk/w",
+        "name": "boss-the-king-below/walk/s",
         "from": 172,
         "to": 175,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/walk/n",
+        "name": "boss-the-king-below/walk/w",
         "from": 176,
         "to": 179,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/walk/e",
+        "name": "boss-the-king-below/walk/n",
         "from": 180,
         "to": 183,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/attack/s",
+        "name": "boss-the-king-below/walk/e",
         "from": 184,
         "to": 187,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/attack/w",
+        "name": "boss-the-king-below/attack/s",
         "from": 188,
         "to": 191,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/attack/n",
+        "name": "boss-the-king-below/attack/w",
         "from": 192,
         "to": 195,
         "direction": "forward"
       },
       {
-        "name": "boss-the-king-below/attack/e",
+        "name": "boss-the-king-below/attack/n",
         "from": 196,
         "to": 199,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/idle/s",
+        "name": "boss-the-king-below/attack/e",
         "from": 200,
-        "to": 201,
-        "direction": "forward"
-      },
-      {
-        "name": "boss-the-unnamed-regent/idle/w",
-        "from": 202,
         "to": 203,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/idle/n",
+        "name": "boss-the-unnamed-regent/idle/s",
         "from": 204,
         "to": 205,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/idle/e",
+        "name": "boss-the-unnamed-regent/idle/w",
         "from": 206,
         "to": 207,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/walk/s",
+        "name": "boss-the-unnamed-regent/idle/n",
         "from": 208,
+        "to": 209,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-the-unnamed-regent/idle/e",
+        "from": 210,
         "to": 211,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/walk/w",
+        "name": "boss-the-unnamed-regent/walk/s",
         "from": 212,
         "to": 215,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/walk/n",
+        "name": "boss-the-unnamed-regent/walk/w",
         "from": 216,
         "to": 219,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/walk/e",
+        "name": "boss-the-unnamed-regent/walk/n",
         "from": 220,
         "to": 223,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/attack/s",
+        "name": "boss-the-unnamed-regent/walk/e",
         "from": 224,
         "to": 227,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/attack/w",
+        "name": "boss-the-unnamed-regent/attack/s",
         "from": 228,
         "to": 231,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/attack/n",
+        "name": "boss-the-unnamed-regent/attack/w",
         "from": 232,
         "to": 235,
         "direction": "forward"
       },
       {
-        "name": "boss-the-unnamed-regent/attack/e",
+        "name": "boss-the-unnamed-regent/attack/n",
         "from": 236,
         "to": 239,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/idle/s",
+        "name": "boss-the-unnamed-regent/attack/e",
         "from": 240,
-        "to": 241,
-        "direction": "forward"
-      },
-      {
-        "name": "boss-the-seat-itself/idle/w",
-        "from": 242,
         "to": 243,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/idle/n",
+        "name": "boss-the-seat-itself/idle/s",
         "from": 244,
         "to": 245,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/idle/e",
+        "name": "boss-the-seat-itself/idle/w",
         "from": 246,
         "to": 247,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/walk/s",
+        "name": "boss-the-seat-itself/idle/n",
         "from": 248,
+        "to": 249,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-the-seat-itself/idle/e",
+        "from": 250,
         "to": 251,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/walk/w",
+        "name": "boss-the-seat-itself/walk/s",
         "from": 252,
         "to": 255,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/walk/n",
+        "name": "boss-the-seat-itself/walk/w",
         "from": 256,
         "to": 259,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/walk/e",
+        "name": "boss-the-seat-itself/walk/n",
         "from": 260,
         "to": 263,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/attack/s",
+        "name": "boss-the-seat-itself/walk/e",
         "from": 264,
         "to": 267,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/attack/w",
+        "name": "boss-the-seat-itself/attack/s",
         "from": 268,
         "to": 271,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/attack/n",
+        "name": "boss-the-seat-itself/attack/w",
         "from": 272,
         "to": 275,
         "direction": "forward"
       },
       {
-        "name": "boss-the-seat-itself/attack/e",
+        "name": "boss-the-seat-itself/attack/n",
         "from": 276,
         "to": 279,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-the-seat-itself/attack/e",
+        "from": 280,
+        "to": 283,
         "direction": "forward"
       }
     ]

@@ -9,80 +9,90 @@ asset contracts only grow.
 Scores are own / blind, out of 10; the bar (`review.approveMin`) is 6.5 on the blind score. Source: `artgen status`
 and the roster reviews in `art/ledger.jsonl`, October 18, 2026.
 
-## Below the bar (28)
+## Below the bar (0)
 
-| Asset | What it is | Final | Score | Proposed fix |
-| --- | --- | --- | --- | --- |
-| terrain-water-shallow | shallow water | finish.v1 | 6 / 4.5 | Start again from `artgen texture water`; lighter, clearer ripples so it reads apart from deep water |
-| family-l | lizards and lizardmen | finish.v1 | 5 / 4.5 | Redraw on the quadruped rig: splayed legs and a long tail that separate from the body |
-| terrain-water-deep | deep water | finish.v2 | 6.5 / 5 | Start again from `artgen texture water`, darker and calmer than shallow |
-| terrain-teleporter | teleporter ring | finish.v2 | 6.5 / 5 | Lower the two back stones to the 0.1 m brief so it reads as a ring on the floor, not an altar |
-| family-k | kobolds | finish.v2 | 5.5 / 5 | Thicken the body and push the snout and tail so it holds up at 1x |
-| terrain-stairs-down | stairs down | finish.v2 | 6 / 5.5 | Ship the best version (base.v3 scored 7) or redraw with a darker, clearer opening |
-| terrain-debris | rubble | finish.v2 | 6.5 / 5.5 | Add dirt clumps between the stones now that props have the dirt ramp; tone down the white highlights |
-| class-thief | thief | finish.v1 | 6.5 / 5.5 | Darken the torso to cloth or leather so it no longer reads as bare skin |
-| family-g-cap | giants | finish.v2 | 6.5 / 5.5 | Grim, not villager: armour or hides, and the colour token (not skin) as the main body colour |
-| family-i-cap | insect swarms | finish.v2 | 6.5 / 5.5 | Redraw on the flyer rig: a loose cloud of wings over a ground shadow |
-| family-t-cap | trolls | finish.v2 | 6.5 / 5.5 | Lankier than the ogre: longer arms, stooped, a thinner trunk |
-| family-w-cap | wraiths | finish.v1 | 6.5 / 5.5 | Ragged trailing hem and a clear hooded head; check it in the scene view against dark floors |
-| family-b | bats | finish.v1 | 5.5 / 5.5 | Redraw on the flyer rig with a wider wingspan and ears |
-| family-e | eels | finish.v2 | 5.5 / 5.5 | Redraw on the serpent rig with a fin and gape; check contrast on dark floors in the scene view |
-| family-f | fungus horrors | finish.v1 | 6 / 5.5 | A clear mushroom cap and stalk silhouette, not a small humanoid |
-| family-r | rats | finish.v2 | 5 / 5.5 | Redraw on the quadruped rig: ears, snout and a thin tail apart from the lizard |
-| terrain-floor | floor | finish.v2 | 7 / 6 | Keep unless the in-game screenshot shows banding; the blind miss is small |
-| terrain-stairs-up | stairs up | finish.v2 | 7 / 6 | Keep, or ship the best version |
-| class-priest | priest | finish.v1 | 6.5 / 6 | A flowing robe with a tapered hem; the straight striped box breaks the robe rule |
-| class-sorcerer | sorcerer | finish.v1 | 7 / 6 | Its own silhouette among the casters (see the caster note below); smaller, dimmer glow |
-| class-beastmaster | beastmaster | finish.v2 | 6.5 / 6 | Drop the horned helm (the barbarian's); a bigger bird or a beast at heel that reads at 1x |
-| family-d-cap | dragons | finish.v1 | 5 / 6 | Redraw on the large rig at the full 4 m: a clear neck, head and wings, taller than the hydra |
-| family-h-cap | hydras | finish.v2 | 5.5 / 6 | Redraw on the large rig with separate necks |
-| family-v-cap | vampires | finish.v1 | 6 / 6 | A tall cloaked figure; shrink the wings and make the colour token the main body colour |
-| family-y-cap | bears | finish.v2 | 6 / 6 | Redraw on the quadruped rig at its 1.6 m: a shoulder hump, head, snout and ears |
-| family-o | orcs | finish.v2 | 6.5 / 6 | A clear upright warrior silhouette with a weapon; lose the winged or big-eared look |
-| family-q | wolves and hounds | finish.v2 | 5.5 / 6 | Redraw on the quadruped rig with the head and legs raised, apart from the lizard |
-| npc-trader | trader | finish.v1 | 6 / 6 | A pack or laden frame on the back so the role reads at 1x |
+The art redo wave 3 (November 21, 2026) took the 7 terrain rows: Robert approved the new teleporter (base.v8, 7 / 6.5),
+stairs down (base.v5, 7 / 6.5) and shallow water (base.v7, 6.5 / 6), and kept the shipped floor, stairs up, deep water
+and rubble, so none of the terrain is on this list any more. Wave 4 (November 26, 2026) took the thief and
+beastmaster (approved, 6 / 6.5 and 6.5 / 6.5) and the sorcerer (Robert kept the shipped one after the bareheaded
+redraw missed the blind check twice), and Robert approved the new priest (6.5 / 6.5), warlock (7 / 6.5) and trader
+(6.5 / 6). artgen's shape gate (image_tools issue #68) held those three back until November 30, 2026, when Robert
+approved the outline the gate was waiting on, and they shipped. Wave 5 (November 27, 2026) took the nine small families: Robert approved the new lizard (6 / 6.5), rat (6.5 / 7), bat (5.5 / 6.5), eel (5.5 / 6.5), fungus horror (6.5 / 6.5), kobold (5 / 5.5) and insect swarm (6 / 6), and kept the shipped wolf and bear after their redraws only tied them on the blind check.
+Wave 6 (November 30, 2026) took the eight large families: Robert approved the new giant (6.5 / 6.5), troll (6 / 6.5),
+vampire (6.5 / 6.5), hydra (6.5 / 6.5), golem (6 / 6.5), dragon (6.5 / 6.5), orc (6.5 / 6.5) and wraith (6.5 / 6). The
+wraith is still under the bar: both reviewers find it small, and its brief height (2 m) caps it at 36 px; a larger
+brief height (about 2.7 m) would let it grow.
 
 ## Lineup notes on assets above the bar
 
-- **The casters look alike:** illusionist, sorcerer, warlock (and necromancer and hermit) share a hooded robe and a
-  glowing hand. Give each its own headgear or held item, and let only one carry a bright glow.
-- **The bandit** doesn't read as hostile next to the other people.
+- **The casters look alike:** done in wave 4 for the illusionist (brimmed hat, half mask, split cape, mirror),
+  necromancer (deep cowl, skull staff) and hermit (bent old man, beard, stick); the sorcerer keeps its red robe and
+  orb as the one glowing caster; the new warlock (horned hood) shipped on November 30, 2026.
 - **The golem** (family-c-cap) reads as a mech; with the metal and stone ramps now allowed for creatures, redraw it in
-  stone or iron.
-- **The giant's recolour ramp** covers a small area, so the per-row colour barely shows (see family-g-cap above).
+  stone or iron. Done in wave 6 (stone, glowing eye slits).
+- **The giant's recolour ramp** covers a small area, so the per-row colour barely shows. Wave 6 made the hides and jerkin the leather recolour ramp.
 
-## Batch 3: not approved, below the bar (24)
+## Batch 3: not approved, below the bar (13)
 
-Task 6.7 ran one capped revision per asset (October 23, 2026). Robert approved the 21 above the bar and sent these 24 here. They are not exported, so the game draws their glyph until a redo is approved.
+Task 6.7 ran one capped revision per asset (October 23, 2026). Robert approved the 21 above the bar and sent these 24 here. The art redo wave 1 (November 20, 2026) approved 7 more (coins, gems, weapon, book, bolt, push, die lost); the 5 floor items and effects it left below the bar carry its notes. Wave 2 (November 21, 2026) approved 4 more (sign, sarcophagus, Spirit Totem, cursed); the 3 features and 5 status icons it left carry its notes, after one revision and one retry each. They are not exported, so the game draws their glyph until a redo is approved.
 
 | Asset | Final | Score | Proposed fix |
 | --- | --- | --- | --- |
-| feature-altar | base.v3 | 6 / 5.5 | issue: blind re-score 5.5 is under 6.5: Works: clean stone ramp, correct iso top-lit, outline and ground contact fine, offered state's candles add the only light. Biggest problem: reads as a squat stone cube/crate, not an altar - near-cubic two-tier block with no overhanging mensa slab, no recessed pedestal, the brown-red top/left-face patch reads as rust or a stain rather than an altar cloth; silhouette is a rounded hexagon blob. Next: widen and lower into a long slab (like the anchor) overhanging a narrower stepped plinth, make the cloth a clear draped runner with a hanging fold on the front face, make offerings small candles/bowl rather than square blocks. |
-| feature-sarcophagus | finish.v1 | 6.5 / 5 | base revision: taper the body (wider at head end, coffin profile), add a carved effigy/cross relief and banded plinth on the lid, and for open slide the lid diagonally off one end showing a dark interior cavity |
-| feature-rune | finish.v1 | 7 / 6 | base revision: redraw as an open angular rune (straight strokes, no creature-like body loop) inside a faint foreshortened circle, drop the outer outline for a carved inner-shadow edge (selective line), keep the glow core to 1-2 bright pixels |
-| feature-sign | finish.v2 | 7 / 5.5 | base revision: put the face on the mid wood steps with a darker grain line, cut the letters as 2 rows of 1 px dark strokes along the plane, thicken the rim to 2 px with corner nails |
-| feature-wall-rune | finish.v1 | 7.5 / 6 | base revision: cut the rune in (dark inner groove + 1px light lower lip, no full outer outline) so spent reads as an engraving on stone, give it a more angular multi-stroke rune shape, and keep the dormant glow to the groove core with a one-step accent halo |
-| feature-spirit-totem | finish.v1 | 7.5 / 5.5 | base revision: narrow the shaft to ~10-12px with wings only at the top, separate 2-3 faces with lit brow/nose planes and fewer dark interior lines, sit it on a wider stone plinth reading on the floor diamond's bottom 16 rows |
-| family-coins | base.v1 | 7 / 4 | next change (base): rebuild as a spill of 5-7 flat iso ellipses (about 5x3 px each) with a short stack of 3-4 at the back, using the gold ramp (light rim top-left, dark underside band), a 1-2 px specular glint on the top coin, scattered unevenly across the diamond rather than a tight block |
-| family-gems | finish.v2 | 7 / 6 | recolour the tan stone to a gem hue with a pointed pavilion, add a bright table facet and darker pavilion facets to each gem, and a 1px sparkle highlight so the pile reads at 1x |
-| family-weapon | base.v1 | 7.5 / 5.5 | lengthen the blade to about two thirds of the item, taper it to a 1-2px point, make the crossguard a thin bar across the blade, shrink the grip and pommel, and centre it on the diamond |
-| family-armour | base.v1 | 6 / 6 | add a ring-mail texture (alternating light/mid 1px rows across the top face), a visible fold line and a sleeve edge, and darken the neck opening to the metal shadow step instead of brown |
-| family-clothing | base.v1 | 6 / 5.5 | make it one clean rounded folded rectangle in a single cloth ramp with one or two soft fold lines, drop the brown side (use the cloth shadow step), keep the clasp as a 2px accent on the front edge, clean stray pixels on the right end |
-| family-book | base.v1 | 7 / 5 | make the cover a dark leather or cloth ramp with a 1px lighter border or clasp, give the near long side and front edge a pale 1-row page band between two cover lines, and clear the stray dark pixels on the top face |
-| family-ammunition | base.v2 | 7 / 6 | lay the bundle flat along the iso diagonal with 3-4 shafts splayed slightly, heads at one end and fletching at the other, and keep the cord as a 1px light-leather band across the middle |
-| family-quest-item | base.v2 | 7 / 6 | break the outline with a knotted cord tie and a loose cloth flap or tuft at the top, thin the cord to 1px wrapped diagonally, and give the cloth a fold or two so the object inside shows its shape |
-| fx-miss | base.v2 | 7 / 5 | base revision - replace the arc with a rounded dust cloud (2-3 overlapping blobs) on the dirt/stone ramp, lighter values, growing f1-f3 and thinning/breaking apart on f4; keep a 1-2px spray of grit, drop the blade arc |
-| fx-bolt | base.v1 | 7 / 6 | base revision - drop the fin pixels, make the head a pointed light core (glow light) with a 1px flicker ring that pulses f1-f4, let the tail break into 2-3 trailing sparks on alternate frames; trim the dark outline clusters along the tail |
-| fx-push | base.v1 | 6.5 / 6 | base revision - make the wave a thin 2px arc (cream edge, slate trailing band) with 1-2 fainter echo arcs behind it, widen and move it 3-4px per frame and fade/break it on f4; drop the regular horizontal streaks or make them uneven and shorter |
-| fx-die-lost | base.v2 | 7 / 6 | base revision - draw a small iso cube (light top face with 1 pip, two shaded side faces with pips on the stone/skin-light ramp), crack it on f2-f3 and on f4 push the two halves 2-3px apart with a tilt and a couple of chip pixels; clean the stray dark pixels in the crack |
-| icon-poisoned | base.v2 | 5 / 6 | curve the fang (hooked tip, 1px narrower near the root) and colour the two drips in the brightest green/grass step so they read as venom, keep them separate from the tip by 1px |
-| icon-slowed | base.v2 | 6.5 / 6 | round the shell's corners (cut x3,y1 and x7,y5 to outline), lengthen the body forward and add a 1px eye-stalk pair above the head at x1,y0-1 |
-| icon-hasted | base.v2 | 5.5 / 5 | draw an L-shaped boot (3px shaft up the left, toe pointing right along the bottom row) in the leather ramp and attach a smaller 2-3 feather wing to the heel/back of the shaft |
-| icon-asleep | base.v1 | 4.5 / 6 | cut it to a downward-curving lid arc (top half only, open below), make the lash line a single curved dark row with 3 ticks, and lift the top edge to the highlight step so the lid shape leads |
-| icon-held | base.v2 | 6 / 5.5 | draw a U-shaped shackle (rounded 1px-thick bar over an open cuff) with one short chain link hanging off it, round the ring corners and give the metal one highlight pixel on the upper left |
-| icon-cursed | base.v1 | 7 / 5.5 | round the ring's corners, end both arcs cleanly at a 1-2px diagonal gap at upper right with the outline closing each end, and drop the outline around the empty gap |
+| feature-altar | base.v6 | 6 / - | Wave 2: v6 (cloth runner, candles) still a crate at 1x; retry v7 went long and low and read as a bench (own 6). Reviewers disagree on proportion: try the anchor's height with a clearly recessed pedestal and an offering bowl. |
+| feature-rune | base.v5 | 6.5 / 5.5 | Wave 2: v5 lies flat (no longer a creature) but the zigzag reads as a crack and the dark ring vanishes; retry v6 (own 6) became a pressure plate with an arrow, because the line check (85% of edge pixels outline) forced a filled disc. Needs a carved look the line check allows. |
+| feature-wall-rune | base.v7 | 6.5 / 5.5 | Wave 2: v6 dagaz read as a bow tie, v7 fehu as a twig on a pole; both look pasted on, not carved, because the line check keeps the full outline. Same blocker as the floor rune. |
+| family-armour | base.v1 | 6 / 6 | Wave 1 (Nov 20): v3 front-on shirt (blind 5) and v4 1px checker (own 4.5, a speckled rock) both lost to v1. Keep v1's flat folded pose, smaller; mail as 2px ring clusters, not a 1px checker; sleeves, collar notch and hem |
+| family-clothing | base.v4 | 7 / 5.5 | Wave 1: still reads as a pillow or flat stone. Stacked fold layers with a darker band, a hood or collar flap at the gold clasp, highlight only on the lit rim |
+| family-ammunition | base.v2 | 7 / 6 | Wave 1: flat bundles v3/v4 (blind 5.5) read as sticks with the same pale ends. Distinct metal arrowheads at one end, splayed cloth or accent fletching at the other, 3-4 clean shafts with dark gaps, ends fanned like a sheaf |
+| family-quest-item | base.v2 | 7 / 6 | Wave 1: v3 read as a bottle, v4 as rubble (own 5). Big cloth planes (light top, mid side, dark under), one unbroken cord with a knot, a raised tied end or tag |
+| fx-miss | base.v4 | 6.5 / 6 | Wave 1: reads as snow or rock mounds. Needs warm dusty grey-brown and an open (not closed) outline; effects lack stone/dirt ramps and the line gate wants a dark outline, so this needs a direction decision first |
+| icon-poisoned | base.v3 | 6 / - | Wave 2: the curved fang reads, but the palette has no saturated green, so the venom is grey-teal (v3) or pale olive (v4, own 5.5). Needs a venom green step for icons (a direction change). |
+| icon-slowed | base.v3 | 6.5 / 5 | Wave 2: v3 reads as a boot or tag (tall grey body, slash spiral); retry v4 made the shell boxy (own 5.5). v2 is still the best snail. |
+| icon-hasted | base.v3 | 6.5 / 5.5 | Wave 2: the L boot reads, the wing reads as speed lines; retry v4 lost the L (own 6). Feathers need more room than 9 x 9 gives with the outline. |
+| icon-asleep | base.v4 | 6.5 / 6 | Wave 2: v4 (lid arc plus a z) is the first to read as sleep; the z's dark plate is heavy. Closest to the bar: shrink the z, widen the lid, three lashes. |
+| icon-held | base.v4 | 5.5 / - | Wave 2: v3 read as a ring on a stem, v4 as a chair or padlock; the line check leaves no room for an open cuff at 9 x 9. |
 
 Open lineup notes from batch 3:
 
 - **Coins:** Robert chose gold on October 24, 2026. `art/direction.json` now has a `gold` ramp for props (the gold material maps to it), so the redo draws the coins in `gold`, not the metal or accent ramp.
-- **fx-hit and icon-blessed** (both approved) are four-point stars. Redraw icon-blessed as a disc with eight rays.
+- **fx-hit and icon-blessed:** done in wave 2 (November 21, 2026): icon-blessed is now a sun with eight rays (base.v4, blind 6.5).
+- **The outline check and small art:** the line check needs 85% of edge pixels in the outline colour. Carved runes and 9 x 9 icons can't meet it and still read; a per-kind exception would need Robert's approval.
+
+## Batch 4: approved below the bar (2)
+
+Robert approved all 44 task 6.9 assets on November 18, 2026. These 16 carried a blind score under 6.5 in their approval
+warnings (`art/ledger.jsonl`). Robert asked on November 20, 2026 to work through the whole list, so they are added here.
+The common complaint: boxy bodies, thin or small for a boss, facings that differ little.
+
+Wave 7 (December 1, 2026) redrew the first eight: Robert approved the new Drowned Duke (base.v9, 6.5 / 6.5), Tallow King
+(base.v7, 6.5 / 6.5), Grask (base.v7, 7 / 6.5), Hexmother Yarrow (base.v7, 7 / 7), Azhul (base.v5, 6.5 / 6.5), Hrolf
+(base.v5, 6.5 / 6.5) and Morrigan Dusk (base.v7, 6.5 / 6.5), and kept the shipped Eshkal after both redraws missed the
+blind check. The reviewers' remaining notes on the seven: tube-like arms and legs, and Morrigan's staff touches the
+frame edge in two attack frames.
+
+Wave 8 (December 2, 2026) redrew the other eight: Robert approved the new Varn Ironmouth (base.v8, 6.5 / 7), Hollow Abbot
+(base.v7, 7 / 7), Lantern Man (base.v5, 6.5 / 7), Hungering Dark (base.v5, 6.5 / 6.5), Sister Gloam (base.v8, 7 / 7) and
+Qorra of the Lake (base.v6, 7 / 7). Old Mawkin's detail pass missed the blind check after its retry (v8, 6.5 / 5.5), and
+the Gilded Wyrm's redrawn outline stayed weak (v5, 5.5 / 6), so both keep their shipped sprites. The reviewers' remaining
+notes: Hungering Dark's eye competes with its maw and its body is shaded in flat facets; Qorra's back-view neck is still a
+straight pillar and the coil bands carry dash noise; Gloam's face and hands blur at 1x. Clearing artgen's shape gate
+(image_tools #68) needed the rejected outlines of Gloam (v5), Qorra (v3) and the Wyrm (v4) recorded as approved, with
+Robert's yes on December 2, 2026; none of them ships.
+
+Wave 9 (December 3 to 5, 2026) took the last three. Robert approved the new Gilded Wyrm (base.v12 = v11, 6.5 / 7), now in
+gold, and the new Eshkal (base.v10 = v9, 6.5 / 6). Eshkal ties its shipped sprite on the blind score, but it drops the frog
+read. Old Mawkin missed again (outline v10 4 / 4, retry v11 5 / 5) and keeps its shipped sprite (base.v12 = v5). Shipping
+them needed artgen's redo limit overridden (`feedback --force`) and two outlines Robert never saw (Mawkin v10, Wyrm v9)
+recorded as approved to clear the shape gate (image_tools #68), both with his yes on December 5, 2026. Neither ships.
+
+| Asset | Final | Blind | Proposed fix |
+| --- | --- | --- | --- |
+| boss-eshkal-the-unmaker | base.v10 (= v9) | 6 | The legs are still tubes with capped highlights, the back-view rump reads as a balloon, and the head and wings are small for a 3.7x boss; taper and join the legs into the hips, taper the rump into the tail, and make the frayed wings and echo cracks readable at 1x |
+| boss-old-mawkin | base.v12 (= v5) | 6 | Missed in waves 8 and 9 (v8 6.5 / 5.5, v11 5 / 5): front and back read as a hunched ape whatever the neck layout. Try a different body plan: a long, low, crocodile-like trunk seen mostly from the side, with three slim necks clearly apart, or a brief change to a two-headed beast |
+
+## Lineup notes only (0)
+
+Above the bar, but redrawn in the same pass for the lineup notes above: class-warlock (the casters, shipped November 30,
+2026) and family-c-cap (stone golem, not a mech, approved in wave 6). Wave 4 approved the illusionist, necromancer, hermit and
+bandit (masked, blade raised).
+icon-blessed was redrawn and approved in wave 2.
