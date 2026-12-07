@@ -120,6 +120,7 @@ Each phase says where the change lives (**this repo** or **artgen**, meaning the
 | Done when | Draft-to-ship overlap rises above 0.9 on average, or the drift is shown and approved, and blind scores of the shipped versions do not fall. |
 | Tiers | Design: Opus high (one agent, written plan). Kit adjustments: Opus medium. Drawing: Sonnet medium, high for hard form assets. Blind review: Sonnet high, batched. |
 | artgen change (later) | A `shape-drift` figure on every version and a shape key that tolerates a declared budget; do this only after the test. |
+| **Result (December 7, 2026)** | **Neither variant passed; keep the current gate.** 2a: outline kept (overlap 1.00), but the shipped art still scored higher on 3 of 6 assets (mean -0.71) and the volume draft beat the flat shape by both reviewers on only 3 of 6. 2b: the makers stayed at 0.96 overlap, so the budget bought nothing, and the pass lost to the shipped art on 5 of 6 (mean -1.17). Robert's gate found a defect nothing else did: 8 of 40 cells of Eshkal's approved shape had a leg cut loose from the body. **Follow-ups:** print the overlap figure on every decorated review; add a connected-silhouette check (`run/connected.py` in the experiment folder); no shape-drift change in artgen. Write-up: `art/experiments/shape-gate-2026-12/results/summary.md`. |
 
 ### Phase 3. Decor kit v1.1 (this repo, library only)
 
@@ -196,6 +197,6 @@ Rules of thumb from the measured floor: a one-asset agent costs 45k plus 1.5k pe
 
 ## 8. Decisions for Robert
 
-1. **Phase 1 now?** Adopt the spend rules in `docs/15-art-workflow.md` (a doc change, no cost). I recommend yes.
-2. **Phase 2 next?** Run the volume-draft versus drift-budget test on six assets (about 1M tokens batched, estimate). I recommend yes, because the gate is the largest quality lever the data points to.
-3. **Which plugin items should go to image_tools first?** I would send 1, 2, 4 and 5 from section 6 now, and the rest after Phases 2 to 4.
+1. **Phase 1 now?** (Adopted December 7, 2026.) Adopt the spend rules in `docs/15-art-workflow.md` (a doc change, no cost). I recommend yes.
+2. **Phase 2 next?** (Run December 7, 2026: neither variant passed.) Run the volume-draft versus drift-budget test on six assets (about 1M tokens batched, estimate). I recommend yes, because the gate is the largest quality lever the data points to.
+3. **Which plugin items should go to image_tools first?** (Filed December 7, 2026 as image_tools #79, #80, #81 and a comment on #68.) I would send 1, 2, 4 and 5 from section 6 now, and the rest after Phases 2 to 4.

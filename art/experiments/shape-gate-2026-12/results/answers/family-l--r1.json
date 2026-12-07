@@ -1,0 +1,16 @@
+{
+  "asset": "family-l",
+  "reviewer": "r1",
+  "rank": ["K","D","R","U","B","P"],
+  "reasons": {
+    "K": "Long, low body with head, lit eye and tail reads most like a lizard; stays a dim, dominant colour on the floor.",
+    "D": "Low reptile-like body with head and eye, dark enough that the token hue dominates; a little spidery.",
+    "R": "Has a clear head and eye but a round abdomen and splayed legs read as a spider.",
+    "U": "Blobby light body, no eye, reads as an insect or crab rather than a lizard.",
+    "B": "Faceless, thin spidery legs, no lizard cues.",
+    "P": "Faceless pale hump on thin legs; the weakest read as a lizard, almost unreadable at 1x."
+  },
+  "scores": {"K": 5, "D": 4.5, "R": 4.5, "U": 3.5, "B": 3, "P": 3},
+  "facingsOneFigure": {"K": true, "D": true, "R": true, "U": true, "B": true, "P": true},
+  "pairs": {"P1": {"pick": "same", "confidence": 1, "reason": "Both blocks look practically identical at this size."}}
+}

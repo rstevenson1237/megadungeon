@@ -1,0 +1,50 @@
+{
+ "asset": "family-k",
+ "seed": 662249471,
+ "made": "2026-12-07T16:50:49.728Z",
+ "arms": {
+  "E": {
+   "name": "Db",
+   "dir": "assets/creature/family-k",
+   "version": "base.v11"
+  }
+ },
+ "order": [
+  "E"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [],
+ "sheets": [
+  "family-k-1.png"
+ ]
+}

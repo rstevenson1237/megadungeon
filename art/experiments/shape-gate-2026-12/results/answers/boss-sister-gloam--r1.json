@@ -1,0 +1,15 @@
+{
+  "asset": "boss-sister-gloam",
+  "reviewer": "r1",
+  "rank": ["J","W","P","N","A"],
+  "reasons": {
+    "J": "Hooded robe with good three-band shading, visible face, red clasp and a dark staff; reads as a cleric boss at 1x and matches the anchors.",
+    "W": "Same strong shaded robe and staff with a warm staff head, but the white mask-like face is slightly blank.",
+    "P": "Well shaded with a dark void face that suits Gloam, but the face is lost at 1x and the grey base patch in some frames is odd.",
+    "N": "Readable hooded figure with a small face and brown trim, but flatter shading and a more conical, boxy robe.",
+    "A": "Flat single-tone cone with almost no shading; the back is a featureless blob and it reads as an unfinished draft."
+  },
+  "scores": {"J": 7, "W": 6.5, "P": 6.5, "N": 6, "A": 4.5},
+  "facingsOneFigure": {"J": true, "W": true, "P": true, "N": true, "A": true},
+  "pairs": {"P1": {"pick": "same", "confidence": 2, "reason": "Both sides are the same figure, differing only in the grey base shape under the feet."}}
+}

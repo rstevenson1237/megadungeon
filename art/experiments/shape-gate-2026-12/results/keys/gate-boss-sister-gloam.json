@@ -1,0 +1,59 @@
+{
+ "asset": "boss-sister-gloam",
+ "seed": 661845281,
+ "made": "2026-12-07T16:44:05.628Z",
+ "arms": {
+  "V": {
+   "name": "V",
+   "dir": "assets/creature/boss-sister-gloam",
+   "version": "base.v9"
+  }
+ },
+ "order": [
+  "V"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [],
+ "sheets": [
+  "boss-sister-gloam-1.png"
+ ]
+}

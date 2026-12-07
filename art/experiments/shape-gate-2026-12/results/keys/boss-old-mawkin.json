@@ -1,0 +1,90 @@
+{
+ "asset": "boss-old-mawkin",
+ "seed": 663370033,
+ "made": "2026-12-07T17:09:30.285Z",
+ "arms": {
+  "C": {
+   "name": "S",
+   "dir": "assets/creature/boss-old-mawkin",
+   "version": "base.v4"
+  },
+  "Q": {
+   "name": "A",
+   "dir": "assets/creature/boss-old-mawkin",
+   "version": "base.v12"
+  },
+  "A": {
+   "name": "V",
+   "dir": "assets/creature/boss-old-mawkin",
+   "version": "base.v13"
+  },
+  "P": {
+   "name": "Da",
+   "dir": "assets/creature/boss-old-mawkin",
+   "version": "base.v14"
+  },
+  "Y": {
+   "name": "Db",
+   "dir": "assets/creature/boss-old-mawkin",
+   "version": "base.v15"
+  }
+ },
+ "order": [
+  "C",
+  "Q",
+  "A",
+  "P",
+  "Y"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "catch": true,
+   "arm": "A"
+  }
+ ],
+ "sheets": [
+  "boss-old-mawkin-1.png",
+  "boss-old-mawkin-2.png"
+ ]
+}

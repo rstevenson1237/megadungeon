@@ -1,0 +1,16 @@
+{
+  "asset": "family-l",
+  "reviewer": "r2",
+  "rank": ["K", "U", "D", "R", "B", "P"],
+  "reasons": {
+    "K": "Longest, lowest body with a clear head and tail; side views read most like a lizard on the floor, facings consistent.",
+    "U": "Elongated body and bright head read as a reptile, but the splayed thin legs lean spidery and the front view is cluttered.",
+    "D": "Darker, grounded and calmer body with a visible snout; low contrast at 1x and legs still thin.",
+    "R": "Round bodied with spindly legs; reads as a spider or crab, not a lizard or frog.",
+    "B": "Spindly spider-like legs on a small lump; shape does not say lizard or frog at 1x.",
+    "P": "Flat, thin and spiky; reads as a tick or insect, and nearly vanishes at 1x."
+  },
+  "scores": { "K": 5, "U": 4.5, "D": 4, "R": 3.5, "B": 3, "P": 3 },
+  "facingsOneFigure": { "K": true, "U": true, "D": true, "R": true, "B": true, "P": true },
+  "pairs": { "P1": { "pick": "same", "confidence": 1, "reason": "Both blocks are almost identical at this size; I cannot see a meaningful difference." } }
+}

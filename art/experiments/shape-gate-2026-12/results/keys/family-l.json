@@ -1,0 +1,104 @@
+{
+ "asset": "family-l",
+ "seed": 663413728,
+ "made": "2026-12-07T17:10:13.961Z",
+ "arms": {
+  "R": {
+   "name": "Ap",
+   "dir": "assets/creature/family-l",
+   "version": "base.v8"
+  },
+  "P": {
+   "name": "V",
+   "dir": "assets/creature/family-l",
+   "version": "base.v9"
+  },
+  "B": {
+   "name": "Da",
+   "dir": "assets/creature/family-l",
+   "version": "base.v10"
+  },
+  "D": {
+   "name": "S",
+   "dir": "assets/creature/family-l",
+   "version": "base.v5"
+  },
+  "K": {
+   "name": "A",
+   "dir": "assets/creature/family-l",
+   "version": "base.v7"
+  },
+  "U": {
+   "name": "Db",
+   "dir": "assets/creature/family-l",
+   "version": "base.v11"
+  }
+ },
+ "order": [
+  "R",
+  "P",
+  "B",
+  "D",
+  "K",
+  "U"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "w",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "catch": true,
+   "arm": "A"
+  }
+ ],
+ "sheets": [
+  "family-l-1.png"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "asset": "family-k",
+ "seed": 663404612,
+ "made": "2026-12-07T17:10:04.982Z",
+ "arms": {
+  "Q": {
+   "name": "S",
+   "dir": "assets/creature/family-k",
+   "version": "base.v5"
+  },
+  "Z": {
+   "name": "Db",
+   "dir": "assets/creature/family-k",
+   "version": "base.v11"
+  },
+  "D": {
+   "name": "A",
+   "dir": "assets/creature/family-k",
+   "version": "base.v8"
+  },
+  "P": {
+   "name": "V",
+   "dir": "assets/creature/family-k",
+   "version": "base.v9"
+  },
+  "J": {
+   "name": "Da",
+   "dir": "assets/creature/family-k",
+   "version": "base.v10"
+  }
+ },
+ "order": [
+  "Q",
+  "Z",
+  "D",
+  "P",
+  "J"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "catch": true,
+   "arm": "A"
+  }
+ ],
+ "sheets": [
+  "family-k-1.png"
+ ]
+}

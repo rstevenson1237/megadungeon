@@ -1,0 +1,20 @@
+{
+  "_note": "Robert's single message 2026-12-07 16:58Z: 'The only issue I'm seeing is eshkal - the outline has disconnected limbs in some of the positions which is causing issues with the final rendered image.' Read as approve for the other five on both cards.",
+  "gate": {
+    "boss-eshkal-the-unmaker": {"round": 1, "verdict": "reject", "words": "the outline has disconnected limbs in some of the positions which is causing issues with the final rendered image"},
+    "boss-old-mawkin": {"round": 1, "verdict": "approve", "words": "the only issue I'm seeing is eshkal"},
+    "boss-sister-gloam": {"round": 1, "verdict": "approve", "words": "the only issue I'm seeing is eshkal"},
+    "class-warlock": {"round": 1, "verdict": "approve", "words": "the only issue I'm seeing is eshkal"},
+    "family-k": {"round": 1, "verdict": "approve", "words": "the only issue I'm seeing is eshkal"},
+    "family-l": {"round": 1, "verdict": "approve", "words": "the only issue I'm seeing is eshkal"}
+  },
+  "gate2": {},
+  "drift": {
+    "boss-eshkal-the-unmaker": {"verdict": "reject", "words": "the outline has disconnected limbs in some of the positions which is causing issues with the final rendered image"},
+    "boss-old-mawkin": {"verdict": "approve", "words": "the only issue I'm seeing is eshkal"},
+    "boss-sister-gloam": {"verdict": "approve", "words": "the only issue I'm seeing is eshkal"},
+    "class-warlock": {"verdict": "approve", "words": "the only issue I'm seeing is eshkal"},
+    "family-k": {"verdict": "approve", "words": "the only issue I'm seeing is eshkal"},
+    "family-l": {"verdict": "approve", "words": "the only issue I'm seeing is eshkal"}
+  }
+}

@@ -1,0 +1,89 @@
+== validity
+  catch pair: 2 of 12 asset reviews fail (at most 3): pass
+  test-retest (S and A against December, 12 means): mean |difference| 0.58 (at most 1.0), signed -0.29: pass
+== per asset
+boss-eshkal-the-unmaker (form, boss)
+  r1: A > V > Da > S > Db   catch pass
+  r2: A > S > V > Db > Da   catch pass
+  scores: S 4.50, A 6.25, V 4.75, Da 4.00, Db 3.50   (December S 3.75, A 6.50)
+  d: 2a -2.25, 2b -2.75; both rank A over the ship: 2a yes, 2b yes; both rank V over S: no
+  overlap (mean/worst): G0 0.73/0.53, Da 1.00/1.00, Db 0.96/0.94
+  Robert: gate reject, drift reject
+    gate: "the outline has disconnected limbs in some of the positions which is causing issues with the final rendered image"
+    drift: "the outline has disconnected limbs in some of the positions which is causing issues with the final rendered image"
+  maker tokens: 2a 162245, 2b 36265
+boss-old-mawkin (form, boss)
+  r1: A > Da > V > Db > S   catch pass
+  r2: Da > V > A > Db > S   catch FAIL
+  scores: S 4.25, A 5.75, V 5.25, Da 6.25, Db 4.75   (December S 4.00, A 5.75)
+  d: 2a +0.50, 2b -1.00; both rank A over the ship: 2a no, 2b yes; both rank V over S: yes
+  overlap (mean/worst): G0 1.00/1.00, Da 1.00/1.00, Db 0.96/0.95
+  Robert: gate approve, drift approve
+    gate: "the only issue I'm seeing is eshkal"
+    drift: "the only issue I'm seeing is eshkal"
+  maker tokens: 2a 65543, 2b 36265
+boss-sister-gloam (control, boss)
+  r1: Da > V > A > Db > S   catch pass
+  r2: Da > V > Db > A > S   catch pass
+  scores: S 4.00, A 5.50, V 6.25, Da 6.75, Db 5.50   (December S 5.25, A 7.00)
+  d: 2a +1.25, 2b +0.00; both rank A over the ship: 2a no, 2b no; both rank V over S: yes
+  overlap (mean/worst): G0 0.86/0.83, Da 1.00/1.00, Db 0.98/0.98
+  Robert: gate approve, drift approve
+    gate: "the only issue I'm seeing is eshkal"
+    drift: "the only issue I'm seeing is eshkal"
+  maker tokens: 2a 65543, 2b 36265
+class-warlock (control, small)
+  r1: Ap > A > Db > Da > V > S   catch pass
+  r2: Ap > A > Db > Da > V > S   catch pass
+  scores: S 3.00, A 6.00, V 3.50, Da 4.25, Db 4.75, Ap 6.50   (December S 4.25, A 5.75)
+  d: 2a -1.75, 2b -1.25; both rank A over the ship: 2a yes, 2b yes; both rank V over S: yes
+  overlap (mean/worst): G0 0.95/0.93, Ap 0.97/0.96, Da 1.00/1.00, Db 0.96/0.94
+  Robert: gate approve, drift approve
+    gate: "the only issue I'm seeing is eshkal"
+    drift: "the only issue I'm seeing is eshkal"
+  maker tokens: 2a 29578, 2b 30613
+family-k (form, small)
+  r1: Da > A > S > V > Db   catch FAIL
+  r2: S > A > V > Da > Db   catch pass
+  scores: S 5.00, A 5.00, V 4.75, Da 5.00, Db 4.00   (December S 5.25, A 5.75)
+  d: 2a +0.00, 2b -1.00; both rank A over the ship: 2a no, 2b yes; both rank V over S: no
+  overlap (mean/worst): G0 0.83/0.79, Da 1.00/1.00, Db 0.99/0.97
+  Robert: gate approve, drift approve
+    gate: "the only issue I'm seeing is eshkal"
+    drift: "the only issue I'm seeing is eshkal"
+  maker tokens: 2a 29578, 2b 30613
+family-l (form, small)
+  r1: A > S > Ap > Db > Da > V   catch pass
+  r2: A > Db > S > Ap > Da > V   catch pass
+  scores: S 4.25, A 5.00, V 3.00, Da 3.00, Db 4.00, Ap 4.00   (December S 4.25, A 4.50)
+  d: 2a -2.00, 2b -1.00; both rank A over the ship: 2a yes, 2b yes; both rank V over S: no
+  overlap (mean/worst): G0 0.81/0.77, Ap 0.91/0.89, Da 1.00/1.00, Db 0.90/0.89
+  Robert: gate approve, drift approve
+    gate: "the only issue I'm seeing is eshkal"
+    drift: "the only issue I'm seeing is eshkal"
+  maker tokens: 2a 29578, 2b 30613
+== 2a, a volume draft at the gate
+  a1 ovl >= 0.95 and worst >= 0.90: 6 of 6 (need 5): pass
+  a2 d -0.71 (at least -0.5), lose 3 (at most 2): FAIL
+  a3 V over S by both reviewers: 3 of 6 (need 4): FAIL
+  a4 T 63677 per asset (at most 60000): FAIL
+  2a does not pass
+== 2b, a drift budget
+  b1 ovl >= 0.85 and worst >= 0.75: 6 of 6 (need 5): pass
+  b2 Robert approves the drift: 5 of 6 (need 5): pass
+  b3 d -1.17 (at least -0.5), lose 5 (at most 2): FAIL
+  b4 T 33439 per asset (at most 60000): pass
+  2b does not pass
+== verdict
+  NEITHER: keep the current gate; print the overlap figure on every decorated review (read only); move to Phase 4
+  test-retest beside it: mean |difference| 0.58
+== reported, not part of the rule
+  V drafts rejected: 1 in round 1, 0 in round 2; flagged: none
+  mean overlap: G0 0.86, A' 0.94, 2a 1.00, 2b 0.96
+  A' class-warlock: score 6.50, against A +0.50 (both reviewers prefer Ap), overlap 0.97/0.96
+  A' family-l: score 4.00, against A -1.00 (both reviewers prefer A), overlap 0.91/0.89
+  form-limited: 2a d -0.94 lose 2/4; 2b d -1.44 lose 4/4
+  small sprites: 2a d -1.25 lose 2/3; 2b d -1.08 lose 3/3
+  sign test 2a ship against A: 1 wins, 3 losses; one-sided p 0.938, two-sided p 0.625
+  sign test 2b ship against A: 0 wins, 5 losses; one-sided p 1.000, two-sided p 0.063
+  maker tokens: 2a 382064 (63677 per asset), 2b 200634 (33439 per asset)

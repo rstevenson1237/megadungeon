@@ -1,0 +1,104 @@
+{
+ "asset": "class-warlock",
+ "seed": 663397231,
+ "made": "2026-12-07T17:09:57.510Z",
+ "arms": {
+  "W": {
+   "name": "Da",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v12"
+  },
+  "H": {
+   "name": "Db",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v13"
+  },
+  "Y": {
+   "name": "V",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v11"
+  },
+  "K": {
+   "name": "S",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v7"
+  },
+  "C": {
+   "name": "A",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v9"
+  },
+  "F": {
+   "name": "Ap",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v10"
+  }
+ },
+ "order": [
+  "W",
+  "H",
+  "Y",
+  "K",
+  "C",
+  "F"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "w",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "catch": true,
+   "arm": "A"
+  }
+ ],
+ "sheets": [
+  "class-warlock-1.png"
+ ]
+}
