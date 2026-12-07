@@ -273,3 +273,6 @@ Basis (measured): 45k per spawn plus 1.5k per tool call; three assets in one age
 ## Deviations (filled in by the runner)
 
 None yet.
+
+- 2026-12-07 setup: Warlock volume draft failed the lock (added 78 px): the `shin: 'cyl'` reshade part grows the outline. Removed `shin` from `packets/volume/class-warlock.js` and the sandbox copy; lock PASS, checks PASS, gate sheet rebuilt. All other five drafts passed lock and checks first time.
+- 2026-12-07: overlap.mjs reports far pixels as Euclidean (reproduces design.md), with Chebyshev beside it.

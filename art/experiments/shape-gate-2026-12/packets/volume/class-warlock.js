@@ -4,7 +4,7 @@
 import * as shape from './base.v7.js';
 import { decorate } from '../../../lib/decor.v1.js';
 export const LAYERS = [
-  { id: 'vol', intent: 'volume', op: 'reshade', parts: { coat: 'normal', head: 'sphere', 'upper-arm': 'cyl', forearm: 'cyl', thigh: 'cyl', shin: 'cyl' } },
+  { id: 'vol', intent: 'volume', op: 'reshade', parts: { coat: 'normal', head: 'sphere', 'upper-arm': 'cyl', forearm: 'cyl', thigh: 'cyl' } },
   { id: 'rim', intent: 'light', op: 'rim', parts: ['coat', 'head'] },
 ];
 export const { render, anchors, meta, params } = decorate(shape, LAYERS, { meta: { pass: 'g1', notes: 'shape-gate 2a volume draft on base.v7' } });
