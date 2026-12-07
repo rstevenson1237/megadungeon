@@ -1,0 +1,15 @@
+{
+  "asset": "boss-eshkal-the-unmaker",
+  "reviewer": "r1",
+  "rank": ["B","E","H","U","C"],
+  "reasons": {
+    "B": "Brightest, clearest dragon at 1x: lit wings, horns, glowing chest crack; the legs are a little blobby but it reads and holds against the floor",
+    "E": "Good dragon silhouette with dim wings and clean shapes, but the wings are dark and the leg stack is muddled",
+    "H": "Reads as a dragon but the four legs bunch into a confusing column and the wings are dull",
+    "U": "Clean but flat; round sausage limbs with little shading, dark slit on the body, looks unfinished and boxy",
+    "C": "Noisy: pale pink tail tips, dark patches and stacked blobs; the facings differ in colour and the form is lumpy"
+  },
+  "scores": {"B": 6.5, "E": 5, "H": 4.5, "U": 4, "C": 3.5},
+  "facingsOneFigure": {"B": true, "E": true, "H": true, "U": true, "C": false},
+  "pairs": {"P1": {"pick": "same", "confidence": 1, "reason": "Both sides are the same dragon with only tiny differences in wing and leg shapes; I cannot say either is better."}}
+}

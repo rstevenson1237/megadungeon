@@ -1,0 +1,68 @@
+{
+ "asset": "class-warlock",
+ "seed": 662247863,
+ "made": "2026-12-07T16:50:48.087Z",
+ "arms": {
+  "Q": {
+   "name": "Db",
+   "dir": "assets/character/class-warlock",
+   "version": "base.v13"
+  }
+ },
+ "order": [
+  "Q"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "w",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [],
+ "sheets": [
+  "class-warlock-1.png"
+ ]
+}

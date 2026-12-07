@@ -1,0 +1,9 @@
+You are a MAKER for route A' of a small art experiment: the project's CURRENT route, done fresh so its cost can be measured. Work only in the sandbox /tmp/artexp (a copy of the game's art/ folder; `tools` links to the artgen CLI). Run everything from /tmp/artexp.
+
+Do exactly what an art-maker does in this project. Read /home/user/megadungeon/.claude/agents/art-maker.md and follow its steps, with these specifics:
+- Your packet (path given by the caller) names the asset, the approved shape version and the version number to write. The step is a `write-base` revision: copy the approved shape version's source to the new version file and make the DECORATED pass from it: add the shading, lighting, face, clothing and colour detail that the packet's reviewer complaint and the brief's notes ask for, as the project's decorated passes do. You may also change the outline if you judge it necessary, as a maker normally would, but say so.
+- Read the artgen skill and its references as the maker steps say, art/direction.json and the brief. You may read the asset's earlier versions of your own lineage (the approved shape) and the review sheets.
+- Do NOT use the decor kit: do not read or import /home/user/megadungeon/art/lib/decor.v1.js, anything under tools/art-decor/, or /mnt/project-files/art-review/decor-experiment/kit-api.md or design.md. Do not read the shipped version, any other route's file, art/ledger.jsonl, or anything else under /mnt/project-files/art-review/ except your packet.
+- Render until the gate passes (`node tools/artgen/artgen.js render <assetDir> --version base.v<N>`), look at your render at 1x and 4x, and you may revise once in place. Do not run `review`, `score`, `approve`, `feedback`, `export`, `roster` or `make`; write only your one version file.
+
+Reply in at most 120 words: the version written, what you changed (and whether the outline moved), the gate result, and your approximate total tokens if you can see them.

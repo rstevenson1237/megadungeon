@@ -1,0 +1,90 @@
+{
+ "asset": "boss-sister-gloam",
+ "seed": 663384773,
+ "made": "2026-12-07T17:09:45.010Z",
+ "arms": {
+  "A": {
+   "name": "S",
+   "dir": "assets/creature/boss-sister-gloam",
+   "version": "base.v6"
+  },
+  "J": {
+   "name": "Da",
+   "dir": "assets/creature/boss-sister-gloam",
+   "version": "base.v10"
+  },
+  "P": {
+   "name": "A",
+   "dir": "assets/creature/boss-sister-gloam",
+   "version": "base.v8"
+  },
+  "W": {
+   "name": "V",
+   "dir": "assets/creature/boss-sister-gloam",
+   "version": "base.v9"
+  },
+  "N": {
+   "name": "Db",
+   "dir": "assets/creature/boss-sister-gloam",
+   "version": "base.v11"
+  }
+ },
+ "order": [
+  "A",
+  "J",
+  "P",
+  "W",
+  "N"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "catch": true,
+   "arm": "A"
+  }
+ ],
+ "sheets": [
+  "boss-sister-gloam-1.png",
+  "boss-sister-gloam-2.png"
+ ]
+}

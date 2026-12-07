@@ -1,0 +1,16 @@
+{
+  "asset": "class-warlock",
+  "reviewer": "r2",
+  "rank": ["F", "C", "H", "W", "Y", "K"],
+  "reasons": {
+    "F": "Best 1x read: horned head, long blue robe with belt and a small red orb in hand, slim organic body, matches the anchor cloth palette; clear in all facings.",
+    "C": "Slim curved olive robe with horns and a small red item, good side view and a distinct silhouette; a bit dull and dark against the floor.",
+    "H": "Readable horned robed figure in the cloth ramp, but the large square red block at the hip is boxy and breaks the organic-shape rule.",
+    "W": "Olive robe is legible but the big orange square at the side looks like a stuck-on block, and the side view has black patches.",
+    "Y": "Dark olive with heavy black fills in the side and back views and a plain brown block; reads as a smudge at 1x.",
+    "K": "Darkest and muddiest, little gear read, boxy brown block, body blends into the floor."
+  },
+  "scores": { "F": 6.5, "C": 6, "H": 4.5, "W": 4, "Y": 3.5, "K": 3 },
+  "facingsOneFigure": { "F": true, "C": true, "H": true, "W": false, "Y": false, "K": true },
+  "pairs": { "P1": { "pick": "same", "confidence": 1, "reason": "Both sides show the same olive horned warlock with a red item; I see no consistent difference at 3x." } }
+}

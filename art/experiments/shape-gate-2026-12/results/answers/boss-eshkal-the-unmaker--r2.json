@@ -1,0 +1,15 @@
+{
+  "asset": "boss-eshkal-the-unmaker",
+  "reviewer": "r2",
+  "rank": ["B", "U", "E", "C", "H"],
+  "reasons": {
+    "B": "Reads instantly as a bulky red dragon at 1x: clear wing and horn silhouette, curled tail, bright lit planes; legs a little blobby and the white crack is slightly loud.",
+    "U": "Clean, quiet and consistent across facings with a good wing silhouette, but flat shading and the dark crack gives little form; limbs are stubby blobs.",
+    "E": "Dragon reads and has good height, but legs are long spindly stacked tubes with confused joins; wings are dark and a bit muddy.",
+    "C": "Blobby overlapping spheres for body and legs, stray pale pink tail and dark red leg patches break the colour token; noisy.",
+    "H": "Too many thin overlapping limbs and a ragged wing; reads messy and spidery at 1x, shading is muddy."
+  },
+  "scores": { "B": 6, "U": 5, "E": 4.5, "C": 3.5, "H": 3.5 },
+  "facingsOneFigure": { "B": true, "U": true, "E": true, "C": false, "H": false },
+  "pairs": { "P1": { "pick": "same", "confidence": 1, "reason": "Both sides read as the same dragon with the same shapes; I cannot see a real difference at 1x." } }
+}

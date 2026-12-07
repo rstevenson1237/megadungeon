@@ -1,0 +1,15 @@
+{
+  "asset": "boss-old-mawkin",
+  "reviewer": "r1",
+  "rank": ["Q","P","A","Y","C"],
+  "reasons": {
+    "Q": "Most form and gear (ribbed belly, mouth, back plates, neck marks) reads as a unique old boss at 1x; back view's brown hood patch is a little odd.",
+    "P": "Red eyes and scar give it a face and menace; consistent across facings, clean outline, but less detail than Q.",
+    "A": "Clean and coherent with back spikes, but faceless and generic, little to mark it as a unique boss.",
+    "Y": "Stockier body with stubby legs and orange toes is distinct, but the legs are blobby, proportions drift from the other facings and it looks bloated.",
+    "C": "Plain family-h-cap body with no boss detail; reads as a recolour of the family sprite."
+  },
+  "scores": {"Q": 6.5, "P": 6.5, "A": 5, "Y": 4.5, "C": 4},
+  "facingsOneFigure": {"Q": true, "P": true, "A": true, "Y": true, "C": true},
+  "pairs": {"P1": {"pick": "same", "confidence": 2, "reason": "The two blocks show the same figure; only a pixel or two of body width differ."}}
+}

@@ -1,0 +1,22 @@
+{
+  "asset": "boss-eshkal-the-unmaker",
+  "reviewer": "r2",
+  "rank": ["D", "A", "C"],
+  "reasons": {
+    "D": "Best at 1x: brighter rim light and clean body shading, glowing cracks suit 'the Unmaker', claws, bigger flared wings; but wing membrane is nearly the body red so wings read a bit flat, and the colour is red not violet (same for all).",
+    "A": "Scale dots, belly plates and a lit belly give some detail, but dots read as noise at 1x, wings are dark and the shape is still the plain stacked-blob body of C.",
+    "C": "Plain flat orange blobs with a black slit, no lighting or decoration; reads as a generic dragon, not a boss."
+  },
+  "scores": { "D": 6.5, "A": 5, "C": 3.5 },
+  "pairs": {
+    "P1": { "pick": "same", "confidence": 3, "reason": "Only a handful of pixels differ; no visible difference." },
+    "P2": { "pick": "same", "confidence": 3, "reason": "Identical." },
+    "P3": { "pick": "left", "confidence": 2, "reason": "Left has the shaded belly plate and a lit underside; right is flat dots on the plain body with little form." },
+    "P4": { "pick": "right", "confidence": 1, "reason": "Right keeps dots to the body and has a darker horn and cleaner legs; left's dots on legs and tail add noise." },
+    "P5": { "pick": "right", "confidence": 1, "reason": "Right is slightly cleaner with the wing underside darker; left's all-over dots are busier at 1x." },
+    "P6": { "pick": "same", "confidence": 3, "reason": "Near identical, a few pixels only." },
+    "P7": { "pick": "left", "confidence": 1, "reason": "Left's wing finger bones are redder and more readable; right's wing is more muted." },
+    "P8": { "pick": "same", "confidence": 3, "reason": "Virtually identical." },
+    "P9": { "pick": "right", "confidence": 1, "reason": "Right's scale dots on legs and tail add skin texture and match the body; left's legs and tail are flat." }
+  }
+}

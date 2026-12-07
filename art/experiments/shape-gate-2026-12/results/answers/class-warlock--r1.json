@@ -1,0 +1,16 @@
+{
+  "asset": "class-warlock",
+  "reviewer": "r1",
+  "rank": ["F","C","H","W","Y","K"],
+  "reasons": {
+    "F": "Blue cloth matches the anchor ramp, readable horned head, belt, small hand glow, organic robe; best at 1x",
+    "C": "Slimmest, most organic figure with a small glow; olive is dark and low contrast against the floor",
+    "H": "Bright and readable but the robe is boxy and the hand glow is a large orange square",
+    "W": "Olive, boxy body and a big square orange glow; side views lose the head into black",
+    "Y": "Dull and dark, boxy robe, side facings nearly black, glow is a brown square",
+    "K": "Darkest and flattest, no clear glow, shape merges into the floor at 1x"
+  },
+  "scores": {"F": 6.5, "C": 6, "H": 5, "W": 4.5, "Y": 3.5, "K": 3},
+  "facingsOneFigure": {"F": true, "C": true, "H": true, "W": false, "Y": false, "K": false},
+  "pairs": {"P1": {"pick": "same", "confidence": 1, "reason": "The two sides look the same at this size; differences are a few pixels of lighting."}}
+}

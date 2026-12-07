@@ -1,0 +1,15 @@
+{
+  "asset": "family-k",
+  "reviewer": "r1",
+  "rank": ["J","D","Q","P","Z"],
+  "reasons": {
+    "J": "Cleanest read of a small hunched kobold: distinct head with ears and eye, tail, no stray noise",
+    "D": "Most gear and character (a grey item at the side) but busier with stray pixels and some outline noise",
+    "Q": "Readable reptile-ish figure with tail but the face is vague and the back view is a lump",
+    "P": "Very close to Q, slightly less defined in the head; fine but forgettable",
+    "Z": "Weakest head and limb definition, a stray green speck on the back view, reads as a blob at 1x"
+  },
+  "scores": {"J": 5.5, "D": 5, "Q": 4.5, "P": 4.5, "Z": 4},
+  "facingsOneFigure": {"J": true, "D": true, "Q": true, "P": true, "Z": true},
+  "pairs": {"P1": {"pick": "right", "confidence": 1, "reason": "Right is a little cleaner with a clearer head; left has extra grey stray bits that add noise."}}
+}

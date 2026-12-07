@@ -1,0 +1,14 @@
+{
+  "_note": "Version numbers in the sandbox /tmp/shapegate (fixed before the run). S = shape Robert approved flat (G0 gate), A = shipped (G0), Ap = route A' from the December 6 test (current route, one fresh pass), V = 2a volume draft (S plus kit reshade/tone/rim), Da = 2a decorated pass, Db = 2b decorated pass, S1/V1 = 2a shape revision and its volume draft, only if Robert rejects V. Prior figures are from art/experiments/decor-2026-12 (design.md section 0, results/answers).",
+  "assets": {
+    "boss-eshkal-the-unmaker": { "kind": "creature", "group": ["form", "boss"], "px": 137, "S": "base.v7", "A": "base.v10", "V": "base.v11", "Da": "base.v12", "Db": "base.v13", "S1": "base.v14", "V1": "base.v15", "prior": { "ovlA": 0.73, "S": 3.75, "A": 6.5 } },
+    "boss-old-mawkin":         { "kind": "creature", "group": ["form", "boss"], "px": 62,  "S": "base.v4", "A": "base.v12", "V": "base.v13", "Da": "base.v14", "Db": "base.v15", "S1": "base.v16", "V1": "base.v17", "prior": { "ovlA": 1.00, "S": 4.0, "A": 5.75 } },
+    "boss-sister-gloam":       { "kind": "creature", "group": ["control", "boss"], "px": 47, "S": "base.v6", "A": "base.v8", "V": "base.v9", "Da": "base.v10", "Db": "base.v11", "S1": "base.v12", "V1": "base.v13", "prior": { "ovlA": 0.86, "S": 5.25, "A": 7.0 } },
+    "class-warlock":           { "kind": "character", "group": ["control", "small"], "px": 29, "S": "base.v7", "A": "base.v9", "Ap": "base.v10", "ApSource": "art/experiments/decor-2026-12/sources/class-warlock.routeAprime.base.v11.js", "V": "base.v11", "Da": "base.v12", "Db": "base.v13", "S1": "base.v14", "V1": "base.v15", "prior": { "ovlA": 0.95, "S": 4.25, "A": 5.75, "Ap": 6.75 } },
+    "family-k":                { "kind": "creature", "group": ["form", "small"], "px": 16, "S": "base.v5", "A": "base.v8", "V": "base.v9", "Da": "base.v10", "Db": "base.v11", "S1": "base.v12", "V1": "base.v13", "prior": { "ovlA": 0.83, "S": 5.25, "A": 5.75 } },
+    "family-l":                { "kind": "creature", "group": ["form", "small"], "px": 16, "S": "base.v5", "A": "base.v7", "Ap": "base.v8", "ApSource": "art/experiments/decor-2026-12/sources/family-l.routeAprime.base.v9.js", "V": "base.v9", "Da": "base.v10", "Db": "base.v11", "S1": "base.v12", "V1": "base.v13", "prior": { "ovlA": 0.81, "S": 4.25, "A": 4.5, "Ap": 4.0 } }
+  },
+  "budget": { "keep2a": { "mean": 0.95, "minCell": 0.90 }, "drift2b": { "mean": 0.85, "minCell": 0.75 } },
+  "reviewGroups": { "g1": ["boss-eshkal-the-unmaker", "family-k", "class-warlock"], "g2": ["boss-old-mawkin", "family-l", "boss-sister-gloam"] },
+  "makerSpawns": { "bosses": ["boss-eshkal-the-unmaker", "boss-old-mawkin", "boss-sister-gloam"], "small": ["class-warlock", "family-k", "family-l"] }
+}

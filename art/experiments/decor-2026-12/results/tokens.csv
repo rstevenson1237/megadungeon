@@ -1,0 +1,26 @@
+phase,route,asset,model,effort,subagent_tokens,tool_uses,duration_s,notes
+design,-,all,opus,high,270395,113,1607,design.md
+build,-,kit+scripts,opus,medium,236270,84,2001,first build (library later lost by lead's mistake)
+rebuild,-,decor.v1.js,opus,medium,232359,56,1313,rebuild after the mistake
+make,B,boss-eshkal-the-unmaker,sonnet,high,64971,14,369,
+make,B,boss-old-mawkin,sonnet,high,59116,11,132,
+make,B,family-k,sonnet,high,59129,11,56,
+make,B,class-warlock,sonnet,medium,56841,7,69,
+make,B,family-l,sonnet,medium,55056,5,51,
+make,B,boss-sister-gloam,sonnet,medium,58383,11,96,
+make,Aprime,class-warlock,sonnet,medium,73467,13,67,outline moved
+make,Aprime,family-l,sonnet,medium,64778,11,36,outline moved slightly
+make,C,exp-warlock-3d,sonnet,high,96526,29,142,rigged biped; 3 versions
+make,C,exp-mawkin-3d,sonnet,high,104477,34,281,3D quadruped; 3 versions; 57 px vs 62 px brief height
+review,blind,boss-eshkal-the-unmaker r1,sonnet,high,67929,12,32,
+review,blind,boss-eshkal-the-unmaker r2,sonnet,high,68833,17,36,
+review,blind,boss-old-mawkin r1,sonnet,high,60065,8,24,
+review,blind,boss-old-mawkin r2,sonnet,high,71815,17,42,
+review,blind,family-k r1,sonnet,high,65648,16,31,
+review,blind,family-k r2,sonnet,high,75519,23,46,
+review,blind,class-warlock r1,sonnet,high,75140,23,59,
+review,blind,class-warlock r2,sonnet,high,60437,17,28,
+review,blind,family-l r1,sonnet,high,54488,7,18,
+review,blind,family-l r2,sonnet,high,60686,13,24,
+review,blind,boss-sister-gloam r1,sonnet,high,67115,16,40,
+review,blind,boss-sister-gloam r2,sonnet,high,79707,29,77,

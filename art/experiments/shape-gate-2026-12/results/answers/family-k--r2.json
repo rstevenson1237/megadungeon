@@ -1,0 +1,15 @@
+{
+  "asset": "family-k",
+  "reviewer": "r2",
+  "rank": ["Q", "D", "P", "J", "Z"],
+  "reasons": {
+    "Q": "Cleanest small kobold: horned head, hunched body and long tail read at 1x, colour token stays dominant, little noise.",
+    "D": "Most gear detail (a pale blade or club) so it reads as a scrapper, but busier and a bit noisy at 1x.",
+    "P": "Reads as a hunched reptile figure and is tidy, but the head is less distinct and the weapon is hard to see.",
+    "J": "Similar body but muddier head and arm joins; the front view loses the face.",
+    "Z": "Odd pale spike above the head and a flatter, lumpier body; the rear/front facing looks like a stump."
+  },
+  "scores": { "Q": 5.5, "D": 5, "P": 5, "J": 4.5, "Z": 4 },
+  "facingsOneFigure": { "Q": true, "D": true, "P": true, "J": true, "Z": true },
+  "pairs": { "P1": { "pick": "same", "confidence": 1, "reason": "Both sides show the same kobold at nearly identical shapes; no clear difference at this size." } }
+}

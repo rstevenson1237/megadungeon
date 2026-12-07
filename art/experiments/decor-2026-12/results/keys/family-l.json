@@ -1,0 +1,134 @@
+{
+ "asset": "family-l",
+ "seed": 15,
+ "made": "2026-12-06T21:51:33.385Z",
+ "arms": {
+  "K": {
+   "name": "Ap",
+   "dir": "assets/creature/family-l",
+   "version": "base.v9"
+  },
+  "G": {
+   "name": "B",
+   "dir": "assets/creature/family-l",
+   "version": "base.v8"
+  },
+  "B": {
+   "name": "base",
+   "dir": "assets/creature/family-l",
+   "version": "base.v5"
+  },
+  "U": {
+   "name": "A",
+   "dir": "assets/creature/family-l",
+   "version": "base.v7"
+  }
+ },
+ "order": [
+  "K",
+  "G",
+  "B",
+  "U"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "w",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "layer": "eyes",
+   "op": "eyes",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P2",
+   "layer": "scales",
+   "op": "scales",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P3",
+   "catch": true
+  },
+  {
+   "pair": "P4",
+   "layer": "rim",
+   "op": "rim",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P5",
+   "layer": "lift",
+   "op": "tone",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P6",
+   "layer": "spec",
+   "op": "specular",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P7",
+   "layer": "form",
+   "op": "formShadow",
+   "full": "left",
+   "identical": false
+  }
+ ],
+ "sheets": [
+  "family-l-1.png",
+  "family-l-2.png"
+ ]
+}

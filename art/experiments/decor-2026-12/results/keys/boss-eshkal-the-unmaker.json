@@ -1,0 +1,133 @@
+{
+ "asset": "boss-eshkal-the-unmaker",
+ "seed": 11,
+ "made": "2026-12-06T21:44:30.467Z",
+ "arms": {
+  "C": {
+   "name": "base",
+   "dir": "assets/creature/boss-eshkal-the-unmaker",
+   "version": "base.v7"
+  },
+  "A": {
+   "name": "B",
+   "dir": "assets/creature/boss-eshkal-the-unmaker",
+   "version": "base.v11"
+  },
+  "D": {
+   "name": "A",
+   "dir": "assets/creature/boss-eshkal-the-unmaker",
+   "version": "base.v10"
+  }
+ },
+ "order": [
+  "C",
+  "A",
+  "D"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P1",
+   "layer": "fangs",
+   "op": "mouth",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P2",
+   "catch": true
+  },
+  {
+   "pair": "P3",
+   "layer": "torso-volume",
+   "op": "reshade",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P4",
+   "layer": "rim",
+   "op": "rim",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P5",
+   "layer": "form",
+   "op": "formShadow",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P6",
+   "layer": "claws",
+   "op": "specular",
+   "full": "left",
+   "identical": false
+  },
+  {
+   "pair": "P7",
+   "layer": "finger-ink",
+   "op": "innerLine",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P8",
+   "layer": "eyes",
+   "op": "eyes",
+   "full": "right",
+   "identical": false
+  },
+  {
+   "pair": "P9",
+   "layer": "back-scales",
+   "op": "scales",
+   "full": "right",
+   "identical": false
+  }
+ ],
+ "sheets": [
+  "boss-eshkal-the-unmaker-1.png",
+  "boss-eshkal-the-unmaker-2.png"
+ ]
+}

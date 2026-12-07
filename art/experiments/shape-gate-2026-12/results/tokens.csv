@@ -1,0 +1,13 @@
+phase,arm,asset,subagent_tokens,note
+make,2b,boss-eshkal-the-unmaker;boss-old-mawkin;boss-sister-gloam,108795,sonnet high one spawn three assets
+make,2b,class-warlock;family-k;family-l,91839,sonnet medium one spawn three assets
+design,-,all,199748,opus high plan
+code,-,all,141148,opus medium scripts
+revision,S1,boss-eshkal-the-unmaker,72577,sonnet high shape revision (disconnected legs)
+make,2a,boss-old-mawkin;boss-sister-gloam,131085,sonnet high one spawn two assets
+make,2a,class-warlock;family-k;family-l,88734,sonnet medium one spawn three assets
+make,2a,boss-eshkal-the-unmaker,89668,sonnet high one asset after revised shape
+review,blind,boss-eshkal-the-unmaker;family-k;class-warlock,59535,r1 sonnet high
+review,blind,boss-old-mawkin;family-l;boss-sister-gloam,67892,r1 sonnet high
+review,blind,boss-eshkal-the-unmaker;family-k;class-warlock,60399,r2 sonnet high
+review,blind,boss-old-mawkin;family-l;boss-sister-gloam,62596,r2 sonnet high

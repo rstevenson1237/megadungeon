@@ -1,0 +1,23 @@
+# Asset packet: boss-eshkal-the-unmaker
+
+- Asset directory in the sandbox: `/tmp/shapegate/art/assets/creature/boss-eshkal-the-unmaker` (kind `creature`). Run everything from `/tmp/shapegate`.
+- Brief height: 8.5 m. Brief notes: Eshkal the Unmaker, a unique boss of the family-d-cap family, drawn bigger than its family: 3.7x the player as drawn, about 137 px tall. Drawn about 137 px tall at 1x.
+- Approved shape (Robert approved it flat at the shape gate): `base.v7`.
+
+## What you write (your arm is in the prompt the caller gave you)
+
+| Arm | Starts from | Writes | Outline rule (checked with `node tools/art-decor/overlap.mjs <dir> <draft> <yours>`) |
+| --- | --- | --- | --- |
+| 2a | the approved volume draft `base.v11` (shape `base.v7`), or `base.v15` (shape `base.v14`) when the caller says the shape was revised | `base.v12` | keep it: mean overlap at least 0.95, every cell at least 0.90, against the approved shape |
+| 2b | the approved shape `base.v7` | `base.v13` | budget: mean overlap at least 0.85, every cell at least 0.75, against `base.v7` |
+| shape revision | `base.v7` and Robert's note | `base.v14` | none: this is a new shape draft for the gate |
+
+## What you may read for this asset
+
+Only your starting version(s) above and their renders under `out/`, `brief.json`, and `/tmp/shapegate/art/direction.json`. Do not read any other version file of this asset (the shipped one and the other arms' are in the same folder), `art/ledger.jsonl`, `/home/user/megadungeon/art/experiments/`, `/mnt/project-files/`, or `/tmp/shapegate/keys-hidden` and `/tmp/shapegate/review`.
+
+## What a fresh blind reviewer said about an earlier decorated version of this asset
+
+The same note the December 6 makers had. Answer it as far as your arm's outline rule allows; name what you could not do.
+
+> Blind score 6. Note: reads as a dragon at 1x in all four facings (horns, wings, tail, digitigrade legs), body ramp dominant, gate pass · limbs and tail are rubbery tube/capsule shapes with rounded end caps and flat pillow shading; back facing legs read as detached pills, front wing stub reads as a hand; toy-like rather than a hero boss · next: base revision - taper and join limbs into the body with jointed claws, bigger wings/head mass for a boss, model the torso with plane shading instead of a flat mid-tone, keep the crack motif fewer and darker

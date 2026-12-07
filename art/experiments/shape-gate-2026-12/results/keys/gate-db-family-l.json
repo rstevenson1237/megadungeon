@@ -1,0 +1,68 @@
+{
+ "asset": "family-l",
+ "seed": 662251083,
+ "made": "2026-12-07T16:50:51.324Z",
+ "arms": {
+  "G": {
+   "name": "Db",
+   "dir": "assets/creature/family-l",
+   "version": "base.v11"
+  }
+ },
+ "order": [
+  "G"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "w",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [],
+ "sheets": [
+  "family-l-1.png"
+ ]
+}

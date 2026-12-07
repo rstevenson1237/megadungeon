@@ -1,0 +1,15 @@
+{
+  "asset": "boss-sister-gloam",
+  "reviewer": "r2",
+  "rank": ["J", "W", "N", "P", "A"],
+  "reasons": {
+    "J": "Best shaded hooded robe with lit folds, pale face and red gem; clear crook staff, reads as a hooded sister at 1x in every facing.",
+    "W": "Same strong robe shading as J, but the white skull-like face and busier staff head are slightly less human; still clean and consistent.",
+    "N": "Readable hood, face and staff, but the robe is flat and cone-like with little fold shading.",
+    "P": "Good ragged hem and dark hooded face, but the face is too dark to read and the attack frame has an oversized grey floor blob.",
+    "A": "Flat single-tone cone robe with a dot face; boxy peaked silhouette, little shading or detail for a boss."
+  },
+  "scores": { "J": 6.5, "W": 6, "N": 5, "P": 4.5, "A": 3.5 },
+  "facingsOneFigure": { "J": true, "W": true, "N": true, "P": true, "A": true },
+  "pairs": { "P1": { "pick": "same", "confidence": 1, "reason": "Both blocks look essentially identical; only the floor shadow differs slightly." } }
+}

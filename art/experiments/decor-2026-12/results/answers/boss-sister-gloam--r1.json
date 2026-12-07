@@ -1,0 +1,22 @@
+{
+  "asset": "boss-sister-gloam",
+  "reviewer": "r1",
+  "rank": ["T", "M", "B"],
+  "reasons": {
+    "T": "Taller, human hooded figure with shoulders, belt, sleeves and ragged hem; dark face with lit eyes reads grim and stays in all four facings; best fit to the 47 px / 1.3x brief and the organic-shape rule; orb is a cold grey rather than a glow.",
+    "M": "Clean pale face and warm cream orb read at 1x and the facings agree, but the body is a flat cone/triangle robe (boxy rule) and the figure is shorter and less boss-like.",
+    "B": "Same cone body as M, with a flat orange blob for a face that reads as a mask or a blank, and no mouth or eye detail; weakest face and no extra finish."
+  },
+  "scores": { "T": 7, "M": 6, "B": 5 },
+  "pairs": {
+    "P1": { "pick": "right", "confidence": 1, "reason": "Right adds a light rim along the hood and shoulder line; slightly better lighting, otherwise equal." },
+    "P2": { "pick": "right", "confidence": 2, "reason": "Left has a flat pale face and no rim light; right has the lit hood edge and a face with a mouth." },
+    "P3": { "pick": "right", "confidence": 2, "reason": "Left face is a flat orange blob; right has a readable pale face with eyes." },
+    "P4": { "pick": "same", "confidence": 1, "reason": "No difference I can see." },
+    "P5": { "pick": "left", "confidence": 1, "reason": "Left has a slightly fuller collar/shoulder highlight giving the cloak more form; the difference is small." },
+    "P6": { "pick": "same", "confidence": 1, "reason": "No visible difference." },
+    "P7": { "pick": "right", "confidence": 1, "reason": "Right has a small red mouth, adding a facial feature; left face is blank." },
+    "P8": { "pick": "same", "confidence": 1, "reason": "No visible difference." },
+    "P9": { "pick": "same", "confidence": 1, "reason": "No visible difference." }
+  }
+}

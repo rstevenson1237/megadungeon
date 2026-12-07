@@ -1,0 +1,21 @@
+{
+  "asset": "family-k",
+  "reviewer": "r2",
+  "rank": ["N", "Z", "G"],
+  "reasons": {
+    "N": "Only version with grey blades in both hands, so it reads as an armed kobold scrapper at a glance, and the tail-and-snout silhouette stays reptilian; front view is a little busy at 1x.",
+    "Z": "Pale belly patch and brighter lit chest give the body form and a reptile read, cleaner than N, but nothing says kobold beyond the snout and tail.",
+    "G": "Flat dark torso with only a small blue scrap; the least shading and detail, reads as a generic lanky lizard and sinks into the floor shadow."
+  },
+  "scores": { "G": 4, "Z": 5, "N": 5.5 },
+  "pairs": {
+    "P1": { "pick": "same", "confidence": 2, "reason": "Only a few pixels differ in a thin band near the tail or arm; no visible difference at 1x or 3x." },
+    "P2": { "pick": "same", "confidence": 2, "reason": "Same sprite apart from a couple of pixels of the tail; I can't see a difference." },
+    "P3": { "pick": "same", "confidence": 2, "reason": "Differences are one or two edge pixels only." },
+    "P4": { "pick": "same", "confidence": 3, "reason": "Pixel-identical." },
+    "P5": { "pick": "left", "confidence": 2, "reason": "Right adds a pale blob on the back-left arm that breaks the arm line and looks like noise; left keeps a continuous arm." },
+    "P6": { "pick": "left", "confidence": 1, "reason": "Right adds a bright pale block at the chest or chin in the front views; it brightens the middle but reads as a blotch, so left is cleaner." },
+    "P7": { "pick": "same", "confidence": 1, "reason": "Only a few pixels differ in the torso or arm; no visible gain either way." },
+    "P8": { "pick": "same", "confidence": 2, "reason": "Attack frame is the same apart from two or three edge pixels." }
+  }
+}

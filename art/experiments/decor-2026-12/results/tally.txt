@@ -1,0 +1,101 @@
+== per asset
+boss-eshkal-the-unmaker
+  r1: A > B > base   catch pass
+  r2: A > B > base   catch pass
+  B over A: 0/2 reviewers (all prefer A)
+  B over base: 2/2 reviewers (all prefer B)
+boss-old-mawkin
+  r1: A > B > base > C   catch pass
+  r2: A > C > B > base   catch pass
+  B over A: 0/2 reviewers (all prefer A)
+  B over base: 2/2 reviewers (all prefer B)
+  C over A: 0/2 reviewers (all prefer A)
+boss-sister-gloam
+  r1: A > B > base   catch pass
+  r2: A > B > base   catch pass
+  B over A: 0/2 reviewers (all prefer A)
+  B over base: 2/2 reviewers (all prefer B)
+class-warlock
+  r1: Ap > A > C > base > B   catch pass
+  r2: Ap > A > C > base > B   catch pass
+  B over A: 0/2 reviewers (all prefer A)
+  B over base: 0/2 reviewers (all prefer base)
+  C over A: 0/2 reviewers (all prefer A)
+family-k
+  r1: A > base > B   catch pass
+  r2: A > base > B   catch pass
+  B over A: 0/2 reviewers (all prefer A)
+  B over base: 0/2 reviewers (all prefer base)
+family-l
+  r1: base > B > Ap > A   catch pass
+  r2: A > B > Ap > base   catch pass
+  B over A: 1/2 reviewers (split)
+  B over base: 1/2 reviewers (split)
+== decision rule (decoration-limited set)
+  set: class-warlock, family-l, boss-sister-gloam, family-k
+  B over A by every reviewer: 0 of 4 (need 3 of 4); controls where every reviewer prefers A: class-warlock, boss-sister-gloam
+  B over base by every reviewer: 1 of 4 (need 3 of 4)
+  tokens: B 0 per asset, A' 0
+  ADOPT: no
+  route C: Mawkin C over A by every reviewer false; Warlock C at least level with A false
+== sign tests, B against A (an asset wins when every reviewer prefers B)
+  allAssets: 0 wins, 5 losses, ties excluded; one-sided p 1.000, two-sided p 0.063
+  decorationSet: 0 wins, 3 losses, ties excluded; one-sided p 1.000, two-sided p 0.250
+== layers (reviewers who passed the catch pair; 0 judgements excluded)
+  boss-eshkal-the-unmaker/fangs      keep 0 drop 0 same 2  conf 0/0
+  boss-eshkal-the-unmaker/torso-volume keep 2 drop 0 same 0  conf 4/0
+  boss-eshkal-the-unmaker/rim        keep 1 drop 1 same 0  conf 1/1
+  boss-eshkal-the-unmaker/form       keep 1 drop 0 same 1  conf 1/0
+  boss-eshkal-the-unmaker/claws      keep 0 drop 0 same 2  conf 0/0
+  boss-eshkal-the-unmaker/finger-ink keep 0 drop 2 same 0  conf 0/2
+  boss-eshkal-the-unmaker/eyes       keep 0 drop 0 same 2  conf 0/0
+  boss-eshkal-the-unmaker/back-scales keep 1 drop 1 same 0  conf 1/1
+  boss-old-mawkin/seam               keep 1 drop 0 same 1  conf 1/0
+  boss-old-mawkin/maw                keep 0 drop 0 same 2  conf 0/0
+  boss-old-mawkin/eyes               keep 0 drop 0 same 2  conf 0/0
+  boss-old-mawkin/hide               keep 1 drop 0 same 1  conf 1/0
+  boss-old-mawkin/volume             keep 1 drop 1 same 0  conf 1/1
+  boss-old-mawkin/rim                keep 0 drop 1 same 1  conf 0/1
+  boss-old-mawkin/form               keep 1 drop 1 same 0  conf 2/1
+  boss-sister-gloam/rim              keep 2 drop 0 same 0  conf 4/0
+  boss-sister-gloam/hood-rim         keep 2 drop 0 same 0  conf 4/0
+  boss-sister-gloam/face             keep 2 drop 0 same 0  conf 3/0
+  boss-sister-gloam/hem              keep 0 drop 1 same 1  conf 0/1
+  boss-sister-gloam/robe-vol         keep 0 drop 2 same 0  conf 0/3
+  boss-sister-gloam/crook            keep 1 drop 0 same 1  conf 1/0
+  boss-sister-gloam/mouth            keep 2 drop 0 same 0  conf 3/0
+  boss-sister-gloam/eyes             keep 1 drop 0 same 1  conf 1/0
+  class-warlock/eyes                 keep 0 drop 0 same 2  conf 0/0
+  class-warlock/hem                  keep 1 drop 0 same 1  conf 1/0
+  class-warlock/horns                keep 1 drop 0 same 1  conf 1/0
+  class-warlock/chain                keep 2 drop 0 same 0  conf 4/0
+  class-warlock/belt                 keep 2 drop 0 same 0  conf 2/0
+  class-warlock/coat                 keep 1 drop 1 same 0  conf 1/2
+  class-warlock/form                 keep 1 drop 0 same 1  conf 2/0
+  class-warlock/rim                  keep 2 drop 0 same 0  conf 2/0
+  family-k/mouth                     keep 0 drop 0 same 2  conf 0/0
+  family-k/belt                      keep 0 drop 0 same 2  conf 0/0
+  family-k/horn                      keep 0 drop 0 same 2  conf 0/0
+  family-k/form                      keep 1 drop 1 same 0  conf 2/1
+  family-k/vol                       keep 2 drop 0 same 0  conf 2/0
+  family-k/scales                    keep 0 drop 0 same 2  conf 0/0
+  family-k/eyes                      keep 0 drop 0 same 2  conf 0/0
+  family-l/eyes                      keep 1 drop 0 same 1  conf 1/0
+  family-l/scales                    keep 0 drop 1 same 1  conf 0/1
+  family-l/rim                       keep 0 drop 0 same 2  conf 0/0
+  family-l/lift                      keep 1 drop 0 same 1  conf 2/0
+  family-l/spec                      keep 0 drop 0 same 2  conf 0/0
+  family-l/form                      keep 0 drop 1 same 1  conf 0/1
+== primitives (keep in at least 2/3 of judgements)
+  mouth        drop  keep 2/8 (25%), drop 0, same 6; sign p 0.250 one-sided
+  reshade      KEEP  keep 5/6 (83%), drop 1, same 0; sign p 0.109 one-sided
+  rim          drop  keep 5/10 (50%), drop 2, same 3; sign p 0.227 one-sided
+  formShadow   drop  keep 4/12 (33%), drop 5, same 3; sign p 0.746 one-sided
+  specular     drop  keep 2/10 (20%), drop 0, same 8; sign p 0.250 one-sided
+  innerLine    drop  keep 3/6 (50%), drop 2, same 1; sign p 0.500 one-sided
+  eyes         drop  keep 2/12 (17%), drop 0, same 10; sign p 0.250 one-sided
+  scales       drop  keep 2/8 (25%), drop 2, same 4; sign p 0.688 one-sided
+  tone         KEEP  keep 4/6 (67%), drop 1, same 1; sign p 0.188 one-sided
+  trim         drop  keep 1/4 (25%), drop 1, same 2; sign p 0.750 one-sided
+  strap        KEEP  keep 2/2 (100%), drop 0, same 0; sign p 0.250 one-sided
+  belt         drop  keep 2/4 (50%), drop 0, same 2; sign p 0.250 one-sided

@@ -1,0 +1,22 @@
+{
+  "asset": "boss-eshkal-the-unmaker",
+  "reviewer": "r1",
+  "rank": ["D", "A", "C"],
+  "reasons": {
+    "D": "Clearly the most finished: pale rim highlights on head, neck, belly and legs give real volume, a glowing crack down the chest, spine ridge, horns lighter, wings read as membrane with bones; still reads as one dragon in all four facings. Weaknesses: wings smaller than C/A, still orange not violet, back-right leg and tail a bit lumpy.",
+    "A": "Adds scale stipple, belly band and a few highlights over the flat base so it reads less like a cut-out, but the dither dots are noisy at 1x, shading is mostly one dark flat band, face and lighting remain minimal; wings are the best of the three though.",
+    "C": "Flat orange fill with a black outline, a single dark underside and dark far leg; almost no lighting, no texture, no face beyond a dot; reads as a plain blob compared with the anchors."
+  },
+  "scores": { "C": 4.0, "A": 5.0, "D": 6.5 },
+  "pairs": {
+    "P1": { "pick": "same", "confidence": 1, "reason": "Only a slightly lighter or more ragged wing membrane on the right; not a visible improvement at 1x." },
+    "P2": { "pick": "same", "confidence": 1, "reason": "Wing tone differs faintly; body, belly highlight and head identical." },
+    "P3": { "pick": "left", "confidence": 2, "reason": "Right covers the whole body in dither dots and loses the belly highlight and volume; left is cleaner and has better light." },
+    "P4": { "pick": "left", "confidence": 1, "reason": "Right has duller, darker horns and a darker, heavier belly and tail; left horns pop and the body stays brighter." },
+    "P5": { "pick": "same", "confidence": 1, "reason": "Differences are a few pixels of horn or wing tone; not readable." },
+    "P6": { "pick": "same", "confidence": 1, "reason": "Right wing is slightly more translucent; no real difference in read." },
+    "P7": { "pick": "left", "confidence": 1, "reason": "Left wing ribs are brighter red, so the wing structure reads a little better; right ribs sink into the membrane." },
+    "P8": { "pick": "same", "confidence": 1, "reason": "Belly patch and wing shading differ by a few pixels only." },
+    "P9": { "pick": "left", "confidence": 1, "reason": "Left has a smoother belly with a clear pale highlight and fewer dots; right is noisier." }
+  }
+}

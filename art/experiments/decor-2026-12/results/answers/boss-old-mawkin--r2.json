@@ -1,0 +1,22 @@
+{
+  "asset": "boss-old-mawkin",
+  "reviewer": "r2",
+  "rank": ["X", "R", "W", "Y"],
+  "reasons": {
+    "X": "Reads as a hunched three-headed beast best: snaking side heads with snouts, red eyes and a mouth, ribbed belly and lit highlights; back-right facing has an odd brown pole and it is pale for the palette.",
+    "R": "Big hunched hydra mass with three heads reads at 1x and has the most life, but it has no clean outline, is blobby and noisy, and clashes with the anchor row's line and shading style.",
+    "W": "Same robotic stalk-body as Y but with body stipple, a tooth and a stronger belly highlight; side heads are mushroom-cap paddles and the whole thing looks like a statue or machine, not a beast.",
+    "Y": "Plainest version: flat shading, no facial detail beyond a dot eye, side heads look like paddle hands; the hydra reading is weak and it is stiff and symmetrical."
+  },
+  "scores": { "X": 5.5, "R": 5, "W": 4.5, "Y": 3.5 },
+  "pairs": {
+    "P1": { "pick": "right", "confidence": 1, "reason": "Right adds a brighter belly highlight, giving more lit volume; the rest is identical." },
+    "P2": { "pick": "same", "confidence": 1, "reason": "Only a few pixels near the neck and chin differ; nothing visible at 1x." },
+    "P3": { "pick": "same", "confidence": 1, "reason": "Differences are a handful of pixels around the head and are not readable." },
+    "P4": { "pick": "right", "confidence": 1, "reason": "Right keeps the stipple texture on the body and legs, so the large body is not a flat slab; left is cleaner but plainer." },
+    "P5": { "pick": "same", "confidence": 3, "reason": "The two sides are pixel-identical." },
+    "P6": { "pick": "left", "confidence": 1, "reason": "Right flares the head tips into mushroom caps and adds a noisy dithered belly highlight; left is cleaner." },
+    "P7": { "pick": "right", "confidence": 1, "reason": "Right has slightly deeper body shading and cleaner leg texture, so the volume reads a little better." },
+    "P8": { "pick": "right", "confidence": 2, "reason": "Left has pale outline stitches at the leg and body joints that add noise; right has a cleaner outline there." }
+  }
+}

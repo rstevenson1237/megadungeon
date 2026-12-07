@@ -1,0 +1,59 @@
+{
+ "asset": "boss-old-mawkin",
+ "seed": 662242198,
+ "made": "2026-12-07T16:50:42.443Z",
+ "arms": {
+  "C": {
+   "name": "Db",
+   "dir": "assets/creature/boss-old-mawkin",
+   "version": "base.v15"
+  }
+ },
+ "order": [
+  "C"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [],
+ "sheets": [
+  "boss-old-mawkin-1.png"
+ ]
+}

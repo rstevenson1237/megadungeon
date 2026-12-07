@@ -1,0 +1,24 @@
+{
+  "asset": "class-warlock",
+  "reviewer": "r2",
+  "rank": ["G", "Y", "Q", "V", "X"],
+  "reasons": {
+    "G": "Best 1x read: dark blue coat to the shins, hood plus horn circlet, red-lit tome on a chain and a red sash give a clear focal accent; four facings read as one figure and the palette stays in the cloth/accent ramps.",
+    "Y": "Long olive coat reaches the ankles so the caster silhouette is right and the red tome pops, but the olive body is murky against the floor and the face and hood are less defined than G.",
+    "Q": "Most hooded and robed silhouette with a dagger lunge frame, but at 1x it is a blue smudge, facings differ in mass, and tome, face and coat details are lost.",
+    "V": "Reads as an olive goblin or soldier with a short tunic and pale trousers, not a long-coated caster; the tome is a dull square and there is no accent colour.",
+    "X": "Same body as V with bright pale trousers that dominate at 1x and break the dark-caster read; no long coat, flat tome, weakest identity."
+  },
+  "scores": { "G": 7, "Y": 6, "Q": 5, "V": 4, "X": 3.5 },
+  "pairs": {
+    "P1": { "pick": "same", "confidence": 3, "reason": "No visible difference in any facing." },
+    "P2": { "pick": "same", "confidence": 3, "reason": "Identical at 3x." },
+    "P3": { "pick": "same", "confidence": 3, "reason": "Identical at 3x." },
+    "P4": { "pick": "same", "confidence": 3, "reason": "Identical at 3x." },
+    "P5": { "pick": "right", "confidence": 2, "reason": "Right tome has a clasp and edge detail and reads as a book on a chain; left is a plain brown block." },
+    "P6": { "pick": "right", "confidence": 1, "reason": "Right adds a light belt buckle that gives the waist a focal point; otherwise the same." },
+    "P7": { "pick": "left", "confidence": 1, "reason": "Right adds a dark band across the chest that muddies the torso; left keeps the cleaner shape, though the right gives a little more volume." },
+    "P8": { "pick": "same", "confidence": 1, "reason": "Only a faint sleeve shade change, not visible at 1x." },
+    "P9": { "pick": "right", "confidence": 1, "reason": "Right has a pale circlet band and brighter face highlight, so the head reads better; left face is flatter." }
+  }
+}

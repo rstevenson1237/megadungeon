@@ -1,0 +1,24 @@
+{
+  "asset": "class-warlock",
+  "reviewer": "r1",
+  "rank": ["G", "Y", "Q", "U", "X"],
+  "reasons": {
+    "G": "Clearest at 1x: dark blue long coat, visible face, horn circlet, red-glowing tome pops against the floor and reads as the caster's item; dagger visible; facings consistent; body still a bit boxy.",
+    "Y": "Long dark coat with a red tome on a chain and dagger, face and horns readable, ragged hem adds character; olive is muddy and the belt/chain area is a little noisy.",
+    "Q": "Only one with a true hood and long-coat silhouette and a good attack lunge, but face is hidden, body hunched and wider than the shared player body, and tome and dagger are murky at 1x.",
+    "U": "Dark olive reads as a dark caster but tunic and skirt are flat blocks, tome is a plain brown square, little decoration; boxy.",
+    "X": "Same design as U with a pale tan tunic block: brighter and clearer, but it looks like a light vest, not a dark caster, and the slab body is boxy."
+  },
+  "scores": { "G": 6.5, "Y": 5.5, "Q": 5, "U": 4.5, "X": 4 },
+  "pairs": {
+    "P1": { "pick": "same", "confidence": 3, "reason": "Pixel-identical." },
+    "P2": { "pick": "same", "confidence": 1, "reason": "Only a few face pixels differ: left shows a lit cheek patch, right a deeper brow shadow; not visible at 1x." },
+    "P3": { "pick": "right", "confidence": 1, "reason": "Right adds a dark-red hem trim to the coat skirt; a tiny gain in detail, barely visible at 1x." },
+    "P4": { "pick": "right", "confidence": 1, "reason": "Right has a brighter highlight on the left horn tip, so the circlet reads slightly better; tiny." },
+    "P5": { "pick": "right", "confidence": 2, "reason": "Right adds a chain/clasp to the tome, which the brief asks for; left is a plain brown square." },
+    "P6": { "pick": "right", "confidence": 1, "reason": "Right adds a pale belt buckle pixel that breaks up the dark belt; minor but an improvement." },
+    "P7": { "pick": "right", "confidence": 2, "reason": "Right adds dark shading bands on the chest and skirt, giving volume and breaking the flat pale block; visible at 1x." },
+    "P8": { "pick": "left", "confidence": 2, "reason": "Left keeps the shaded edge on the chest and skirt; right loses it and the body becomes a flatter, boxier slab." },
+    "P9": { "pick": "right", "confidence": 1, "reason": "Right has cleaner pale highlights on the face and circlet; left's orange pixels read as noise on the hood. Small difference." }
+  }
+}

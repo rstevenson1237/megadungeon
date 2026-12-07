@@ -1,0 +1,15 @@
+{
+  "asset": "boss-old-mawkin",
+  "reviewer": "r2",
+  "rank": ["P", "A", "Q", "Y", "C"],
+  "reasons": {
+    "P": "Red eyes and a scar give the head a face; best boss read at 1x, all four facings match, clean outline.",
+    "A": "Clean, consistent horned multi-armed body with red belly band; reads well but head is blank and generic.",
+    "Q": "Most detail (ribbed belly, face, brown mane) and strong front, but the back facing turns into a brown column and reads as a different figure; busy at 1x.",
+    "Y": "Bulkier, frowning face, but round blob feet and stacked-segment back view look lumpy and less coherent; legs lose the pillar read.",
+    "C": "Same body as A but blank, flat face; tidy yet the least characterful, little boss presence."
+  },
+  "scores": { "P": 6, "A": 5.5, "Q": 5, "Y": 5, "C": 4.5 },
+  "facingsOneFigure": { "P": true, "A": true, "Q": false, "Y": true, "C": true },
+  "pairs": { "P1": { "pick": "right", "confidence": 1, "reason": "Right has a more compact, cohesive head with eyes and mouth; left's long dark visor/neck column and brown cap read as a separate piece, though the two are close." } }
+}

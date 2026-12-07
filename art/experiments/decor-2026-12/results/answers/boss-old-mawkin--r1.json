@@ -1,0 +1,22 @@
+{
+  "asset": "boss-old-mawkin",
+  "reviewer": "r1",
+  "rank": ["X", "W", "Y", "R"],
+  "reasons": {
+    "X": "Only version where the side heads read as heads (red eyes, jaw), belly banding and a spine add detail; cleanest silhouette, still a bit upright/boxy and the back view has an odd olive column",
+    "W": "Spotted flank and belly detail give some texture, but the side heads read as mushroom/hand shapes and the body is stiff, upright and boxy, not hunched",
+    "Y": "Same stiff upright build as W without the surface detail; reads as a plain grey statue with a red belly band",
+    "R": "Hunched, organic and clearly beastlike with three heads, but muddy and noisy at 1x, the facings do not read as one creature (back-left is a tall blob), and heavy red dominates"
+  },
+  "scores": { "X": 6, "W": 5, "Y": 4.5, "R": 4 },
+  "pairs": {
+    "P1": { "pick": "same", "confidence": 1, "reason": "No difference I can see" },
+    "P2": { "pick": "same", "confidence": 1, "reason": "No visible difference" },
+    "P3": { "pick": "same", "confidence": 1, "reason": "No visible difference" },
+    "P4": { "pick": "same", "confidence": 1, "reason": "No visible difference" },
+    "P5": { "pick": "same", "confidence": 1, "reason": "No visible difference" },
+    "P6": { "pick": "right", "confidence": 1, "reason": "Right has slightly more defined, pointed side heads and a flatter belly band; left side heads are blunter" },
+    "P7": { "pick": "same", "confidence": 1, "reason": "No visible difference" },
+    "P8": { "pick": "left", "confidence": 1, "reason": "Left belly patch has a clearer light top and form; right is a little flatter" }
+  }
+}

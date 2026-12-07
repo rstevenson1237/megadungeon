@@ -1,0 +1,59 @@
+{
+ "asset": "boss-eshkal-the-unmaker",
+ "seed": 663083359,
+ "made": "2026-12-07T17:04:43.886Z",
+ "arms": {
+  "N": {
+   "name": "V1",
+   "dir": "assets/creature/boss-eshkal-the-unmaker",
+   "version": "base.v15"
+  }
+ },
+ "order": [
+  "N"
+ ],
+ "cells": [
+  {
+   "state": "idle",
+   "facing": "s",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "e",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "idle",
+   "facing": "n",
+   "frame": 0,
+   "durations": [
+    600,
+    600
+   ]
+  },
+  {
+   "state": "attack",
+   "facing": "s",
+   "frame": 2,
+   "durations": [
+    80,
+    40,
+    120,
+    60
+   ]
+  }
+ ],
+ "pairs": [],
+ "sheets": [
+  "boss-eshkal-the-unmaker-1.png"
+ ]
+}
