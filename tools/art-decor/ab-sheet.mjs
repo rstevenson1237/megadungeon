@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 // Blind A/B sheets for the decor experiment (no model calls):
 //   node tools/art-decor/ab-sheet.mjs <asset> --arms base=base.v5,A=base.v8,B=<dir|id>[:version][,C=...]
-//        [--layers] [--layers-arm B] [--keys results/keys/<asset>.json] [--out <dir>] [--seed n] [--floor <dir|id>:<version>]
+//        [--layers] [--layers-arm B] [--catch <arm>] [--keys results/keys/<asset>.json] [--out <dir>] [--seed n] [--floor <dir|id>:<version>]
 // An arm is a version of the asset (base.vN / finish.vN), or <dir|id>[:version] for a version elsewhere (default base.v1).
 // Writes <out>/<asset>-1.png … (each edge at most 1568 px): the arms under random letters at 1x on the floor tile and
 // at 3x (lowered to fit), the same-kind anchor row, then with --layers one pair per layer of the layers arm ("B" and
 // "B without that layer", sides at random) and one catch pair of two identical renders, labelled P1, P2 … in random order.
+// --catch <arm> without --layers: a single catch pair (two identical renders of that arm) and no layer pairs; with
+// --layers it names the arm the catch pair shows.
 // The key (letters, sides, the catch pair) goes to --keys; reviewers never read it.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -96,15 +98,16 @@ export async function abSheet(asset, opt) {
   const anchors = (brief.kind === 'character' || brief.kind === 'creature' ? ['character.png', 'classes.png'] : [`${brief.kind}.png`]).map(f => path.join(art, 'anchors', f)).filter(f => fs.existsSync(f)).map(readPng);
   if (anchors.length) { const r = row(anchors.map(a => onFloorStrip(a, tile)), fitK(k => anchors.reduce((a, im) => a + im.w * k + 6, 0) + 60, [2, 1])); blocks.push(labelled('ANCHORS', r, 2)); }
 
-  // per-layer pairs and one catch pair
-  if (opt.layers) {
-    const la = strips.find(s => s.name === (opt.layersArm ?? 'B'));
-    if (!la) throw new Error(`no arm named ${opt.layersArm ?? 'B'} for --layers`);
-    const lmod = await import(pathToFileURL(path.join(la.dir, `${la.version}.js`)).href);
-    const layers = lmod.LAYERS ?? [];
+  // per-layer pairs and one catch pair (--layers), or the catch pair alone (--catch <arm>, no --layers)
+  if (opt.layers || opt.catch) {
+    const armNamed = (name, flag) => { const s = strips.find(x => x.name === name); if (!s) throw new Error(`no arm named ${name} for ${flag}`); return s; };
+    const la = opt.layers ? armNamed(opt.layersArm ?? 'B', '--layers') : armNamed(opt.catch, '--catch');
+    const ca = opt.catch ? armNamed(opt.catch, '--catch') : la;
+    const layers = opt.layers ? (await import(pathToFileURL(path.join(la.dir, `${la.version}.js`)).href)).LAYERS ?? [] : [];
     const pc = [pick[0], pick[1] ?? pick[0], pick[pick.length - 1]].filter((v, i, a) => a.indexOf(v) === i);
     const fullCells = pc.map(i => onFloor(cellImage(la.strip, i, la.cw), tile));
-    const kp = fitK(k => 2 * pc.length * la.cw * k + 2 * pc.length * 6 + 80, [3, 2, 1]);
+    const catchCells = ca === la ? fullCells : pc.map(i => onFloor(cellImage(ca.strip, i, ca.cw), tile));
+    const kp = fitK(k => 2 * pc.length * Math.max(la.cw, ca.cw) * k + 2 * pc.length * 6 + 80, [3, 2, 1]);
     const items = [];
     for (const l of layers) {
       const od = offScratch(la.dir, la.version, l.id), off = readPng(ensureRender(od, 'base.v1'));
@@ -118,8 +121,8 @@ export async function abSheet(asset, opt) {
     const pblocks = [];
     order2.forEach((it, j) => {
       const P = `P${j + 1}`, fullLeft = rnd() < 0.5;
-      const left = it.catch ? fullCells : fullLeft ? fullCells : it.offCells, right = it.catch ? fullCells : fullLeft ? it.offCells : fullCells;
-      key.pairs.push(it.catch ? { pair: P, catch: true } : { pair: P, layer: it.layer, op: it.op, full: fullLeft ? 'left' : 'right', identical: it.same });
+      const left = it.catch ? catchCells : fullLeft ? fullCells : it.offCells, right = it.catch ? catchCells : fullLeft ? it.offCells : fullCells;
+      key.pairs.push(it.catch ? { pair: P, catch: true, arm: ca.name } : { pair: P, layer: it.layer, op: it.op, full: fullLeft ? 'left' : 'right', identical: it.same });
       const rl = row(left, kp), rr = row(right, kp), both = blank(rl.w + 30 + rr.w, rl.h, BG);
       blit(both, rl, 0, 0); blit(both, rr, rl.w + 30, 0);
       for (let y = 0; y < both.h; y++) both.data.set([90, 90, 90, 255], (y * both.w + rl.w + 14) * 4);
@@ -147,6 +150,6 @@ if (isMain(import.meta.url)) {
     else if (a[i].startsWith('--')) { const k = a[i].slice(2).replace(/-(.)/g, (_, c) => c.toUpperCase()); opt[k] = a[++i]; }
     else asset = a[i];
   }
-  if (!asset || !opt.arms) { console.error('usage: ab-sheet.mjs <asset> --arms base=base.v5,A=base.v8,B=<dir|id>[:version] [--layers] [--layers-arm B] [--keys file] [--out dir] [--seed n] [--floor dir:version]'); process.exit(2); }
+  if (!asset || !opt.arms) { console.error('usage: ab-sheet.mjs <asset> --arms base=base.v5,A=base.v8,B=<dir|id>[:version] [--layers] [--layers-arm B] [--catch arm] [--keys file] [--out dir] [--seed n] [--floor dir:version]'); process.exit(2); }
   abSheet(asset, opt).then(r => { for (const f of r.files) console.log(`${f.f} ${f.w}x${f.h}`); console.log(`key: ${r.keys}`); }, e => { console.error(e.stack ?? e); process.exit(2); });
 }

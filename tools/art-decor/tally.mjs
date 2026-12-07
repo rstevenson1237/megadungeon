@@ -3,7 +3,8 @@
 //   node tools/art-decor/tally.mjs <results dir> [--json]
 // Reads the keys (<dir>/keys/<asset>.json, written by ab-sheet.mjs) and every answer file (any other *.json under
 // <dir> with "asset" and "rank"; format in tools/art-decor/README.md). Optional: <dir>/groups.json
-// { "decoration": [...], "controls": [...], "form": [...] } and <dir>/tokens.csv (asset,route,phase,tokens).
+// { "decoration": [...], "controls": [...], "form": [...] } and <dir>/tokens.csv (columns by header: asset, route,
+// phase and subagent_tokens, or tokens in older files).
 // Prints per asset the ranks and head-to-heads, the decision rule, per layer and per primitive keep rates (only
 // reviewers who passed that sheet's catch pair), and sign tests.
 import fs from 'node:fs';
@@ -23,6 +24,21 @@ export function signTest(wins, losses) {
   let one = 0; for (let k = wins; k <= n; k++) one += choose(n, k) / 2 ** n;
   let low = 0; for (let k = 0; k <= wins; k++) low += choose(n, k) / 2 ** n;
   return { n, one, two: Math.min(1, 2 * Math.min(one, low)) };
+}
+
+/** a CSV file with a header row → objects by column name (quoted fields allowed); t is the subagent_tokens column,
+ *  or the tokens column in older files */
+export function readCsv(file) {
+  const split = line => { const out = []; let cur = '', q = false; for (let i = 0; i < line.length; i++) { const ch = line[i]; if (q) { if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (ch === '"') q = false; else cur += ch; } else if (ch === '"') q = true; else if (ch === ',') { out.push(cur); cur = ''; } else cur += ch; } out.push(cur); return out; };
+  const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/).filter(l => l.trim());
+  if (!lines.length) return [];
+  const head = split(lines[0]).map(h => h.trim());
+  return lines.slice(1).map(l => {
+    const v = split(l), o = {};
+    head.forEach((h, i) => { o[h] = i === head.length - 1 ? v.slice(i).join(',') : v[i]; });
+    o.t = Number(o.subagent_tokens ?? o.tokens ?? 0) || 0;
+    return o;
+  });
 }
 
 function readJsonTree(dir, skip) {
@@ -76,8 +92,9 @@ export function tally(dir) {
   let tokens = null;
   const tfile = path.join(dir, 'tokens.csv');
   if (fs.existsSync(tfile)) {
-    const rows = fs.readFileSync(tfile, 'utf8').trim().split('\n').slice(1).map(l => l.split(',')).map(([asset, route, phase, t]) => ({ asset, route, phase, t: Number(t) }));
-    const per = route => { const m = {}; for (const r of rows.filter(r => r.route === route && dec.includes(r.asset))) m[r.asset] = (m[r.asset] ?? 0) + r.t; const v = Object.values(m); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+    const rows = readCsv(tfile);
+    const routeIs = (r, route) => r.route === route || (route === "A'" && r.route === 'Aprime');
+    const per = route => { const m = {}; for (const r of rows.filter(r => routeIs(r, route) && dec.includes(r.asset))) m[r.asset] = (m[r.asset] ?? 0) + r.t; const v = Object.values(m); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
     tokens = { B: per('B'), Aprime: per("A'") };
   }
   const rule = {

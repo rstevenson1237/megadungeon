@@ -91,6 +91,27 @@ the blind checks, with a temporary local config (`passes 1`, `blindRevisions 0`,
 "never"`); blind scores ran 1 to 2 under own scores. That config is never committed, and it must be in place while
 approving, since `approve` and the gallery compute finals from the config. artgen has no token budget of its own.
 
+## Spend rules (approved by Robert, December 7, 2026)
+
+From the December 2026 review (`docs/16-artgen-critical-review.md`, phase 1). They apply to every batch and redo
+from now on, and they change no setting that decides what ships:
+
+1. **Two blind-scored attempts per approach.** After two, change the approach (a hand edit, a new body plan, a
+   reference image) or accept the best version and list it on `art/redo.md`. In the redo, attempts 3 and later made
+   up 39% of the versions and raised the best blind score for only 10% of assets.
+2. **Batch the spawns.** Give one `art-maker` or `art-reviewer` spawn three or more assets when they are independent.
+   Each spawn costs about 45k tokens before it does anything; three assets in one agent cost about 1.4 times one.
+   Plan waves by spawns, not by assets.
+3. **One blind reviewer per version** where the pipeline allows. Do not go to a cheaper model for blind scores.
+4. **No one- or two-pixel features** (eyes, glints, scales, stitching) in briefs for sprites of 40 px or less: the
+   blind reviews did not see them. Spend the brief on silhouette, gear, head shape and the broad colour planes.
+5. **Makers read `owns/brief.json`**, not `brief list`, to see their asset's brief.
+6. **Record the tokens.** Pass `--agent-tokens-in` to every `score`, so analytics show the real cost per asset.
+
+Model tiers: design and analysis on Opus (high), code and checks on Opus (medium), drawing on Sonnet (medium, high
+for form-limited assets), blind review on Sonnet (high), and file listing, copying and table formatting on the
+cheapest tier.
+
 ## Running a batch
 
 1. **Before drawing:** run `brief lint` (above). Start effects from the nearest `artgen fx` preset (`fx --list`:
