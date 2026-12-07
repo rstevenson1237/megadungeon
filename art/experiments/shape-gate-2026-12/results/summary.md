@@ -19,4 +19,4 @@ Findings
 
 Cost (subagent tokens, this phase only): design 200k and scripts 141k, makers 583k (2a 382k, including Eshkal's shape revision, 2b 201k), reviewers 250k. Total 1.17M, under the 1.3M stop.
 
-Limits: six assets, two reviewers each; Robert had approved these shapes before, so his gate answers are biased; Eshkal's second-round gate answer was still pending when the tally ran (its pass was drawn from the revised draft, as the plan says); the makers in the 2a arm saw only the packet and the volume draft.
+Limits: six assets, two reviewers each; Robert had approved these shapes before, so his gate answers are biased; Robert approved Eshkal's revised draft (second round) after the pass was drawn, as the plan allows; the makers in the 2a arm saw only the packet and the volume draft.

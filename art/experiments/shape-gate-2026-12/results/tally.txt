@@ -8,8 +8,9 @@ boss-eshkal-the-unmaker (form, boss)
   scores: S 4.50, A 6.25, V 4.75, Da 4.00, Db 3.50   (December S 3.75, A 6.50)
   d: 2a -2.25, 2b -2.75; both rank A over the ship: 2a yes, 2b yes; both rank V over S: no
   overlap (mean/worst): G0 0.73/0.53, Da 1.00/1.00, Db 0.96/0.94
-  Robert: gate reject, drift reject
+  Robert: gate reject, gate 2 approve, drift reject
     gate: "the outline has disconnected limbs in some of the positions which is causing issues with the final rendered image"
+    gate2: "approve eshkal"
     drift: "the outline has disconnected limbs in some of the positions which is causing issues with the final rendered image"
   maker tokens: 2a 162245, 2b 36265
 boss-old-mawkin (form, boss)
