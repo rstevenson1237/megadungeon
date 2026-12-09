@@ -93,6 +93,19 @@ The rebuild line is my mistake: I deleted the first copy of the kit library whil
 
 Each phase says where the change lives (**this repo** or **artgen**, meaning the plugin in image_tools, which you take upstream), the work, how we know it worked, and the model tier. Tiers follow your plan: Opus high for analysis and design, Opus medium for code, Sonnet high or medium for assets, and the cheapest tier that can do each small job.
 
+**Status after artgen 0.15.0 (December 9, 2026).** The plugin now carries the artgen side of several phases; none
+is switched on in our config yet, and none has been measured on this project:
+
+- Phase 0 (d): done in artgen (`artgen tokens`, whole `--json` in pipes). `status` is faster in the plugin's
+  benchmark but not here (still 8 to 10 minutes; see `docs/15-art-workflow.md`). (a) to (c) are still ours to run.
+- Phase 2 follow-up: the connected-silhouette check shipped as `shape-connected`. The new `size` gate (a tolerant
+  key on a scripted blockout) is a different answer to the gate question than the two variants we tested.
+- Phases 3 and 4: attachments (`ctx.lib.attach`) and form primitives (`ctx.lib.form`: loft, neck, membrane, cloth,
+  head presets; a `smooth` union) are built in artgen, ahead of our own library trial. The "done when" tests above
+  still apply.
+- Phase 6: blind-only scoring (#79), `directions: 2` (#81), the #68 deadlock fix, gate-aware `selout` and `rim`,
+  and the at-the-bar warning all shipped. A decorate stage with a drift budget and the A/B review did not.
+
 ### Phase 0. Measure honestly (small; do first)
 
 | | |

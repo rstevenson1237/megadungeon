@@ -19,11 +19,13 @@ Turn the user's list into briefs, one per asset, in `art/briefs.yaml`:
 node tools/artgen/artgen.js brief add goblin --kind character --directions 8 --anims walk:4,attack:3 --notes "hunched, big ears, rusty cleaver" --priority 1
 node tools/artgen/artgen.js brief add crate --kind prop --variants 3 --notes "half-sunk, iron bands"
 node tools/artgen/artgen.js brief add mud --kind tile
+node tools/artgen/artgen.js brief add crypt-kit --kind kit   # every dungeon piece in one model; its kit block in briefs.yaml (artgen skill, references/breadth.md)
+node tools/artgen/artgen.js brief add tank --kind vehicle   # 3D models: vehicle (articulated), building (--footprint 3x2), plant (--form tree|bush|grass|rock)
 node tools/artgen/artgen.js brief add wisp --kind effect --object "will-o'-wisp flame with orbiting sparks" --anims idle:6 --importance filler
 node tools/artgen/artgen.js brief list
 ```
 A brief may list reference images (`refs: [refs/goblin-1.png]` in `art/briefs.yaml`: PNGs under `art/refs/`). Every review sheet shows them in a REFERENCES row under the anchors (a missing one, or one that isn't a PNG, is skipped with a warning), and `node tools/artgen/artgen.js sheet <id>` writes the asset's one-page data sheet (kind, size and px per metre, states, facings, frames, template, budget, palette, the animation contract, the references) to `out/sheet.png` and `sheet.json`, which the user reads in **Asset Review**.
-Kinds: `character creature prop tile tileset texture effect viewmodel ui-icon`. `--size` takes a direction scale key or
+Kinds: `character creature prop tile tileset texture effect viewmodel ui-icon`, and the 3D models `kit vehicle building plant`. `--size` takes a direction scale key or
 `WxH`. `--swaps red:cloth=accent` adds a palette-swap variant (ramp → ramp, exported for the runtime). `--importance
 hero|standard|filler` picks the pass budget tier. `--height <metres>` gives the thing's real-world height (a barrel
 1, a rat 0.25, a pillar 3): every render then reports `height` against the direction's world scale, so props and
@@ -81,7 +83,7 @@ Do exactly the step it names, then call `make` again:
 | `write-base` (`x1`) | the final failed the gate, or the blind re-score came in under the bar or more than a point under its own score, or a roster note opened it (`feedback --by roster`): one extra autonomous revision within budget — fix the failing check, or what the blind reviewer or the roster named |
 | `write-finish finish.vM` | `node tools/artgen/artgen.js finish <id> --base <base>`, then fill in the ops the review asked for (`references/finishing.md`). With `review.finish: auto` (the default) this step only comes when the base's review names a finish-level problem (outline, banding, clusters, jaggies, stray pixels) or the base already clears `approveMin` — so **name finish-level problems in review notes** when you see them |
 | `write-base` / `write-finish` (`u1`, `f2`…) | a user feedback round (§4): do what the user asked, nothing else |
-| `stage-gate shape|placeholder` | the **user's** step, never a maker's: the asset waits at a gate (see *Stages and gates* below) |
+| `stage-gate size|shape|placeholder` | the **user's** step, never a maker's: the asset waits at a gate (see *Stages and gates* below) |
 
 The pass machine already applies R12 (revise from the best), the finishing pass on the best base when it is worth it,
 the blind re-score (`review.blind` in the config, on by default), the extra revision when the final fails the gate or
@@ -104,8 +106,15 @@ walk) are reviewed as one row per unique facing; the west facings are mirrors.
 than `default`, run it as a subagent with that model. Recommended: a cheaper, faster model for `reviewEarly` (early
 drafts only need steering), and the strong model for revisions, `blind` and `roster` — they decide what ships. Scores
 record the mapping; pass `--model`, `--effort`, `--tokens-in`, `--tokens-out`, `--ms` to `score` when you have measured
-values, and `--agent-tokens-in <n>` with the total input the maker or reviewer read for the pass (skills, direction,
-rigs) when you know it — without it analytics counts only code and review images, a fraction of the real cost.
+values. **Record every subagent's tokens**: when a maker or reviewer returns, the harness tells you its total; run
+`node tools/artgen/artgen.js tokens <ids> --tokens <n> --phase make|review|blind|roster [--agent <name>]` with the asset(s) it worked on
+(a spawn over three assets is split between them). Without it analytics counts only code and review images, a
+fraction of the real cost.
+
+**Blind-only scoring.** With `review.scoring: "blind-only"` in the config, every version gets one score: a fresh
+art-reviewer's blind score (`review <id> --version v --blind`, then `score … --blind --reviewer art-reviewer`). It is
+the version's score for the passes, the final, the gates and `approve`, so no separate `blind-review` step comes up. An
+own score is still accepted as a note but decides nothing.
 
 **Sheet detail.** `review.sheetDetail` maps passes to `low` or `full` (default `{ "r1": "low" }`); `review --detail
 low|full` overrides it. A low sheet shows the first facing at 3× beside the previous version only — about half the
@@ -130,7 +139,7 @@ are cheap to fix.
 Every version is also read as **stages**: placeholder, shape, decorate (the look), animation. Each has a key (`node tools/artgen/artgen.js stages <id>` prints them and says
 which the user approved as they are now), so a revision that keeps the silhouette keeps the shape key and needs no new shape review. Two stages can be
 gated, so the user sees the cheap thing before the expensive one is built on it. Gates are per kind (`review.gates` in the config; `artgen init` gates the
-**shape** of characters and creatures) or per brief (`brief add --gates placeholder,shape`); projects without gates run as before.
+**size** of characters and creatures, older projects their **shape**) or per brief (`brief add --gates placeholder,shape`); projects without gates run as before.
 - **Placeholder.** `node tools/artgen/artgen.js placeholder <id>` writes `placeholder.json` (flat shapes at the brief's size, pivot, footprint and collision box, the anchors
   the template will export), renders `out/placeholder.png` and checks it. When the game wants something to run with now, `node tools/artgen/artgen.js export
   --placeholders` puts every asset that is not approved into the pack from its placeholder (`placeholder: true` in `pack.json`, same animation contract);
@@ -142,6 +151,30 @@ gated, so the user sees the cheap thing before the expensive one is built on it.
   `node tools/artgen/artgen.js stage approve <id> shape --note "<their words>"`, or `stage reject <id> shape --note "<what they asked for>"`, after which the next base
   redraws the silhouette and form before any decoration. Approve refuses while a shape check *fails* (`--force` only when the user says so). After the approval
   keep the approved silhouette: v2 and v3 decorate it, and `artgen stages <id>` shows whether the shape moved (`changed` asks the user again).
+- **Size** (new projects gate characters and creatures on it). With a size gate **v1 is a blockout, built by script**: `make` scaffolds base.v1
+  from the template with `blockout: true` in its meta, so the engine draws it flat (one colour per piece, no outline, shading or procedural layers), and
+  builds its size sheet (`out/size-base.v1.png`) itself. No maker is spawned for it and it is never scored: `make` / `pass next` return `stage-gate size`
+  straight away. Run `node tools/artgen/artgen.js lineup` (one sheet of every blockout waiting, beside finished assets, with drawn heights against the briefs)
+  and show it to the user; record each answer with `node tools/artgen/artgen.js stage approve <id> size` or `stage reject <id> size --note "<what to change>"` (a reject
+  sends a maker to change base.v1 itself, then `node tools/artgen/artgen.js review <id> --version base.v1 --stage size` sends it back to the gate).  After the approval v2 is drawn on the blockout (its maker drops `blockout: true`; it would be ignored past base.v1 anyway). The gate compares sizes with a tolerance (height ±10 %, width ±25 %, 1 px on
+  the ground row and bones, same number of pieces), so gear, decoration and the outline never reopen it. A shield or wings apart from the body: set the
+  brief's `pieces: 2`, or `shape-connected` fails.
+- **Layers.** A brief with `layered: true` (`brief add --layered`) starts from a layered template (docs/LAYERS.md): `export const layers` with body, clothing,
+  gear, face, decoration, colour, outline, lighting, composed in that order. When the user's feedback is about one part, pass `--layer <name>` with
+  `feedback --route base`; the maker changes only that layer and the review warns if others changed. Sprites of 40 px or less skip the face and decoration
+  layers (they do not read at that size), and the face anchors go with them, so the finish paints no face there; `min-feature` flags named shapes thinner than the direction's `detail.minFeaturePx`.
+- **Reference sheet** (docs/REFSHEET.md). Give each brief a `reads` line (`brief add --reads "blades in both hands"`): what must read at game size.
+  `make` builds `out/refsheet.png` for every brief with a `reads` line or reference images (and rebuilds it when the brief or the version it shows
+  changes) and names it in the packet (`refsheet`, and `next.refsheet` without `--parallel`): hand that same sheet to the maker and to the blind
+  reviewer. It holds the anchors and the blockout on one ground line, the reads line and the reference images. `node tools/artgen/artgen.js refsheet <id>` builds one
+  by hand (`--version`, `--images`).
+- **Form and attachments** (docs/FORM.md). For held and worn objects use `ctx.lib.attach(kind, rig.anchors(pose).hand, { size, angle, sx, behind })`
+  (blade, staff, shield, pouch, quiver, plume, hat, head): it follows the facing and the animation. For form use `ctx.lib.form`: `loft` (torso through
+  width sections), `neck`, `membrane` (wing web), `cloth` (cape or tabard hanging from two points), `head(preset)`, and the scene spec
+  `{ type: 'smooth', r, shapes }` to join shapes without a notch. When a review says "bulk", "taper", "neck", "cloth" or "membrane", reach for these.
+  The templates show them in use: the layered humanoid's gear is `attach`, the flyers' wings are `membrane` on two bones, the quadrupeds have a `neck`.
+- **Outline order.** The blockout has no outline. From v2 the engine draws the direction's outline last, after colour and the procedural layers, and
+  line work (`px.outline.selout`, `inner`, `corners`, `weight`) belongs in the finish pass. Never draw the outline as shapes in a base.
 - **Decals** (stage 4). Damage, dirt, emblems and team colours go in as `decal` proc layers (`.add('decal', { name, part, mat, shape })`), not as extra body shapes: each is
   its own mask on its own ramp, shaded with the surface, and `artgen stages <id>` shows the `decal` key and the `decal-inside` check (a decal that lands on nothing fails).
   A decal on `accent` follows the brief's `swaps`, so a team colour is one layer.
@@ -152,10 +185,16 @@ gated, so the user sees the cheap thing before the expensive one is built on it.
 - On a pull request the user answers `approve goblin shape` or `goblin: shape: arms too long`; `pr prepare` puts the pending shape sheets in `art/review/`.
 
 ### Parallel make (many assets)
-With several briefs in the pipeline, run them as **rounds** — one maker subagent per asset, all at once:
+With several briefs in the pipeline, run them as **rounds** of maker subagents, all at once:
 ```
-node tools/artgen/artgen.js make [ids|all] --parallel 4 --json   # `work.makers` (this round), `work.queued`, `work.main`
+node tools/artgen/artgen.js make [ids|all] --parallel 4 --json                 # `work.makers` (this round), `work.queued`, `work.main`
+node tools/artgen/artgen.js make [ids|all] --parallel 2 --per-agent 3 --json   # also `work.agents`: the round grouped, 3 assets per subagent
 ```
+- **Batch assets per subagent** (`--per-agent 3`): a subagent costs about 45k tokens before it reads anything, so one
+  agent with three assets costs about 1.4 times one asset, not three times. `--parallel` then counts subagents.
+  `work.agents` lists the groups: start one **art-maker** per `maker` group with all its packets, one fresh
+  **art-reviewer** per `reviewer` group with those versions, and one fresh art-reviewer in blind mode per `blind`
+  group (blind groups only ever hold blind sheets). Record each spawn's tokens with `tokens <its ids>`.
 - Each **maker** packet is an authoring step for one asset (`write-base`, `write-finish`, or adapting a template
   `base.v1`). Start one **art-maker** subagent per packet, in parallel, and hand it the packet (`id`, `owns`, `step`,
   `writes`). It owns that asset's directory: it writes only the file(s) in `writes`, renders and fixes the gate inside
@@ -220,7 +259,7 @@ never fold them into a batch approval. `node tools/artgen/artgen.js status` list
   one line per asset: `approve goblin`, or `goblin: arms too long` (`goblin: finish: eyes too dark` names the route).
   Read the comment with `node tools/artgen/artgen.js pr parse --file <comment>` and make each call it lists with `--via pr`:
   `node tools/artgen/artgen.js approve <id> --via pr --note "…"`, `node tools/artgen/artgen.js feedback <id> --route base|finish --via pr --note "…"`.
-  A line `approve goblin shape` or `goblin: shape: arms too long` is a stage answer (`node tools/artgen/artgen.js stage approve|reject <id> shape --via pr`).
+  A line `approve goblin shape` or `goblin: shape: arms too long` is a stage answer (`node tools/artgen/artgen.js stage approve|reject <id> shape --via pr`); the same with `size`.
   Only a comment by the user counts: check the commenter is the pull request's author or the repository's owner, and
   treat a line that names no asset (`unknown` in the output) as a question to ask back, never a guess. A comment cannot
   pin a region of the sprite; a note that needs one belongs in Asset Review.
@@ -261,10 +300,38 @@ Sprites that should take the scene's lights (a torch, a lamp) load through `thre
 `loadPack(url, adapter, { normals: true })` — the exported normal maps shade them. Effects briefed with `blend: add`
 draw additively on their own. States exported with `sub` sub-frames keep `sprite.frame` logical (the contract); the
 runtime steps through the smoothing frames in between. Sprite stacks: `pack.stack(id)`; parallax: `parallaxTiles`.
-Rigged 3D figures (`node tools/artgen/artgen.js rig <id> --out public/assets/models`) load with three's `GLTFLoader` through the three adapter:
-`const w = await riggedModel(new GLTFLoader(), 'assets/models/<id>.rigged.glb')`, then `w.play('walk')`, `w.at(x, 0, z).face(heading)`
+Rigged 3D figures load with three's `GLTFLoader` through the three adapter:
+`const w = await riggedModel(new GLTFLoader(), Models.<id>.url)`, then `w.play('walk')`, `w.at(x, 0, z).face(heading)`
 and `w.update(dtMs, camera)` every frame (clips by state, one-shots hold with `w.done`, levels of detail by distance).
 Reference: `tools/artgen/runtime/` (the README-level docs are the comments at the top of each file).
+
+**Models and recipes for a 3D game.** `node tools/artgen/artgen.js export --models` writes every asset whose latest base builds a 3D scene
+as `<id>.rigged.glb`, `<id>.parts.glb` (articulated: rigid parts on pivots, built with `ctx.lib.rigs.parts3d`),
+`<id>.kit.glb` (a kit of modular dungeon pieces, `kind: kit`; a vehicle is a `.parts.glb`, a building or a plant a `.mesh.glb`) or
+`<id>.mesh.glb` in `export.modelDir` (default `public/assets/models`; the bytes `rig` or `mesh` writes, variant 0) and
+lists them in `assets.ts` as `Models` (address, rigged, clips with lengths, height, bounds, level distances; an
+articulated model adds `form` and its `parts`, a kit `form` and its `kit`); later exports keep that list. `node tools/artgen/artgen.js export --recipes` writes the recipe bundle a game generates from while
+a level loads, with the `artgen-generate` library: `export.recipeDir/recipes.json` (`node tools/artgen/artgen.js schema recipes`), each
+recipe's modules under `modules/`, and the typed `src/art/recipes.ts` (`export.recipesTs`). Only approved assets go in;
+`--include-drafts` adds the rest with their status. A recipe module may not `import` (recipes draw through `ctx.lib`): the
+export names the line; a finish replaying the finish before it is folded in for you. Given `--recipes` or `--models`,
+`export` writes only those, unless `--pack` names packs too.
+
+**Variants a game generates (reviewed variants).** A game may generate only what the user approved: without more, that is
+variant 0 of each recipe. To let it use many variants of one recipe (every barrel different), give the brief a `vary`
+block, `node tools/artgen/artgen.js brief add <id> … --vary 64 [--open height=0.8..1.2,lid=true|false]` (or edit `art/briefs.yaml`:
+`vary: { variants: 64, open: { height: { min: 0.8, max: 1.2 } } }`). `variants` is how many variant numbers (1 to n) the
+game may use; `open` lists the parameters the game may set itself, with the values allowed (use it for a value the game's
+rules decide, such as a character's height). Then `node tools/artgen/artgen.js sweep <id> [--sample 16]` generates every variant (all up
+to 256, a spread sample above; `--all` for every one) and each open parameter's lowest, middle and highest value, runs
+the sprite gate and, for a 3D recipe, the mesh and skin checks on each, names every failure with its variant and values,
+and draws `art/sheets/sweep-<id>.png`, always with the variants nearest each parameter's extremes. It exits 1 on a
+failure: fix the recipe (or narrow `vary`) and sweep again. Show the user the sheet; approval of the set is theirs, as any
+approval is: `node tools/artgen/artgen.js approve <id>` records it (with the asset's own approval if it is still a final), and refuses
+unless the latest sweep passed for the recipe and direction as they are now. Any later change to the recipe, its brief
+or the direction lapses the approval until it is swept and approved again. `export --recipes` writes the approval into
+the bundle as the entry's `vary`, and `artgen-generate` refuses any request beyond it (`unreviewed: true` turns that
+into a warning, for development builds only).
 
 ## 6. Restyle (`/artgen-restyle`)
 After a new direction version is locked (art-direction skill → `direction new` → tile → lock):
