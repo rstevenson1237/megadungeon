@@ -28,6 +28,8 @@ export interface ArtBrief {
   object?: string;
   variants?: number;
   directions?: 1 | 2 | 4;
+  /** artgen review options for this brief; lineMin lowers the outline-edge share the line check wants (Spec 01b, Dec 2026). */
+  review?: { lineMin?: number };
   states?: string[];
   anims?: Record<string, { frames: number; loop?: boolean; durations?: number[] }>;
 }
@@ -51,6 +53,9 @@ export const FAMILY_HEIGHTS: Record<string, number> = {
   A: 2.2, C: 3.0, D: 4.0, E: 2.4, F: 2.0, G: 4.5, H: 3.0, I: 1.2, K: 2.0, L: 1.9, M: 1.8, O: 3.6, P: 3.2, S: 1.0,
   T: 3.0, V: 1.8, W: 2.0, Y: 1.6,
 };
+
+/** The outline-edge share the line check wants for carved runes and 9 x 9 status icons (default 0.85). */
+export const LOW_LINE_MIN = 0.65;
 
 /** The player as drawn: the approved class sprites stand about 37 px tall, not the 29 px of 1.8 m at 16 px a metre. */
 export const DRAWN_PLAYER_PX = 37;
@@ -236,7 +241,7 @@ export function buildBriefs(tables: Record<string, unknown[]>): ArtBrief[] {
 
   // Batch 3: features, floor items, effects and status icons.
   FEATURES.forEach(([id, notes, height, states, size], i) =>
-    add({ id: `feature-${id}`, kind: 'prop', batch: 3, priority: 300 + i, importance: 'standard', height, states, notes, ...(size ? { size } : {}) }),
+    add({ id: `feature-${id}`, kind: 'prop', batch: 3, priority: 300 + i, importance: 'standard', height, states, notes, ...(size ? { size } : {}), ...(id.endsWith('rune') ? { review: { lineMin: LOW_LINE_MIN } } : {}) }),
   );
   ITEM_CLASSES.forEach(([id, notes, height], i) =>
     add({ id: `family-${id}`, kind: 'prop', batch: 3, priority: 320 + i, importance: 'filler', height, notes: `${notes}, the top item of a cell` }),
@@ -245,7 +250,7 @@ export function buildBriefs(tables: Record<string, unknown[]>): ArtBrief[] {
     add({ id: `fx-${id}`, kind: 'effect', batch: 3, priority: 340 + i, importance: 'filler', object, states: ['play'], anims: { play: { frames: 4, loop: false, durations: [75, 75, 75, 75] } }, notes: `shows ${use}; 300 ms` }),
   );
   STATUS_ICONS.forEach(([id, object], i) =>
-    add({ id: `icon-${id}`, kind: 'ui-icon', batch: 3, priority: 360 + i, importance: 'filler', size: ICON_SIZE, notes: `status icon above the head: ${object}` }),
+    add({ id: `icon-${id}`, kind: 'ui-icon', batch: 3, priority: 360 + i, importance: 'filler', size: ICON_SIZE, review: { lineMin: LOW_LINE_MIN }, notes: `status icon above the head: ${object}` }),
   );
 
   // Batch 4: unique bosses, drawn bigger than their families (bossHeight), and the level 100 set piece.

@@ -229,6 +229,12 @@ The frame budget and the smoke test leave three points open. Proposed as built:
 
 - **Gold on bosses.** Boss sprites may use the art direction's gold ramp (added for props on October 24, 2026), so a boss named for gold, such as The Gilded Wyrm, can read as gilded. Family sprites may not: a family takes its row's colour on its body ramp, and gold would compete with it. No colour of the direction changes and no approved asset changes. artgen sets colour limits per kind and a boss is a creature, so the direction's creature limits gain gold, and `tools/art-briefs.ts` says in every family brief that it uses no gold.
 
+## Clarification (art redo of the missing and below-bar assets, approved December 9, 2026)
+
+- **Line check for carved runes and 9 x 9 icons.** artgen's line check wants 85% of a sprite's edge pixels in the outline colour. A rune carved in a floor or wall and a 9 x 9 status icon cannot meet that and still read, so these briefs (`feature-rune`, `feature-wall-rune` and the five `icon-*` briefs) carry `review.lineMin: 0.65`. Every other asset keeps 0.85. artgen 0.15 reads no such setting, so the vendored `tools/artgen/artgen.js` has a one-line local patch (`review.lineMin` on a brief, or `review.lineMinByKind` in the config, feed the check's threshold) to be filed upstream.
+- **Venom green.** The direction gains a three-step `venom` ramp (`#c9e69a`, `#4f9a3a`, `#1e4a24`), a `venom` material, and `maxColors` 38 (was 35). Status icons may use it, so the poisoned icon can read as poison. No approved asset uses it, so the direction keeps its version.
+- **Stone for effects, icon colour limits.** Effects may also use the stone ramp (up to 12 colours, was 9), so the miss dust can read as dust, and `ui-icon` gets colour limits of its own (accent, glow, cloth, metal, venom, skin, leather, stone, gold; 21 colours). No approved asset changes.
+
 ## Acceptance criteria
 
 - [ ] With no art loaded, every cell and thing the text display shows is drawn, by the glyph fallback where nothing better exists.

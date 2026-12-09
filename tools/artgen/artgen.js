@@ -38673,7 +38673,7 @@ async function renderVersion(a, version, opts = {}) {
     autotile: a.brief.autotile,
     ...a.brief.height && { height: { metres: a.brief.height, pxPerMetre: pxPerMetre(a.dir), frames: standFrames(render11), view: a.brief.view ?? a.dir.camera.view, body: a.brief.body } },
     anim: animInput(render11),
-    ...a.project && { thresholds: { heightFail: projectConfig(a.project).review.heightFail } }
+    ...a.project && { thresholds: { heightFail: projectConfig(a.project).review.heightFail, ...(a.brief.review?.lineMin ?? projectConfig(a.project).review.lineMinByKind?.[a.brief.kind]) !== void 0 && { lineMin: a.brief.review?.lineMin ?? projectConfig(a.project).review.lineMinByKind[a.brief.kind] } } }
   });
   let placeholder;
   try {
