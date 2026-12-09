@@ -31,7 +31,7 @@ Most of 0.11 to 0.14 is tabletop maps (settlements, dungeon layouts), which this
 changes below are all opt-in: with our config unchanged, every asset keeps its status and final (checked on the update:
 159 assets, no difference between 0.10.0 and 0.14.0), so nothing approved moves.
 
-- **Shape gates (on for characters and creatures).** With `review.gates` set for a kind, or `gates` on a brief, v1 is a
+- **Shape gates (on for characters and creatures until December 9, 2026, when the size gate replaced them).** With `review.gates` set for a kind, or `gates` on a brief, v1 is a
   silhouette draft only (flat colours, no finish). The pipeline stops at `stage-gate shape` until Robert approves or
   rejects the shape (`artgen stage approve|reject <id> shape --note "…"`), and only then decorates it. Robert turned
   them on for characters and creatures on November 13, 2026 (`review.gates` in the config), for the redo list and the
@@ -64,24 +64,24 @@ changes below are all opt-in: with our config unchanged, every asset keeps its s
 #80, #81) plus 3D and generation work this game does not use. Every change to the art pipeline is opt-in or touches
 only new versions: with our config unchanged, all 159 assets keep their status, final, scores and next step (checked
 on the update by comparing `status --json` under 0.14.0 and 0.15.0; only the wording of three finish hints changed).
-None of the settings below is on yet; each is Robert's choice.
+On December 9, 2026 Robert turned on the size gate, blind-only scoring and two facings (see "Settings from 0.15.0"
+below).
 
 - **The shape-gate deadlock (#68) is fixed.** After a shape reject, the gate follows the redraw, not the rejected
   base, so the workaround of recording rejected outlines as approved is no longer needed.
 - **The size gate.** A new stage `size` replaces the exact `shape` key with a readable key (height, width, ground row,
   big pieces, bone lengths) matched with a tolerance, so gear, decoration and the outline never reopen it. Under it
   `base.v1` is a flat blockout built by script (no maker, never scored) and `artgen lineup` puts every blockout
-  beside finished assets on one sheet. New `init`s gate on `size`; our config still gates on `shape` until changed
-  (`review.gates`).
+  beside finished assets on one sheet. On for characters and creatures (`review.gates`).
 - **`shape-connected`.** A new shape check fails a silhouette with more big pieces than the brief's `pieces`
   (default 1): the defect Robert's gate caught on Eshkal's legs.
 - **Blind-only scoring (#79).** `review.scoring: "blind-only"` makes a fresh reviewer's blind score a version's
-  only score; own scores become advisory. About 45% fewer reviewer spawns (docs/16, section 6).
+  only score; own scores become advisory. About 45% fewer reviewer spawns (docs/16, section 6). On.
 - **Token records and batching (#80).** `artgen tokens <ids> --tokens n --phase …` records what a subagent cost
   (spread over the assets it took); `analytics` reports it. `make --parallel n --per-agent k` gives each maker or
   reviewer k assets, which is spend rule 2 built in. `--json` output is no longer cut when piped.
 - **`directions: 2` (#81).** Two drawn facings (`se`, `ne`), the other two mirrored, as Spec 01b already says.
-  Our briefs still ask for 4 (`tools/art-briefs.ts`).
+  On, sprite by sprite as each redraw starts (below).
 - **Layers, form primitives, attachments, reference sheets.** Layered asset modules with feedback scoped to one
   layer (`feedback --layer`), a size tier that skips face and decoration at 40 px or less, a `min-feature` check,
   `ctx.lib.attach` (blade, staff, shield, pouch, quiver, plume, hat, extra head on a rig anchor), `ctx.lib.form`
@@ -94,6 +94,23 @@ None of the settings below is on yet; each is Robert's choice.
   shape gate on, it re-renders every scored base version whose ledger lines carry no stage keys (everything scored
   before November 13, 2026) on every call. A feedback bundle is in the project files
   (`artgen-0.15/status-slow-report/`), not yet sent. `status <id>` for one asset is fast for most assets.
+
+## Settings from 0.15.0 (Robert, December 9, 2026)
+
+- **Size gate** (`review.gates`: `size` for characters and creatures, in place of `shape`). A redraw's `base.v1` is a
+  flat blockout `make` builds by script; nobody draws or scores it. Show Robert `artgen lineup` (several blockouts
+  beside finished assets on one sheet) on a card, record his answer with `artgen stage approve|reject <id> size
+  --note "…"`, and v2 is drawn on the approved blockout. Gear, decoration and the outline stay inside the size key's
+  tolerance, so they do not reopen the gate. Approved assets keep their status.
+- **Blind-only scoring** (`review.scoring: "blind-only"`). A fresh reviewer's blind score is the only score that
+  passes, gates, picks the final and lets `approve` run; an own score, if one is written, is advisory. So each
+  version needs one blind review, not an own review and then a blind one.
+- **Two facings** (`directions: 2`). New drawings show `se` and `ne`; the game mirrors them for map south and west
+  (`facingIn`, `src/ui/art/iso-art.ts`), and still draws every four-facing sprite as before. artgen reads
+  `directions` from the brief for every version, old ones included: switching a shipped sprite's brief to 2 makes its
+  approved four-facing versions render in two and changes the shipped art at the next export. So a sprite goes on
+  `TWO_FACINGS` in `tools/art-briefs.ts` (then `npm run art:briefs`) when its redraw starts, and comes off again if
+  the redraw is not approved. The list is empty today.
 
 ## Project settings (`art/artgen.config.json`)
 

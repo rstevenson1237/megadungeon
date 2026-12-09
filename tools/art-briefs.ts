@@ -27,7 +27,7 @@ export interface ArtBrief {
   body?: 'quadruped' | 'serpent' | 'flyer' | 'large';
   object?: string;
   variants?: number;
-  directions?: 1 | 4;
+  directions?: 1 | 2 | 4;
   states?: string[];
   anims?: Record<string, { frames: number; loop?: boolean; durations?: number[] }>;
 }
@@ -98,6 +98,14 @@ const FAMILY_NOTES: Record<string, string> = {
  * Body rigs by glyph family (artgen 0.10): low beasts on four legs, long bodies as serpents, winged things as flyers,
  * and the great beasts on the large rig. Families left out are upright and use the humanoid walker.
  */
+/**
+ * Sprites drawn in two facings (artgen `directions: 2`: `se` and `ne`, the other two mirrored, as Spec 01b says),
+ * which Robert chose on December 9, 2026. artgen reads `directions` from the brief for every version, so a sprite moves
+ * here only when its redraw starts: its old versions, drawn in four facings, would otherwise render in two, and the
+ * shipped art would change at the next export. If the redraw is not approved, the id comes off this list again.
+ */
+export const TWO_FACINGS: ReadonlySet<string> = new Set<string>([]);
+
 export const FAMILY_BODIES: Record<string, NonNullable<ArtBrief['body']>> = {
   q: 'quadruped', r: 'quadruped', l: 'quadruped', Y: 'quadruped',
   c: 'serpent', e: 'serpent', n: 'serpent', w: 'serpent', S: 'serpent',
@@ -173,7 +181,7 @@ const sample = (names: string[], n = 8): string => names.slice(0, n).join(', ') 
 /** Build every brief from the content bundle's tables. */
 export function buildBriefs(tables: Record<string, unknown[]>): ArtBrief[] {
   const briefs: ArtBrief[] = [];
-  const add = (b: ArtBrief) => briefs.push(b);
+  const add = (b: ArtBrief) => briefs.push(b.directions === 4 && TWO_FACINGS.has(b.id) ? { ...b, directions: 2 } : b);
   type Row = { id: string; name: string; glyph?: string; tags?: string[] };
   const rows = (t: string) => (tables[t] ?? []) as Row[];
   const themes = rows('level_themes');

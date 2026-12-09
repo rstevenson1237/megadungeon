@@ -50,6 +50,7 @@
   },
   "review": {
     "blind": true,
+    "scoring": "blind-only",
     "approveMin": 6.5,
     "blindMaxGap": 1,
     "blindRevisions": 1,
@@ -62,10 +63,10 @@
     },
     "gates": {
       "character": [
-        "shape"
+        "size"
       ],
       "creature": [
-        "shape"
+        "size"
       ]
     }
   },

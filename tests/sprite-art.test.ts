@@ -5,7 +5,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { resolve } from 'node:path';
-import { type ArtImage, checkPack, frameIndex, IsoArt } from '../src/ui/art/iso-art.ts';
+import { type ArtImage, checkPack, facingIn, frameIndex, IsoArt } from '../src/ui/art/iso-art.ts';
 import { artId, familyId } from '../src/ui/art-ids.ts';
 import { buildContent } from '../tools/content-build.ts';
 import { DIRECTION_RAMPS } from '../src/ui/art/ramps.ts';
@@ -115,6 +115,41 @@ describe('sprites in the isometric display (task 6.6)', () => {
       const newest = bases.sort((a, b) => Number(a.match(/\d+/)![0]) - Number(b.match(/\d+/)![0])).pop()!;
       const ramp = readFileSync(`${dir}/${id}/${newest}`, 'utf8').match(/recolour:\s*'(\w+)'/)?.[1];
       expect(ramp, `${id} ${newest}`).toBe(FAMILY_RAMPS[id]);
+    }
+  });
+});
+
+// artgen's `directions: 2` (December 9, 2026): two screen facings drawn, se and ne, the other two mirrored (Spec 01b).
+describe('a sprite drawn in two facings (artgen directions: 2)', () => {
+  const two = (): PackAsset => ({
+    ...sprite(), directions: 2, facings: ['se', 'ne'],
+    frames: [0, 1].map((f) => [0, f * 2, 0, 2, 2, f, 'idle', 0, 0]),
+    anchors: { ground: [[0, 2], [1, 1]] },
+  });
+
+  it('shows map east and north as drawn and map south and west mirrored', () => {
+    const a = two();
+    expect(facingIn(a, 'e')).toEqual({ index: 0, flip: false });
+    expect(facingIn(a, 's')).toEqual({ index: 0, flip: true });
+    expect(facingIn(a, 'n')).toEqual({ index: 1, flip: false });
+    expect(facingIn(a, 'w')).toEqual({ index: 1, flip: true });
+    // A sprite drawn in the four map facings keeps each of them unmirrored.
+    expect(facingIn(sprite(), 'e')).toEqual({ index: 3, flip: false });
+    expect(facingIn(sprite(), 'w')).toEqual({ index: 1, flip: false });
+  });
+
+  it('draws the mirrored frame flipped, standing on its mirrored ground anchor', () => {
+    const m: PackManifest = { ...manifest, assets: { 'class-warrior': two() } };
+    const a = new IsoArt(m, [atlas()], (image) => image as unknown as CanvasImageSource);
+    a.look = mapLook({});
+    const { ctx, drawn } = recorder();
+    a.draw(ctx, draw({ asset: 'class-warrior', facing: 'e' }));
+    a.draw(ctx, draw({ asset: 'class-warrior', facing: 's' }));
+    // Ground (0, 2) in a 2-wide frame: x 0 as drawn, 2 - 0 = 2 mirrored.
+    expect(drawn.map((d) => [d.x, d.y])).toEqual([[100, 48], [98, 48]]);
+    for (const r of [0, 1]) {
+      expect(pixel(drawn[1]!.image, r * 2)).toBe(pixel(drawn[0]!.image, r * 2 + 1));
+      expect(pixel(drawn[1]!.image, r * 2 + 1)).toBe(pixel(drawn[0]!.image, r * 2));
     }
   });
 });
