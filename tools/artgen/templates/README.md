@@ -13,6 +13,11 @@ floor). `artgen make` starts characters and creatures that have more than one fa
 it; other brief kinds without a template of their own borrow a related one (creature → character, tileset/texture →
 tile, viewmodel/ui-icon → prop).
 
+`iso/character-layered/` is the same walker as a layered module (docs/LAYERS.md): `export const layers` with body,
+clothing, gear, face, decoration, colour and lighting, composed by the engine in that order, and `layout` shared with
+`anchors`. A brief gets it with `layered: true` (`brief add --layered`); a revision can then change one layer
+(`feedback --layer gear`). Sprites of 40 px or less skip the face and decoration layers.
+
 The character and creature templates are built on the shared body rigs (`ctx.lib.rigs.body(plan, ctx, { height })`, from
 `artgen-scene/src/anim/rigs.ts`: plans biped, quadruped (and `large`), flyer, serpent, turret). The rig owns the skeleton,
 the clips (idle, walk, attack, hurt; flyers beat their wings in every state), foot IK and the facing's projection; a template
@@ -32,3 +37,24 @@ draws four facings and a walk, and exports `ground` (where it stands), `head` an
 (`ctx.lib.rigs.body3d('biped', { height })`, every part with its `bone`, the pose passed to `ctx.lib.t2.scene3d({ k, pose })`).
 It draws in the brief's own view at the brief's `height`, so it serves any view; briefs with `rigged: true` start from it,
 and `artgen rig <id>` exports the skinned `.glb` with a clip per state.
+
+`fp/creature-rigged-quadruped/`, `fp/creature-rigged-flyer/` and `fp/creature-rigged-serpent/` are the rigged 3D
+creatures (A4b, `docs/BREADTH3D.md` §4.3): built like `character-rigged` along `body3d` of their plan, every part on a
+bone. A brief with `rigged: true` and `body` quadruped, large (the quadruped template with the large proportions), flyer
+or serpent starts from the matching one. The quadruped's body is an ellipsoid along the spine that ends at the hips and
+shoulders, so its slim legs bend cleanly; the flyer's wings are membranes over the wing bones' capsules, as thick as
+1.5 of the mesh's grid cells (`ctx.lib.meshCell`); the serpent is a capsule per segment, tapering to the tail.
+
+`fp/vehicle/`, `fp/building/`, `fp/plant/` and `fp/prop/` are the 3D models of A4c (`docs/BREADTH3D.md` §4.4 to §4.8),
+each built once in 3D mode and drawn in the brief's own view; briefs of kind vehicle, building and plant start from
+theirs in any view, and a prop in the fp view from `fp/prop`. The vehicle is an articulated model (hull, turret, barrels,
+road wheels; its layout from the brief's `vehicle` block). The building fills its `building.footprint × cell` metres
+exactly and draws its `stage` parameter as a site, a frame, done or a ruin. The plant (`plant.form` tree, bush, grass or
+rock) gives each part a `sway` stiffness, so its mesh carries a `_SWAY` weight per vertex. The prop is a barrel whose
+comments list the spec fields a prop uses.
+
+The 3D templates declare their standard sockets (A5, `docs/BREADTH3D.md` §5.5) with `m.socket(name, { bone, at, forward })`:
+the rigged biped its `hand` (right), `hand-l`, `head` and `back`; the quadruped its `head` and `back`; the vehicle a
+`muzzle` at each barrel's end (`muzzle-l`, `muzzle-r` for two) and the `hatch` on the turret; the building its `entrance`
+(on the ground at the door's side of the footprint, facing out), `rally` (a cell further out) and `roof`. Keep them when
+you change the costume: a game hangs things on them by name.

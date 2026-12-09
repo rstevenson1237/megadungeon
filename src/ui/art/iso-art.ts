@@ -130,6 +130,7 @@ export class IsoArt implements SpriteSource {
     const index = this.indexOf(d.asset!, asset, { state, variant: d.variant, frame: frameAt(asset, state, d.t), facing: d.facing });
     if (index < 0) return false;
     const [, , , w, h] = asset.frames[index]!;
+    const flip = facingIn(asset, d.facing).flip;
     const family = FAMILY_RAMPS[d.asset!] !== undefined;
     // A new theme recolours everything again (the look is rebuilt each paint, so it is compared by its colours).
     const lookKey = this.key;
@@ -139,18 +140,19 @@ export class IsoArt implements SpriteSource {
     }
     let cuts = this.cut.get(d.asset!);
     if (!cuts) this.cut.set(d.asset!, (cuts = new Map()));
-    const key = (index * 2 + (d.dim ? 1 : 0)) * 0x1000000 + (family ? d.tint : 0);
+    const key = ((index * 2 + (d.dim ? 1 : 0)) * 2 + (flip ? 1 : 0)) * 0x1000000 + (family ? d.tint : 0);
     let image = cuts.get(key);
     if (!image) {
       const map = family
         ? spriteColourMap(d.asset!, d.tint, this.familyMain(d.asset!, asset))
         : terrainColourMap(d.asset!, this.look, d.dim, this.mainOf(d.asset!, asset));
-      image = this.makeImage(this.pixels(asset, index, map, d.dim));
+      const pixels = this.pixels(asset, index, map, d.dim);
+      image = this.makeImage(flip ? mirror(pixels) : pixels);
       cuts.set(key, image);
     }
     // A sprite stands on the cell's centre by the point between its feet; terrain sits its diamond on the cell.
     const ground = asset.anchors?.ground?.[index];
-    if (ground) ctx.drawImage(image, d.x - ground[0], d.y - ground[1]);
+    if (ground) ctx.drawImage(image, d.x - (flip ? w - ground[0] : ground[0]), d.y - ground[1]);
     else if (asset.kind === 'effect') ctx.drawImage(image, d.x - asset.anchor[0], d.y - asset.anchor[1]); // an effect centres on its point
     else ctx.drawImage(image, d.x - Math.floor(w / 2), d.y + TILE_H / 2 - h);
     return true;
@@ -225,6 +227,37 @@ export class IsoArt implements SpriteSource {
   }
 }
 
+/** The screen direction of each map facing in the 2:1 projection (Spec 01b): map south is the viewer's lower left. */
+const SCREEN: Readonly<Record<string, string>> = { s: 'sw', e: 'se', n: 'ne', w: 'nw' };
+
+/**
+ * Which of an asset's drawn facings shows a map facing, and whether it is mirrored (Spec 01b: two facings drawn, two
+ * mirrored). An asset drawn in the four map facings (s, w, n, e) has each one; an asset drawn with artgen's
+ * `directions: 2` has the screen facings `se` and `ne`, so map east and north show them and map south and west show
+ * them mirrored. A facing the asset cannot show, or none asked, is its first.
+ */
+export function facingIn(asset: PackAsset, facing?: string): { index: number; flip: boolean } {
+  if (!facing) return { index: 0, flip: false };
+  const own = asset.facings.indexOf(facing);
+  if (own >= 0) return { index: own, flip: false };
+  const screen = SCREEN[facing];
+  if (screen) {
+    const drawn = asset.facings.indexOf(screen);
+    if (drawn >= 0) return { index: drawn, flip: false };
+    const mirrored = asset.facings.indexOf(screen.replace(/[we]/g, (c) => (c === 'w' ? 'e' : 'w')));
+    if (mirrored >= 0) return { index: mirrored, flip: true };
+  }
+  return { index: 0, flip: false };
+}
+
+/** A frame's pixels mirrored left to right. */
+function mirror(image: ArtImage): ArtImage {
+  const { width: w, height: h, data } = image;
+  const out = new Uint8ClampedArray(data.length);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) out.set(data.subarray((y * w + x) * 4, (y * w + x) * 4 + 4), (y * w + w - 1 - x) * 4);
+  return { width: w, height: h, data: out };
+}
+
 /** The facings as numbers for the frame index cache: none, then s, e, n and w. */
 const FACING_CODE = ['', 's', 'e', 'n', 'w'];
 
@@ -239,7 +272,7 @@ export function frameIndex(asset: PackAsset, sel: Selection): number {
   if (!asset.states[state]) return -1;
   const params = asset.variants.length - Object.keys(asset.swaps ?? {}).length;
   const variant = sel.variant < params ? sel.variant : 0;
-  const facing = Math.max(0, sel.facing ? asset.facings.indexOf(sel.facing) : 0);
+  const facing = facingIn(asset, sel.facing).index;
   let fallback = -1;
   for (let i = 0; i < asset.frames.length; i++) {
     const f = asset.frames[i]!;
