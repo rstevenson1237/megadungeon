@@ -25,6 +25,23 @@ brief height (about 2.7 m) would let it grow.
 
 The final redo (December 9 to 10, 2026) also took the shipped assets still under the bar. Robert approved the new floor (7), stairs up (7.5), shallow water (7), deep water (7.5) and debris (7.5); the sorcerer (7), trader (6.5), wraith (7, now drawn at 2.7 m), giant wasp swarm (6.5, brief `pieces: 9`) and cave bear (6.5), all in two drawn facings. The kobold (5.5) and wolf (6) missed after two attempts and keep their shipped sprites; their unapproved attempts are in `art/candidates/`. Wave 5 (December 10, 2026) redrew Eshkal (base.v11, blind 6, a tie with the shipped 6: the head and wings grew, but the legs and rump still read as before) and Old Mawkin (base.v13, a long low trunk with three necks, blind 4.5: it read as a llama), so both keep their shipped sprites; the attempts are in `art/candidates/`.
 
+## Next pass (December 10, 2026)
+
+Robert said to ship what exists and keep the rest here for later. Each was tried twice under the spend rules, so the next try needs a new approach, not another tweak, and a capped budget approved first.
+
+| Asset | Shipped | Last attempts (blind) | Note for the next pass |
+| --- | --- | --- | --- |
+| family-armour | glyph | v5 5, v6 5 | Pale lump either way. Needs a reference silhouette (a hauberk with sleeves seen from above) or a hand-placed pixel sketch before drawing. |
+| family-quest-item | glyph | v3 to v5: 5, 5.5, 6 | Reads as bundle or bottle. Try a rolled scroll or a sealed tube with a cord, not a cloth bundle. |
+| fx-miss | glyph | v4 6, finish.v1 5.5, v5 5.5 | Reads as rock or a blade swipe. Start from `artgen fx` dust and the stone ramp; show a puff expanding in 4 frames with no arc. |
+| icon-slowed | glyph | v5 5, v6 4 | At 9 x 9 the snail fails. Try a turtle shell side-on, or a downward chevron with a drip. |
+| icon-asleep | glyph | v5 4.5, v6 4 | Dark block. Try a bold white "Z" pair on transparent ground with no eye. |
+| icon-held | glyph | v5 5, v6 6 | Closest: two linked rings read as shackle. Open one ring and darken the holes. |
+| family-k (kobold) | v8 | v9 6, v10 5.5 | Attempts in `art/candidates/family-k`. Dark blob; needs a separate head, one dominant ramp and a lighter body. |
+| family-q (wolf, boar, nightmare) | finish.v3 | v9 5.5, v10 6 | Attempts in `art/candidates/family-q`. Lumpy; needs a spine curve, visible leg pairs and a tail. |
+| boss-eshkal-the-unmaker | v10 | v11 6 (tie) | Attempt in `art/candidates/`. Use `form.loft` for the legs and rump, which the maker skipped. |
+| boss-old-mawkin | v12 | v13 4.5 | Attempt in `art/candidates/`. Show three necks in every idle and walk frame; make the body broader. |
+
 ## Lineup notes on assets above the bar
 
 - **The casters look alike:** done in wave 4 for the illusionist (brimmed hat, half mask, split cape, mirror),
