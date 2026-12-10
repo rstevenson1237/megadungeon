@@ -23,7 +23,7 @@ vampire (6.5 / 6.5), hydra (6.5 / 6.5), golem (6 / 6.5), dragon (6.5 / 6.5), orc
 wraith is still under the bar: both reviewers find it small, and its brief height (2 m) caps it at 36 px; a larger
 brief height (about 2.7 m) would let it grow.
 
-The final redo (December 9 to 10, 2026) also took the shipped assets still under the bar. Robert approved the new floor (7), stairs up (7.5), shallow water (7), deep water (7.5) and debris (7.5); the sorcerer (7), trader (6.5), wraith (7, now drawn at 2.7 m), giant wasp swarm (6.5, brief `pieces: 9`) and cave bear (6.5), all in two drawn facings. The kobold (5.5) and wolf (6) missed after two attempts and keep their shipped sprites; their unapproved attempts are in `art/candidates/`. Eshkal and Old Mawkin are in wave 5.
+The final redo (December 9 to 10, 2026) also took the shipped assets still under the bar. Robert approved the new floor (7), stairs up (7.5), shallow water (7), deep water (7.5) and debris (7.5); the sorcerer (7), trader (6.5), wraith (7, now drawn at 2.7 m), giant wasp swarm (6.5, brief `pieces: 9`) and cave bear (6.5), all in two drawn facings. The kobold (5.5) and wolf (6) missed after two attempts and keep their shipped sprites; their unapproved attempts are in `art/candidates/`. Wave 5 (December 10, 2026) redrew Eshkal (base.v11, blind 6, a tie with the shipped 6: the head and wings grew, but the legs and rump still read as before) and Old Mawkin (base.v13, a long low trunk with three necks, blind 4.5: it read as a llama), so both keep their shipped sprites; the attempts are in `art/candidates/`.
 
 ## Lineup notes on assets above the bar
 
@@ -85,8 +85,8 @@ recorded as approved to clear the shape gate (image_tools #68), both with his ye
 
 | Asset | Final | Blind | Proposed fix |
 | --- | --- | --- | --- |
-| boss-eshkal-the-unmaker | base.v10 (= v9) | 6 | The legs are still tubes with capped highlights, the back-view rump reads as a balloon, and the head and wings are small for a 3.7x boss; taper and join the legs into the hips, taper the rump into the tail, and make the frayed wings and echo cracks readable at 1x |
-| boss-old-mawkin | base.v12 (= v5) | 6 | Missed in waves 8 and 9 (v8 6.5 / 5.5, v11 5 / 5): front and back read as a hunched ape whatever the neck layout. Try a different body plan: a long, low, crocodile-like trunk seen mostly from the side, with three slim necks clearly apart, or a brief change to a two-headed beast |
+| boss-eshkal-the-unmaker | base.v10 (= v9) | 6 | Wave 5 (December 10): v11 kept the frame and grew the head and wings (blind 6, a tie); it needs real form tools (`form.loft` for legs and rump), which the maker did not use. The legs are still tubes with capped highlights, the back-view rump reads as a balloon, and the head and wings are small for a 3.7x boss; taper and join the legs into the hips, taper the rump into the tail, and make the frayed wings and echo cracks readable at 1x |
+| boss-old-mawkin | base.v12 (= v5) | 6 | Wave 5 (December 10): the crocodile-body plan (v13) scored 4.5: one neck shows in idle and walk, and the body is small. Missed in waves 8 and 9 (v8 6.5 / 5.5, v11 5 / 5): front and back read as a hunched ape whatever the neck layout. Try a different body plan: a long, low, crocodile-like trunk seen mostly from the side, with three slim necks clearly apart, or a brief change to a two-headed beast |
 
 ## Lineup notes only (0)
 
