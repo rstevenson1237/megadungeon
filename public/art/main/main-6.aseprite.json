@@ -30009,10 +30009,142 @@
       "duration": 125
     },
     {
-      "filename": "feature-spirit-totem/idle/s/0",
+      "filename": "feature-wall-rune/left/s/0",
       "frame": {
         "x": 1386,
         "y": 943,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
+    },
+    {
+      "filename": "feature-wall-rune/right/s/0",
+      "frame": {
+        "x": 1386,
+        "y": 984,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
+    },
+    {
+      "filename": "feature-wall-rune/cap/s/0",
+      "frame": {
+        "x": 1419,
+        "y": 369,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
+    },
+    {
+      "filename": "feature-wall-rune/left-spent/s/0",
+      "frame": {
+        "x": 1452,
+        "y": 369,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
+    },
+    {
+      "filename": "feature-wall-rune/right-spent/s/0",
+      "frame": {
+        "x": 1485,
+        "y": 369,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
+    },
+    {
+      "filename": "feature-wall-rune/cap-spent/s/0",
+      "frame": {
+        "x": 1518,
+        "y": 369,
+        "w": 32,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 40
+      },
+      "duration": 125
+    },
+    {
+      "filename": "feature-spirit-totem/idle/s/0",
+      "frame": {
+        "x": 1551,
+        "y": 369,
         "w": 32,
         "h": 40
       },
@@ -30033,7 +30165,7 @@
   ],
   "meta": {
     "app": "artgen",
-    "version": "artgen 0.14.0",
+    "version": "artgen 0.15.0",
     "image": "main-6.png",
     "format": "RGBA8888",
     "size": {
@@ -32635,9 +32767,45 @@
         "direction": "forward"
       },
       {
-        "name": "feature-spirit-totem/idle/s",
+        "name": "feature-wall-rune/left/s",
         "from": 1364,
         "to": 1364,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-wall-rune/right/s",
+        "from": 1365,
+        "to": 1365,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-wall-rune/cap/s",
+        "from": 1366,
+        "to": 1366,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-wall-rune/left-spent/s",
+        "from": 1367,
+        "to": 1367,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-wall-rune/right-spent/s",
+        "from": 1368,
+        "to": 1368,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-wall-rune/cap-spent/s",
+        "from": 1369,
+        "to": 1369,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-spirit-totem/idle/s",
+        "from": 1370,
+        "to": 1370,
         "direction": "forward"
       }
     ]

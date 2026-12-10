@@ -1,72 +1,6 @@
 {
   "frames": [
     {
-      "filename": "terrain-floor/idle/s/0",
-      "frame": {
-        "x": 1923,
-        "y": 2017,
-        "w": 32,
-        "h": 16
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 32,
-        "h": 16
-      },
-      "sourceSize": {
-        "w": 32,
-        "h": 16
-      },
-      "duration": 125
-    },
-    {
-      "filename": "terrain-floor/idle/s/0#v1",
-      "frame": {
-        "x": 1956,
-        "y": 2017,
-        "w": 32,
-        "h": 16
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 32,
-        "h": 16
-      },
-      "sourceSize": {
-        "w": 32,
-        "h": 16
-      },
-      "duration": 125
-    },
-    {
-      "filename": "terrain-floor/idle/s/0#v2",
-      "frame": {
-        "x": 1989,
-        "y": 2017,
-        "w": 32,
-        "h": 16
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 32,
-        "h": 16
-      },
-      "sourceSize": {
-        "w": 32,
-        "h": 16
-      },
-      "duration": 125
-    },
-    {
       "filename": "terrain-wall/full/s/0",
       "frame": {
         "x": 2015,
@@ -1189,7 +1123,7 @@
       "duration": 125
     },
     {
-      "filename": "feature-sarcophagus/closed/s/0",
+      "filename": "feature-altar/idle/s/0",
       "frame": {
         "x": 561,
         "y": 2016,
@@ -1211,7 +1145,7 @@
       "duration": 125
     },
     {
-      "filename": "feature-sarcophagus/open/s/0",
+      "filename": "feature-altar/offered/s/0",
       "frame": {
         "x": 594,
         "y": 2016,
@@ -1233,7 +1167,7 @@
       "duration": 125
     },
     {
-      "filename": "feature-lever/up/s/0",
+      "filename": "feature-sarcophagus/closed/s/0",
       "frame": {
         "x": 627,
         "y": 2016,
@@ -1255,7 +1189,7 @@
       "duration": 125
     },
     {
-      "filename": "feature-lever/pulled/s/0",
+      "filename": "feature-sarcophagus/open/s/0",
       "frame": {
         "x": 660,
         "y": 2016,
@@ -1277,7 +1211,7 @@
       "duration": 125
     },
     {
-      "filename": "feature-trap/armed/s/0",
+      "filename": "feature-rune/dormant/s/0",
       "frame": {
         "x": 693,
         "y": 2016,
@@ -1299,7 +1233,7 @@
       "duration": 125
     },
     {
-      "filename": "family-coins/idle/s/0",
+      "filename": "feature-rune/spent/s/0",
       "frame": {
         "x": 726,
         "y": 2016,
@@ -1321,7 +1255,7 @@
       "duration": 125
     },
     {
-      "filename": "family-gems/idle/s/0",
+      "filename": "feature-lever/up/s/0",
       "frame": {
         "x": 759,
         "y": 2016,
@@ -1343,7 +1277,7 @@
       "duration": 125
     },
     {
-      "filename": "family-jewelry/idle/s/0",
+      "filename": "feature-lever/pulled/s/0",
       "frame": {
         "x": 792,
         "y": 2016,
@@ -1365,7 +1299,7 @@
       "duration": 125
     },
     {
-      "filename": "family-potion/idle/s/0",
+      "filename": "feature-trap/armed/s/0",
       "frame": {
         "x": 825,
         "y": 2016,
@@ -1387,7 +1321,7 @@
       "duration": 125
     },
     {
-      "filename": "family-ring/idle/s/0",
+      "filename": "family-coins/idle/s/0",
       "frame": {
         "x": 858,
         "y": 2016,
@@ -1409,7 +1343,7 @@
       "duration": 125
     },
     {
-      "filename": "family-rod/idle/s/0",
+      "filename": "family-gems/idle/s/0",
       "frame": {
         "x": 891,
         "y": 2016,
@@ -1431,7 +1365,7 @@
       "duration": 125
     },
     {
-      "filename": "family-weapon/idle/s/0",
+      "filename": "family-jewelry/idle/s/0",
       "frame": {
         "x": 924,
         "y": 2016,
@@ -1453,7 +1387,7 @@
       "duration": 125
     },
     {
-      "filename": "family-book/idle/s/0",
+      "filename": "family-potion/idle/s/0",
       "frame": {
         "x": 957,
         "y": 2016,
@@ -1475,7 +1409,7 @@
       "duration": 125
     },
     {
-      "filename": "family-key/idle/s/0",
+      "filename": "family-ring/idle/s/0",
       "frame": {
         "x": 990,
         "y": 2016,
@@ -1497,9 +1431,141 @@
       "duration": 125
     },
     {
-      "filename": "fx-hit/play/s/0",
+      "filename": "family-rod/idle/s/0",
       "frame": {
         "x": 1023,
+        "y": 2016,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 125
+    },
+    {
+      "filename": "family-weapon/idle/s/0",
+      "frame": {
+        "x": 1056,
+        "y": 2016,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 125
+    },
+    {
+      "filename": "family-clothing/idle/s/0",
+      "frame": {
+        "x": 1089,
+        "y": 2016,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 125
+    },
+    {
+      "filename": "family-book/idle/s/0",
+      "frame": {
+        "x": 1122,
+        "y": 2016,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 125
+    },
+    {
+      "filename": "family-key/idle/s/0",
+      "frame": {
+        "x": 1155,
+        "y": 2016,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 125
+    },
+    {
+      "filename": "family-ammunition/idle/s/0",
+      "frame": {
+        "x": 1188,
+        "y": 2016,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 125
+    },
+    {
+      "filename": "fx-hit/play/s/0",
+      "frame": {
+        "x": 1221,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1521,7 +1587,7 @@
     {
       "filename": "fx-hit/play/s/1",
       "frame": {
-        "x": 1048,
+        "x": 1246,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1543,7 +1609,7 @@
     {
       "filename": "fx-hit/play/s/2",
       "frame": {
-        "x": 1073,
+        "x": 1271,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1565,7 +1631,7 @@
     {
       "filename": "fx-hit/play/s/3",
       "frame": {
-        "x": 1098,
+        "x": 1296,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1587,7 +1653,7 @@
     {
       "filename": "fx-arrow/play/s/0",
       "frame": {
-        "x": 1123,
+        "x": 1321,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1609,7 +1675,7 @@
     {
       "filename": "fx-arrow/play/s/1",
       "frame": {
-        "x": 1148,
+        "x": 1346,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1631,7 +1697,7 @@
     {
       "filename": "fx-arrow/play/s/2",
       "frame": {
-        "x": 1173,
+        "x": 1371,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1653,7 +1719,7 @@
     {
       "filename": "fx-arrow/play/s/3",
       "frame": {
-        "x": 1198,
+        "x": 1396,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1675,7 +1741,7 @@
     {
       "filename": "fx-bolt/play/s/0",
       "frame": {
-        "x": 1223,
+        "x": 1421,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1697,7 +1763,7 @@
     {
       "filename": "fx-bolt/play/s/1",
       "frame": {
-        "x": 1248,
+        "x": 1446,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1719,7 +1785,7 @@
     {
       "filename": "fx-bolt/play/s/2",
       "frame": {
-        "x": 1273,
+        "x": 1471,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1741,7 +1807,7 @@
     {
       "filename": "fx-bolt/play/s/3",
       "frame": {
-        "x": 1298,
+        "x": 1496,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1763,7 +1829,7 @@
     {
       "filename": "fx-burst/play/s/0",
       "frame": {
-        "x": 1323,
+        "x": 1521,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1785,7 +1851,7 @@
     {
       "filename": "fx-burst/play/s/1",
       "frame": {
-        "x": 1348,
+        "x": 1546,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1807,7 +1873,7 @@
     {
       "filename": "fx-burst/play/s/2",
       "frame": {
-        "x": 1373,
+        "x": 1571,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1829,7 +1895,7 @@
     {
       "filename": "fx-burst/play/s/3",
       "frame": {
-        "x": 1398,
+        "x": 1596,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1851,7 +1917,7 @@
     {
       "filename": "fx-frost/play/s/0",
       "frame": {
-        "x": 1423,
+        "x": 1621,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1873,7 +1939,7 @@
     {
       "filename": "fx-frost/play/s/1",
       "frame": {
-        "x": 1448,
+        "x": 1646,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1895,7 +1961,7 @@
     {
       "filename": "fx-frost/play/s/2",
       "frame": {
-        "x": 1473,
+        "x": 1671,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1917,7 +1983,7 @@
     {
       "filename": "fx-frost/play/s/3",
       "frame": {
-        "x": 1498,
+        "x": 1696,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1939,7 +2005,7 @@
     {
       "filename": "fx-push/play/s/0",
       "frame": {
-        "x": 1523,
+        "x": 1721,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1961,7 +2027,7 @@
     {
       "filename": "fx-push/play/s/1",
       "frame": {
-        "x": 1548,
+        "x": 1746,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -1983,7 +2049,7 @@
     {
       "filename": "fx-push/play/s/2",
       "frame": {
-        "x": 1573,
+        "x": 1771,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2005,7 +2071,7 @@
     {
       "filename": "fx-push/play/s/3",
       "frame": {
-        "x": 1598,
+        "x": 1796,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2027,7 +2093,7 @@
     {
       "filename": "fx-aura/play/s/0",
       "frame": {
-        "x": 1623,
+        "x": 1821,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2049,7 +2115,7 @@
     {
       "filename": "fx-aura/play/s/1",
       "frame": {
-        "x": 1648,
+        "x": 1846,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2071,7 +2137,7 @@
     {
       "filename": "fx-aura/play/s/2",
       "frame": {
-        "x": 1673,
+        "x": 1871,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2093,7 +2159,7 @@
     {
       "filename": "fx-aura/play/s/3",
       "frame": {
-        "x": 1698,
+        "x": 1896,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2115,7 +2181,7 @@
     {
       "filename": "fx-die-lost/play/s/0",
       "frame": {
-        "x": 1723,
+        "x": 1921,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2137,7 +2203,7 @@
     {
       "filename": "fx-die-lost/play/s/1",
       "frame": {
-        "x": 1748,
+        "x": 1946,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2159,7 +2225,7 @@
     {
       "filename": "fx-die-lost/play/s/2",
       "frame": {
-        "x": 1773,
+        "x": 1971,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2181,7 +2247,7 @@
     {
       "filename": "fx-die-lost/play/s/3",
       "frame": {
-        "x": 1798,
+        "x": 1996,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2203,7 +2269,7 @@
     {
       "filename": "fx-alert/play/s/0",
       "frame": {
-        "x": 1823,
+        "x": 2021,
         "y": 2017,
         "w": 24,
         "h": 24
@@ -2223,76 +2289,54 @@
       "duration": 75
     },
     {
-      "filename": "fx-alert/play/s/1",
+      "filename": "icon-poisoned/idle/s/0",
       "frame": {
-        "x": 1848,
-        "y": 2017,
-        "w": 24,
-        "h": 24
+        "x": 2032,
+        "y": 0,
+        "w": 9,
+        "h": 9
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 24,
-        "h": 24
+        "w": 9,
+        "h": 9
       },
       "sourceSize": {
-        "w": 24,
-        "h": 24
+        "w": 9,
+        "h": 9
       },
-      "duration": 75
+      "duration": 125
     },
     {
-      "filename": "fx-alert/play/s/2",
+      "filename": "icon-hasted/idle/s/0",
       "frame": {
-        "x": 1873,
-        "y": 2017,
-        "w": 24,
-        "h": 24
+        "x": 2032,
+        "y": 10,
+        "w": 9,
+        "h": 9
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 24,
-        "h": 24
+        "w": 9,
+        "h": 9
       },
       "sourceSize": {
-        "w": 24,
-        "h": 24
+        "w": 9,
+        "h": 9
       },
-      "duration": 75
-    },
-    {
-      "filename": "fx-alert/play/s/3",
-      "frame": {
-        "x": 1898,
-        "y": 2017,
-        "w": 24,
-        "h": 24
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 24,
-        "h": 24
-      },
-      "sourceSize": {
-        "w": 24,
-        "h": 24
-      },
-      "duration": 75
+      "duration": 125
     },
     {
       "filename": "icon-frightened/idle/s/0",
       "frame": {
-        "x": 1923,
-        "y": 2034,
+        "x": 2032,
+        "y": 20,
         "w": 9,
         "h": 9
       },
@@ -2313,8 +2357,8 @@
     {
       "filename": "icon-blessed/idle/s/0",
       "frame": {
-        "x": 1933,
-        "y": 2034,
+        "x": 2032,
+        "y": 30,
         "w": 9,
         "h": 9
       },
@@ -2335,8 +2379,8 @@
     {
       "filename": "icon-cursed/idle/s/0",
       "frame": {
-        "x": 1943,
-        "y": 2034,
+        "x": 2032,
+        "y": 40,
         "w": 9,
         "h": 9
       },
@@ -2357,8 +2401,8 @@
     {
       "filename": "icon-shield/idle/s/0",
       "frame": {
-        "x": 1953,
-        "y": 2034,
+        "x": 2032,
+        "y": 50,
         "w": 9,
         "h": 9
       },
@@ -6801,7 +6845,7 @@
   ],
   "meta": {
     "app": "artgen",
-    "version": "artgen 0.14.0",
+    "version": "artgen 0.15.0",
     "image": "main-0.png",
     "format": "RGBA8888",
     "size": {
@@ -6811,723 +6855,753 @@
     "scale": "1",
     "frameTags": [
       {
-        "name": "terrain-floor/idle/s",
+        "name": "terrain-wall/full/s",
         "from": 0,
         "to": 0,
         "direction": "forward"
       },
       {
-        "name": "terrain-floor/idle/s#v1",
+        "name": "terrain-wall/cap/s",
         "from": 1,
         "to": 1,
         "direction": "forward"
       },
       {
-        "name": "terrain-floor/idle/s#v2",
+        "name": "terrain-stairs-up/idle/s",
         "from": 2,
         "to": 2,
         "direction": "forward"
       },
       {
-        "name": "terrain-wall/full/s",
-        "from": 3,
-        "to": 3,
-        "direction": "forward"
-      },
-      {
-        "name": "terrain-wall/cap/s",
-        "from": 4,
-        "to": 4,
-        "direction": "forward"
-      },
-      {
-        "name": "terrain-stairs-up/idle/s",
-        "from": 5,
-        "to": 5,
-        "direction": "forward"
-      },
-      {
         "name": "terrain-teleporter/idle/s",
-        "from": 6,
-        "to": 9,
+        "from": 3,
+        "to": 6,
         "direction": "forward"
       },
       {
         "name": "terrain-debris/idle/s",
-        "from": 10,
-        "to": 10,
+        "from": 7,
+        "to": 7,
         "direction": "forward"
       },
       {
         "name": "terrain-debris/idle/s#v1",
-        "from": 11,
-        "to": 11,
+        "from": 8,
+        "to": 8,
         "direction": "forward"
       },
       {
         "name": "terrain-debris/idle/s#v2",
-        "from": 12,
-        "to": 12,
+        "from": 9,
+        "to": 9,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/idle/s",
-        "from": 13,
-        "to": 14,
+        "from": 10,
+        "to": 11,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/idle/w",
-        "from": 15,
-        "to": 16,
+        "from": 12,
+        "to": 13,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/idle/n",
-        "from": 17,
-        "to": 18,
+        "from": 14,
+        "to": 15,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/idle/e",
-        "from": 19,
-        "to": 20,
+        "from": 16,
+        "to": 17,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/walk/s",
-        "from": 21,
-        "to": 24,
+        "from": 18,
+        "to": 21,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/walk/w",
-        "from": 25,
-        "to": 28,
+        "from": 22,
+        "to": 25,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/walk/n",
-        "from": 29,
-        "to": 32,
+        "from": 26,
+        "to": 29,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/walk/e",
-        "from": 33,
-        "to": 36,
+        "from": 30,
+        "to": 33,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/attack/s",
-        "from": 37,
-        "to": 40,
+        "from": 34,
+        "to": 37,
         "direction": "forward"
       },
       {
         "name": "family-a-cap/attack/w",
-        "from": 41,
-        "to": 43,
+        "from": 38,
+        "to": 40,
         "direction": "forward"
       },
       {
         "name": "feature-chest/closed/s",
+        "from": 41,
+        "to": 41,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-chest/open/s",
+        "from": 42,
+        "to": 42,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-chest/looted/s",
+        "from": 43,
+        "to": 43,
+        "direction": "forward"
+      },
+      {
+        "name": "feature-sack/closed/s",
         "from": 44,
         "to": 44,
         "direction": "forward"
       },
       {
-        "name": "feature-chest/open/s",
+        "name": "feature-sack/open/s",
         "from": 45,
         "to": 45,
         "direction": "forward"
       },
       {
-        "name": "feature-chest/looted/s",
+        "name": "feature-sack/looted/s",
         "from": 46,
         "to": 46,
         "direction": "forward"
       },
       {
-        "name": "feature-sack/closed/s",
+        "name": "feature-pottery/closed/s",
         "from": 47,
         "to": 47,
         "direction": "forward"
       },
       {
-        "name": "feature-sack/open/s",
+        "name": "feature-pottery/smashed/s",
         "from": 48,
         "to": 48,
         "direction": "forward"
       },
       {
-        "name": "feature-sack/looted/s",
+        "name": "feature-fountain/flowing/s",
         "from": 49,
         "to": 49,
         "direction": "forward"
       },
       {
-        "name": "feature-pottery/closed/s",
+        "name": "feature-fountain/dry/s",
         "from": 50,
         "to": 50,
         "direction": "forward"
       },
       {
-        "name": "feature-pottery/smashed/s",
+        "name": "feature-altar/idle/s",
         "from": 51,
         "to": 51,
         "direction": "forward"
       },
       {
-        "name": "feature-fountain/flowing/s",
+        "name": "feature-altar/offered/s",
         "from": 52,
         "to": 52,
         "direction": "forward"
       },
       {
-        "name": "feature-fountain/dry/s",
+        "name": "feature-sarcophagus/closed/s",
         "from": 53,
         "to": 53,
         "direction": "forward"
       },
       {
-        "name": "feature-sarcophagus/closed/s",
+        "name": "feature-sarcophagus/open/s",
         "from": 54,
         "to": 54,
         "direction": "forward"
       },
       {
-        "name": "feature-sarcophagus/open/s",
+        "name": "feature-rune/dormant/s",
         "from": 55,
         "to": 55,
         "direction": "forward"
       },
       {
-        "name": "feature-lever/up/s",
+        "name": "feature-rune/spent/s",
         "from": 56,
         "to": 56,
         "direction": "forward"
       },
       {
-        "name": "feature-lever/pulled/s",
+        "name": "feature-lever/up/s",
         "from": 57,
         "to": 57,
         "direction": "forward"
       },
       {
-        "name": "feature-trap/armed/s",
+        "name": "feature-lever/pulled/s",
         "from": 58,
         "to": 58,
         "direction": "forward"
       },
       {
-        "name": "family-coins/idle/s",
+        "name": "feature-trap/armed/s",
         "from": 59,
         "to": 59,
         "direction": "forward"
       },
       {
-        "name": "family-gems/idle/s",
+        "name": "family-coins/idle/s",
         "from": 60,
         "to": 60,
         "direction": "forward"
       },
       {
-        "name": "family-jewelry/idle/s",
+        "name": "family-gems/idle/s",
         "from": 61,
         "to": 61,
         "direction": "forward"
       },
       {
-        "name": "family-potion/idle/s",
+        "name": "family-jewelry/idle/s",
         "from": 62,
         "to": 62,
         "direction": "forward"
       },
       {
-        "name": "family-ring/idle/s",
+        "name": "family-potion/idle/s",
         "from": 63,
         "to": 63,
         "direction": "forward"
       },
       {
-        "name": "family-rod/idle/s",
+        "name": "family-ring/idle/s",
         "from": 64,
         "to": 64,
         "direction": "forward"
       },
       {
-        "name": "family-weapon/idle/s",
+        "name": "family-rod/idle/s",
         "from": 65,
         "to": 65,
         "direction": "forward"
       },
       {
-        "name": "family-book/idle/s",
+        "name": "family-weapon/idle/s",
         "from": 66,
         "to": 66,
         "direction": "forward"
       },
       {
-        "name": "family-key/idle/s",
+        "name": "family-clothing/idle/s",
         "from": 67,
         "to": 67,
         "direction": "forward"
       },
       {
-        "name": "fx-hit/play/s",
+        "name": "family-book/idle/s",
         "from": 68,
-        "to": 71,
+        "to": 68,
+        "direction": "forward"
+      },
+      {
+        "name": "family-key/idle/s",
+        "from": 69,
+        "to": 69,
+        "direction": "forward"
+      },
+      {
+        "name": "family-ammunition/idle/s",
+        "from": 70,
+        "to": 70,
+        "direction": "forward"
+      },
+      {
+        "name": "fx-hit/play/s",
+        "from": 71,
+        "to": 74,
         "direction": "forward"
       },
       {
         "name": "fx-arrow/play/s",
-        "from": 72,
-        "to": 75,
+        "from": 75,
+        "to": 78,
         "direction": "forward"
       },
       {
         "name": "fx-bolt/play/s",
-        "from": 76,
-        "to": 79,
+        "from": 79,
+        "to": 82,
         "direction": "forward"
       },
       {
         "name": "fx-burst/play/s",
-        "from": 80,
-        "to": 83,
+        "from": 83,
+        "to": 86,
         "direction": "forward"
       },
       {
         "name": "fx-frost/play/s",
-        "from": 84,
-        "to": 87,
+        "from": 87,
+        "to": 90,
         "direction": "forward"
       },
       {
         "name": "fx-push/play/s",
-        "from": 88,
-        "to": 91,
+        "from": 91,
+        "to": 94,
         "direction": "forward"
       },
       {
         "name": "fx-aura/play/s",
-        "from": 92,
-        "to": 95,
+        "from": 95,
+        "to": 98,
         "direction": "forward"
       },
       {
         "name": "fx-die-lost/play/s",
-        "from": 96,
-        "to": 99,
+        "from": 99,
+        "to": 102,
         "direction": "forward"
       },
       {
         "name": "fx-alert/play/s",
-        "from": 100,
+        "from": 103,
         "to": 103,
         "direction": "forward"
       },
       {
-        "name": "icon-frightened/idle/s",
+        "name": "icon-poisoned/idle/s",
         "from": 104,
         "to": 104,
         "direction": "forward"
       },
       {
-        "name": "icon-blessed/idle/s",
+        "name": "icon-hasted/idle/s",
         "from": 105,
         "to": 105,
         "direction": "forward"
       },
       {
-        "name": "icon-cursed/idle/s",
+        "name": "icon-frightened/idle/s",
         "from": 106,
         "to": 106,
         "direction": "forward"
       },
       {
-        "name": "icon-shield/idle/s",
+        "name": "icon-blessed/idle/s",
         "from": 107,
         "to": 107,
         "direction": "forward"
       },
       {
-        "name": "boss-brutus-stonehand/idle/s",
+        "name": "icon-cursed/idle/s",
         "from": 108,
+        "to": 108,
+        "direction": "forward"
+      },
+      {
+        "name": "icon-shield/idle/s",
+        "from": 109,
         "to": 109,
         "direction": "forward"
       },
       {
-        "name": "boss-brutus-stonehand/idle/w",
+        "name": "boss-brutus-stonehand/idle/s",
         "from": 110,
         "to": 111,
         "direction": "forward"
       },
       {
-        "name": "boss-brutus-stonehand/idle/n",
+        "name": "boss-brutus-stonehand/idle/w",
         "from": 112,
         "to": 113,
         "direction": "forward"
       },
       {
-        "name": "boss-brutus-stonehand/idle/e",
+        "name": "boss-brutus-stonehand/idle/n",
         "from": 114,
         "to": 115,
         "direction": "forward"
       },
       {
-        "name": "boss-brutus-stonehand/walk/s",
+        "name": "boss-brutus-stonehand/idle/e",
         "from": 116,
-        "to": 119,
+        "to": 117,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-brutus-stonehand/walk/s",
+        "from": 118,
+        "to": 121,
         "direction": "forward"
       },
       {
         "name": "boss-brutus-stonehand/walk/w",
-        "from": 120,
-        "to": 123,
+        "from": 122,
+        "to": 125,
         "direction": "forward"
       },
       {
         "name": "boss-brutus-stonehand/walk/n",
-        "from": 124,
-        "to": 124,
-        "direction": "forward"
-      },
-      {
-        "name": "boss-morrigan-dusk/idle/s",
-        "from": 125,
+        "from": 126,
         "to": 126,
         "direction": "forward"
       },
       {
-        "name": "boss-morrigan-dusk/idle/w",
+        "name": "boss-morrigan-dusk/idle/s",
         "from": 127,
         "to": 128,
         "direction": "forward"
       },
       {
-        "name": "boss-morrigan-dusk/idle/n",
+        "name": "boss-morrigan-dusk/idle/w",
         "from": 129,
         "to": 130,
         "direction": "forward"
       },
       {
-        "name": "boss-morrigan-dusk/idle/e",
+        "name": "boss-morrigan-dusk/idle/n",
         "from": 131,
         "to": 132,
         "direction": "forward"
       },
       {
-        "name": "boss-morrigan-dusk/walk/s",
+        "name": "boss-morrigan-dusk/idle/e",
         "from": 133,
-        "to": 136,
+        "to": 134,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-morrigan-dusk/walk/s",
+        "from": 135,
+        "to": 138,
         "direction": "forward"
       },
       {
         "name": "boss-morrigan-dusk/walk/w",
-        "from": 137,
-        "to": 140,
+        "from": 139,
+        "to": 142,
         "direction": "forward"
       },
       {
         "name": "boss-morrigan-dusk/walk/n",
-        "from": 141,
-        "to": 144,
+        "from": 143,
+        "to": 146,
         "direction": "forward"
       },
       {
         "name": "boss-morrigan-dusk/walk/e",
-        "from": 145,
-        "to": 148,
+        "from": 147,
+        "to": 150,
         "direction": "forward"
       },
       {
         "name": "boss-morrigan-dusk/attack/s",
-        "from": 149,
-        "to": 152,
+        "from": 151,
+        "to": 154,
         "direction": "forward"
       },
       {
         "name": "boss-morrigan-dusk/attack/w",
-        "from": 153,
-        "to": 156,
+        "from": 155,
+        "to": 158,
         "direction": "forward"
       },
       {
         "name": "boss-morrigan-dusk/attack/n",
-        "from": 157,
-        "to": 160,
+        "from": 159,
+        "to": 162,
         "direction": "forward"
       },
       {
         "name": "boss-morrigan-dusk/attack/e",
-        "from": 161,
-        "to": 164,
-        "direction": "forward"
-      },
-      {
-        "name": "boss-the-hungering-dark/idle/s",
-        "from": 165,
+        "from": 163,
         "to": 166,
         "direction": "forward"
       },
       {
-        "name": "boss-the-hungering-dark/idle/w",
+        "name": "boss-the-hungering-dark/idle/s",
         "from": 167,
         "to": 168,
         "direction": "forward"
       },
       {
-        "name": "boss-the-hungering-dark/idle/n",
+        "name": "boss-the-hungering-dark/idle/w",
         "from": 169,
         "to": 170,
         "direction": "forward"
       },
       {
-        "name": "boss-the-hungering-dark/idle/e",
+        "name": "boss-the-hungering-dark/idle/n",
         "from": 171,
         "to": 172,
         "direction": "forward"
       },
       {
-        "name": "boss-the-hungering-dark/walk/s",
+        "name": "boss-the-hungering-dark/idle/e",
         "from": 173,
-        "to": 176,
+        "to": 174,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-the-hungering-dark/walk/s",
+        "from": 175,
+        "to": 178,
         "direction": "forward"
       },
       {
         "name": "boss-the-hungering-dark/walk/w",
-        "from": 177,
-        "to": 180,
+        "from": 179,
+        "to": 182,
         "direction": "forward"
       },
       {
         "name": "boss-the-hungering-dark/walk/n",
-        "from": 181,
-        "to": 184,
+        "from": 183,
+        "to": 186,
         "direction": "forward"
       },
       {
         "name": "boss-the-hungering-dark/walk/e",
-        "from": 185,
-        "to": 188,
+        "from": 187,
+        "to": 190,
         "direction": "forward"
       },
       {
         "name": "boss-the-hungering-dark/attack/s",
-        "from": 189,
-        "to": 192,
+        "from": 191,
+        "to": 194,
         "direction": "forward"
       },
       {
         "name": "boss-the-hungering-dark/attack/w",
-        "from": 193,
-        "to": 196,
+        "from": 195,
+        "to": 198,
         "direction": "forward"
       },
       {
         "name": "boss-the-hungering-dark/attack/n",
-        "from": 197,
-        "to": 200,
+        "from": 199,
+        "to": 202,
         "direction": "forward"
       },
       {
         "name": "boss-the-hungering-dark/attack/e",
-        "from": 201,
-        "to": 204,
-        "direction": "forward"
-      },
-      {
-        "name": "boss-sovereign-aurelian/idle/s",
-        "from": 205,
+        "from": 203,
         "to": 206,
         "direction": "forward"
       },
       {
-        "name": "boss-sovereign-aurelian/idle/w",
+        "name": "boss-sovereign-aurelian/idle/s",
         "from": 207,
         "to": 208,
         "direction": "forward"
       },
       {
-        "name": "boss-sovereign-aurelian/idle/n",
+        "name": "boss-sovereign-aurelian/idle/w",
         "from": 209,
         "to": 210,
         "direction": "forward"
       },
       {
-        "name": "boss-sovereign-aurelian/idle/e",
+        "name": "boss-sovereign-aurelian/idle/n",
         "from": 211,
         "to": 212,
         "direction": "forward"
       },
       {
-        "name": "boss-sovereign-aurelian/walk/s",
+        "name": "boss-sovereign-aurelian/idle/e",
         "from": 213,
-        "to": 216,
+        "to": 214,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-sovereign-aurelian/walk/s",
+        "from": 215,
+        "to": 218,
         "direction": "forward"
       },
       {
         "name": "boss-sovereign-aurelian/walk/w",
-        "from": 217,
-        "to": 220,
+        "from": 219,
+        "to": 222,
         "direction": "forward"
       },
       {
         "name": "boss-sovereign-aurelian/walk/n",
-        "from": 221,
-        "to": 224,
+        "from": 223,
+        "to": 226,
         "direction": "forward"
       },
       {
         "name": "boss-sovereign-aurelian/walk/e",
-        "from": 225,
-        "to": 228,
+        "from": 227,
+        "to": 230,
         "direction": "forward"
       },
       {
         "name": "boss-sovereign-aurelian/attack/s",
-        "from": 229,
-        "to": 232,
+        "from": 231,
+        "to": 234,
         "direction": "forward"
       },
       {
         "name": "boss-sovereign-aurelian/attack/w",
-        "from": 233,
-        "to": 236,
+        "from": 235,
+        "to": 238,
         "direction": "forward"
       },
       {
         "name": "boss-sovereign-aurelian/attack/n",
-        "from": 237,
-        "to": 240,
+        "from": 239,
+        "to": 242,
         "direction": "forward"
       },
       {
         "name": "boss-sovereign-aurelian/attack/e",
-        "from": 241,
-        "to": 244,
-        "direction": "forward"
-      },
-      {
-        "name": "boss-nethys-the-forgotten/idle/s",
-        "from": 245,
+        "from": 243,
         "to": 246,
         "direction": "forward"
       },
       {
-        "name": "boss-nethys-the-forgotten/idle/w",
+        "name": "boss-nethys-the-forgotten/idle/s",
         "from": 247,
         "to": 248,
         "direction": "forward"
       },
       {
-        "name": "boss-nethys-the-forgotten/idle/n",
+        "name": "boss-nethys-the-forgotten/idle/w",
         "from": 249,
         "to": 250,
         "direction": "forward"
       },
       {
-        "name": "boss-nethys-the-forgotten/idle/e",
+        "name": "boss-nethys-the-forgotten/idle/n",
         "from": 251,
         "to": 252,
         "direction": "forward"
       },
       {
-        "name": "boss-nethys-the-forgotten/walk/s",
+        "name": "boss-nethys-the-forgotten/idle/e",
         "from": 253,
-        "to": 256,
+        "to": 254,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-nethys-the-forgotten/walk/s",
+        "from": 255,
+        "to": 258,
         "direction": "forward"
       },
       {
         "name": "boss-nethys-the-forgotten/walk/w",
-        "from": 257,
-        "to": 260,
+        "from": 259,
+        "to": 262,
         "direction": "forward"
       },
       {
         "name": "boss-nethys-the-forgotten/walk/n",
-        "from": 261,
-        "to": 264,
+        "from": 263,
+        "to": 266,
         "direction": "forward"
       },
       {
         "name": "boss-nethys-the-forgotten/walk/e",
-        "from": 265,
-        "to": 268,
+        "from": 267,
+        "to": 270,
         "direction": "forward"
       },
       {
         "name": "boss-nethys-the-forgotten/attack/s",
-        "from": 269,
-        "to": 272,
+        "from": 271,
+        "to": 274,
         "direction": "forward"
       },
       {
         "name": "boss-nethys-the-forgotten/attack/w",
-        "from": 273,
-        "to": 276,
+        "from": 275,
+        "to": 278,
         "direction": "forward"
       },
       {
         "name": "boss-nethys-the-forgotten/attack/n",
-        "from": 277,
-        "to": 280,
+        "from": 279,
+        "to": 282,
         "direction": "forward"
       },
       {
         "name": "boss-nethys-the-forgotten/attack/e",
-        "from": 281,
-        "to": 284,
-        "direction": "forward"
-      },
-      {
-        "name": "boss-the-magma-sovereign/idle/s",
-        "from": 285,
+        "from": 283,
         "to": 286,
         "direction": "forward"
       },
       {
-        "name": "boss-the-magma-sovereign/idle/w",
+        "name": "boss-the-magma-sovereign/idle/s",
         "from": 287,
         "to": 288,
         "direction": "forward"
       },
       {
-        "name": "boss-the-magma-sovereign/idle/n",
+        "name": "boss-the-magma-sovereign/idle/w",
         "from": 289,
         "to": 290,
         "direction": "forward"
       },
       {
-        "name": "boss-the-magma-sovereign/idle/e",
+        "name": "boss-the-magma-sovereign/idle/n",
         "from": 291,
         "to": 292,
         "direction": "forward"
       },
       {
-        "name": "boss-the-magma-sovereign/walk/s",
+        "name": "boss-the-magma-sovereign/idle/e",
         "from": 293,
-        "to": 296,
+        "to": 294,
+        "direction": "forward"
+      },
+      {
+        "name": "boss-the-magma-sovereign/walk/s",
+        "from": 295,
+        "to": 298,
         "direction": "forward"
       },
       {
         "name": "boss-the-magma-sovereign/walk/w",
-        "from": 297,
-        "to": 300,
+        "from": 299,
+        "to": 302,
         "direction": "forward"
       },
       {
         "name": "boss-the-magma-sovereign/walk/n",
-        "from": 301,
-        "to": 304,
+        "from": 303,
+        "to": 306,
         "direction": "forward"
       },
       {
         "name": "boss-the-magma-sovereign/walk/e",
-        "from": 305,
-        "to": 308,
+        "from": 307,
+        "to": 310,
         "direction": "forward"
       }
     ]
