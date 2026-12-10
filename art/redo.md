@@ -32,23 +32,19 @@ brief height (about 2.7 m) would let it grow.
   stone or iron. Done in wave 6 (stone, glowing eye slits).
 - **The giant's recolour ramp** covers a small area, so the per-row colour barely shows. Wave 6 made the hides and jerkin the leather recolour ramp.
 
-## Batch 3: not approved, below the bar (13)
+## Batch 3: not approved, below the bar (6)
 
 Task 6.7 ran one capped revision per asset (October 23, 2026). Robert approved the 21 above the bar and sent these 24 here. The art redo wave 1 (November 20, 2026) approved 7 more (coins, gems, weapon, book, bolt, push, die lost); the 5 floor items and effects it left below the bar carry its notes. Wave 2 (November 21, 2026) approved 4 more (sign, sarcophagus, Spirit Totem, cursed); the 3 features and 5 status icons it left carry its notes, after one revision and one retry each. They are not exported, so the game draws their glyph until a redo is approved.
 
+
+The final redo (December 9, 2026) approved seven of the 13 here: ammunition (6.5) and clothing (6.5) in wave 1, and the altar (7.5), floor rune (6.5), wall rune (6.5), hasted (7) and poisoned (6.5) in wave 2, under the new line exception (`review.lineMin` 0.65), the venom ramp and the stone ramp for effects (Spec 01b). Still open after two attempts each: armour (blind 5, 5), quest item (5.5, 6), miss (5.5, 5.5), slowed (5, 4), asleep (4.5, 4) and held (5, 6). Per the spend rules, a third attempt needs a new approach.
+
 | Asset | Final | Score | Proposed fix |
 | --- | --- | --- | --- |
-| feature-altar | base.v6 | 6 / - | Wave 2: v6 (cloth runner, candles) still a crate at 1x; retry v7 went long and low and read as a bench (own 6). Reviewers disagree on proportion: try the anchor's height with a clearly recessed pedestal and an offering bowl. |
-| feature-rune | base.v5 | 6.5 / 5.5 | Wave 2: v5 lies flat (no longer a creature) but the zigzag reads as a crack and the dark ring vanishes; retry v6 (own 6) became a pressure plate with an arrow, because the line check (85% of edge pixels outline) forced a filled disc. Needs a carved look the line check allows. |
-| feature-wall-rune | base.v7 | 6.5 / 5.5 | Wave 2: v6 dagaz read as a bow tie, v7 fehu as a twig on a pole; both look pasted on, not carved, because the line check keeps the full outline. Same blocker as the floor rune. |
 | family-armour | base.v1 | 6 / 6 | Wave 1 (Nov 20): v3 front-on shirt (blind 5) and v4 1px checker (own 4.5, a speckled rock) both lost to v1. Keep v1's flat folded pose, smaller; mail as 2px ring clusters, not a 1px checker; sleeves, collar notch and hem |
-| family-clothing | base.v4 | 7 / 5.5 | Wave 1: still reads as a pillow or flat stone. Stacked fold layers with a darker band, a hood or collar flap at the gold clasp, highlight only on the lit rim |
-| family-ammunition | base.v2 | 7 / 6 | Wave 1: flat bundles v3/v4 (blind 5.5) read as sticks with the same pale ends. Distinct metal arrowheads at one end, splayed cloth or accent fletching at the other, 3-4 clean shafts with dark gaps, ends fanned like a sheaf |
 | family-quest-item | base.v2 | 7 / 6 | Wave 1: v3 read as a bottle, v4 as rubble (own 5). Big cloth planes (light top, mid side, dark under), one unbroken cord with a knot, a raised tied end or tag |
 | fx-miss | base.v4 | 6.5 / 6 | Wave 1: reads as snow or rock mounds. Needs warm dusty grey-brown and an open (not closed) outline; effects lack stone/dirt ramps and the line gate wants a dark outline, so this needs a direction decision first |
-| icon-poisoned | base.v3 | 6 / - | Wave 2: the curved fang reads, but the palette has no saturated green, so the venom is grey-teal (v3) or pale olive (v4, own 5.5). Needs a venom green step for icons (a direction change). |
 | icon-slowed | base.v3 | 6.5 / 5 | Wave 2: v3 reads as a boot or tag (tall grey body, slash spiral); retry v4 made the shell boxy (own 5.5). v2 is still the best snail. |
-| icon-hasted | base.v3 | 6.5 / 5.5 | Wave 2: the L boot reads, the wing reads as speed lines; retry v4 lost the L (own 6). Feathers need more room than 9 x 9 gives with the outline. |
 | icon-asleep | base.v4 | 6.5 / 6 | Wave 2: v4 (lid arc plus a z) is the first to read as sleep; the z's dark plate is heavy. Closest to the bar: shrink the z, widen the lid, three lashes. |
 | icon-held | base.v4 | 5.5 / - | Wave 2: v3 read as a ring on a stem, v4 as a chair or padlock; the line check leaves no room for an open cuff at 9 x 9. |
 
