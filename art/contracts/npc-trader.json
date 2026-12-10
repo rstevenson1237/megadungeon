@@ -2,10 +2,8 @@
   "format": 1,
   "asset": "npc-trader",
   "facings": [
-    "s",
-    "w",
-    "n",
-    "e"
+    "se",
+    "ne"
   ],
   "states": {
     "idle": {

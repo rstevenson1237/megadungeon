@@ -23,6 +23,8 @@ vampire (6.5 / 6.5), hydra (6.5 / 6.5), golem (6 / 6.5), dragon (6.5 / 6.5), orc
 wraith is still under the bar: both reviewers find it small, and its brief height (2 m) caps it at 36 px; a larger
 brief height (about 2.7 m) would let it grow.
 
+The final redo (December 9 to 10, 2026) also took the shipped assets still under the bar. Robert approved the new floor (7), stairs up (7.5), shallow water (7), deep water (7.5) and debris (7.5); the sorcerer (7), trader (6.5), wraith (7, now drawn at 2.7 m), giant wasp swarm (6.5, brief `pieces: 9`) and cave bear (6.5), all in two drawn facings. The kobold (5.5) and wolf (6) missed after two attempts and keep their shipped sprites; their unapproved attempts are in `art/candidates/`. Eshkal and Old Mawkin are in wave 5.
+
 ## Lineup notes on assets above the bar
 
 - **The casters look alike:** done in wave 4 for the illusionist (brimmed hat, half mask, split cape, mirror),
