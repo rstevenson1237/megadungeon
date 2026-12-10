@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "asset": "feature-altar",
+  "facings": [
+    "s"
+  ],
+  "states": {
+    "idle": {
+      "frames": 1,
+      "durations": [
+        125
+      ],
+      "loop": true
+    },
+    "offered": {
+      "frames": 1,
+      "durations": [
+        125
+      ],
+      "loop": true
+    }
+  },
+  "anchors": []
+}

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "asset": "feature-rune",
+  "facings": [
+    "s"
+  ],
+  "states": {
+    "dormant": {
+      "frames": 1,
+      "durations": [
+        125
+      ],
+      "loop": true
+    },
+    "spent": {
+      "frames": 1,
+      "durations": [
+        125
+      ],
+      "loop": true
+    }
+  },
+  "anchors": []
+}
