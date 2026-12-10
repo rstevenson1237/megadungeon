@@ -1210,6 +1210,7 @@
         - 60
   notes: "glyph I: insect swarms (giant wasp swarm). Recoloured per row by its colour token, which stays the dominant hue.
     Uses no gold (the gold ramp is for bosses)"
+  pieces: 9
 - id: family-k-cap
   kind: creature
   batch: 2
@@ -1863,7 +1864,7 @@
   priority: 266
   importance: standard
   height: 1
-  directions: 2
+  directions: 4
   states:
     - idle
     - walk
@@ -2007,7 +2008,7 @@
   importance: standard
   height: 1
   body: quadruped
-  directions: 2
+  directions: 4
   states:
     - idle
     - walk

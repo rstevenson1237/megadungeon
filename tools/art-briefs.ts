@@ -28,6 +28,8 @@ export interface ArtBrief {
   object?: string;
   variants?: number;
   directions?: 1 | 2 | 4;
+  /** Separate pieces the silhouette may have (artgen shape-connected, default 1): a swarm is many. */
+  pieces?: number;
   /** artgen review options for this brief; lineMin lowers the outline-edge share the line check wants (Spec 01b, Dec 2026). */
   review?: { lineMin?: number };
   states?: string[];
@@ -109,7 +111,10 @@ const FAMILY_NOTES: Record<string, string> = {
  * here only when its redraw starts: its old versions, drawn in four facings, would otherwise render in two, and the
  * shipped art would change at the next export. If the redraw is not approved, the id comes off this list again.
  */
-export const TWO_FACINGS: ReadonlySet<string> = new Set<string>(['class-sorcerer', 'npc-trader', 'family-k', 'family-w-cap', 'family-y-cap', 'family-q', 'family-i-cap']);
+/** The giant wasp swarm is a cloud of separate insects (artgen's shape-connected check otherwise wants one piece). */
+export const SWARM_PIECES = 9;
+
+export const TWO_FACINGS: ReadonlySet<string> = new Set<string>(['class-sorcerer', 'npc-trader', 'family-w-cap', 'family-y-cap', 'family-i-cap']);
 
 export const FAMILY_BODIES: Record<string, NonNullable<ArtBrief['body']>> = {
   q: 'quadruped', r: 'quadruped', l: 'quadruped', Y: 'quadruped',
@@ -186,7 +191,10 @@ const sample = (names: string[], n = 8): string => names.slice(0, n).join(', ') 
 /** Build every brief from the content bundle's tables. */
 export function buildBriefs(tables: Record<string, unknown[]>): ArtBrief[] {
   const briefs: ArtBrief[] = [];
-  const add = (b: ArtBrief) => briefs.push(b.directions === 4 && TWO_FACINGS.has(b.id) ? { ...b, directions: 2 } : b);
+  const add = (b: ArtBrief) => {
+    const withPieces = b.id === 'family-i-cap' ? { ...b, pieces: SWARM_PIECES } : b;
+    briefs.push(withPieces.directions === 4 && TWO_FACINGS.has(withPieces.id) ? { ...withPieces, directions: 2 } : withPieces);
+  };
   type Row = { id: string; name: string; glyph?: string; tags?: string[] };
   const rows = (t: string) => (tables[t] ?? []) as Row[];
   const themes = rows('level_themes');
