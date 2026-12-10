@@ -51,7 +51,7 @@ export const FAMILY_HEIGHTS: Record<string, number> = {
   a: 0.3, b: 0.4, c: 0.3, e: 0.8, f: 1.4, g: 1.1, h: 1.8, j: 2.4, k: 1.0, l: 1.0, n: 2.2, o: 1.9, q: 1.0, r: 0.25,
   s: 1.8, w: 0.6, z: 1.7,
   A: 2.2, C: 3.0, D: 4.0, E: 2.4, F: 2.0, G: 4.5, H: 3.0, I: 1.2, K: 2.0, L: 1.9, M: 1.8, O: 3.6, P: 3.2, S: 1.0,
-  T: 3.0, V: 1.8, W: 2.0, Y: 1.6,
+  T: 3.0, V: 1.8, W: 2.7, Y: 1.6,
 };
 
 /** The outline-edge share the line check wants for carved runes and 9 x 9 status icons (default 0.85). */
@@ -109,7 +109,7 @@ const FAMILY_NOTES: Record<string, string> = {
  * here only when its redraw starts: its old versions, drawn in four facings, would otherwise render in two, and the
  * shipped art would change at the next export. If the redraw is not approved, the id comes off this list again.
  */
-export const TWO_FACINGS: ReadonlySet<string> = new Set<string>([]);
+export const TWO_FACINGS: ReadonlySet<string> = new Set<string>(['class-sorcerer', 'npc-trader', 'family-k', 'family-w-cap', 'family-y-cap', 'family-q', 'family-i-cap']);
 
 export const FAMILY_BODIES: Record<string, NonNullable<ArtBrief['body']>> = {
   q: 'quadruped', r: 'quadruped', l: 'quadruped', Y: 'quadruped',

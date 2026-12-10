@@ -602,7 +602,7 @@
   priority: 212
   importance: hero
   height: 1.8
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -1181,7 +1181,7 @@
   importance: standard
   height: 1.2
   body: flyer
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -1502,9 +1502,9 @@
   batch: 2
   priority: 256
   importance: standard
-  height: 2
+  height: 2.7
   size: large
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -1541,7 +1541,7 @@
   importance: standard
   height: 1.6
   body: quadruped
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -1863,7 +1863,7 @@
   priority: 266
   importance: standard
   height: 1
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -2007,7 +2007,7 @@
   importance: standard
   height: 1
   body: quadruped
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -2211,7 +2211,7 @@
   priority: 281
   importance: standard
   height: 1.8
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk

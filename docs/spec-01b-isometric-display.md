@@ -235,6 +235,10 @@ The frame budget and the smoke test leave three points open. Proposed as built:
 - **Venom green.** The direction gains a three-step `venom` ramp (`#c9e69a`, `#4f9a3a`, `#1e4a24`), a `venom` material, and `maxColors` 38 (was 35). Status icons may use it, so the poisoned icon can read as poison. No approved asset uses it, so the direction keeps its version.
 - **Stone for effects, icon colour limits.** Effects may also use the stone ramp (up to 12 colours, was 9), so the miss dust can read as dust, and `ui-icon` gets colour limits of its own (accent, glow, cloth, metal, venom, skin, leather, stone, gold; 21 colours). No approved asset changes.
 
+## Clarification (art redo, wave 4, approved December 9, 2026)
+
+- **The wraith's height.** The wraith family (glyph W) is drawn 2.7 m tall, not 2.0 m: both blind reviewers found the 2 m wraith small, and a 2 m height capped it at 36 px. It stays in the 64 x 80 large frame. Every other family height is unchanged.
+
 ## Acceptance criteria
 
 - [ ] With no art loaded, every cell and thing the text display shows is drawn, by the glyph fallback where nothing better exists.
