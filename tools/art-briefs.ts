@@ -28,6 +28,10 @@ export interface ArtBrief {
   object?: string;
   variants?: number;
   directions?: 1 | 2 | 4;
+  /** Separate pieces the silhouette may have (artgen shape-connected, default 1): a swarm is many. */
+  pieces?: number;
+  /** artgen review options for this brief; lineMin lowers the outline-edge share the line check wants (Spec 01b, Dec 2026). */
+  review?: { lineMin?: number };
   states?: string[];
   anims?: Record<string, { frames: number; loop?: boolean; durations?: number[] }>;
 }
@@ -49,8 +53,11 @@ export const FAMILY_HEIGHTS: Record<string, number> = {
   a: 0.3, b: 0.4, c: 0.3, e: 0.8, f: 1.4, g: 1.1, h: 1.8, j: 2.4, k: 1.0, l: 1.0, n: 2.2, o: 1.9, q: 1.0, r: 0.25,
   s: 1.8, w: 0.6, z: 1.7,
   A: 2.2, C: 3.0, D: 4.0, E: 2.4, F: 2.0, G: 4.5, H: 3.0, I: 1.2, K: 2.0, L: 1.9, M: 1.8, O: 3.6, P: 3.2, S: 1.0,
-  T: 3.0, V: 1.8, W: 2.0, Y: 1.6,
+  T: 3.0, V: 1.8, W: 2.7, Y: 1.6,
 };
+
+/** The outline-edge share the line check wants for carved runes and 9 x 9 status icons (default 0.85). */
+export const LOW_LINE_MIN = 0.65;
 
 /** The player as drawn: the approved class sprites stand about 37 px tall, not the 29 px of 1.8 m at 16 px a metre. */
 export const DRAWN_PLAYER_PX = 37;
@@ -104,7 +111,10 @@ const FAMILY_NOTES: Record<string, string> = {
  * here only when its redraw starts: its old versions, drawn in four facings, would otherwise render in two, and the
  * shipped art would change at the next export. If the redraw is not approved, the id comes off this list again.
  */
-export const TWO_FACINGS: ReadonlySet<string> = new Set<string>([]);
+/** The giant wasp swarm is a cloud of separate insects (artgen's shape-connected check otherwise wants one piece). */
+export const SWARM_PIECES = 9;
+
+export const TWO_FACINGS: ReadonlySet<string> = new Set<string>(['class-sorcerer', 'npc-trader', 'family-w-cap', 'family-y-cap', 'family-i-cap']);
 
 export const FAMILY_BODIES: Record<string, NonNullable<ArtBrief['body']>> = {
   q: 'quadruped', r: 'quadruped', l: 'quadruped', Y: 'quadruped',
@@ -181,7 +191,10 @@ const sample = (names: string[], n = 8): string => names.slice(0, n).join(', ') 
 /** Build every brief from the content bundle's tables. */
 export function buildBriefs(tables: Record<string, unknown[]>): ArtBrief[] {
   const briefs: ArtBrief[] = [];
-  const add = (b: ArtBrief) => briefs.push(b.directions === 4 && TWO_FACINGS.has(b.id) ? { ...b, directions: 2 } : b);
+  const add = (b: ArtBrief) => {
+    const withPieces = b.id === 'family-i-cap' ? { ...b, pieces: SWARM_PIECES } : b;
+    briefs.push(withPieces.directions === 4 && TWO_FACINGS.has(withPieces.id) ? { ...withPieces, directions: 2 } : withPieces);
+  };
   type Row = { id: string; name: string; glyph?: string; tags?: string[] };
   const rows = (t: string) => (tables[t] ?? []) as Row[];
   const themes = rows('level_themes');
@@ -236,7 +249,7 @@ export function buildBriefs(tables: Record<string, unknown[]>): ArtBrief[] {
 
   // Batch 3: features, floor items, effects and status icons.
   FEATURES.forEach(([id, notes, height, states, size], i) =>
-    add({ id: `feature-${id}`, kind: 'prop', batch: 3, priority: 300 + i, importance: 'standard', height, states, notes, ...(size ? { size } : {}) }),
+    add({ id: `feature-${id}`, kind: 'prop', batch: 3, priority: 300 + i, importance: 'standard', height, states, notes, ...(size ? { size } : {}), ...(id.endsWith('rune') ? { review: { lineMin: LOW_LINE_MIN } } : {}) }),
   );
   ITEM_CLASSES.forEach(([id, notes, height], i) =>
     add({ id: `family-${id}`, kind: 'prop', batch: 3, priority: 320 + i, importance: 'filler', height, notes: `${notes}, the top item of a cell` }),
@@ -245,7 +258,7 @@ export function buildBriefs(tables: Record<string, unknown[]>): ArtBrief[] {
     add({ id: `fx-${id}`, kind: 'effect', batch: 3, priority: 340 + i, importance: 'filler', object, states: ['play'], anims: { play: { frames: 4, loop: false, durations: [75, 75, 75, 75] } }, notes: `shows ${use}; 300 ms` }),
   );
   STATUS_ICONS.forEach(([id, object], i) =>
-    add({ id: `icon-${id}`, kind: 'ui-icon', batch: 3, priority: 360 + i, importance: 'filler', size: ICON_SIZE, notes: `status icon above the head: ${object}` }),
+    add({ id: `icon-${id}`, kind: 'ui-icon', batch: 3, priority: 360 + i, importance: 'filler', size: ICON_SIZE, review: { lineMin: LOW_LINE_MIN }, notes: `status icon above the head: ${object}` }),
   );
 
   // Batch 4: unique bosses, drawn bigger than their families (bossHeight), and the level 100 set piece.

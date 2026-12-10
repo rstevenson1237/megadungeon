@@ -14,4 +14,5 @@ export const DIRECTION_RAMPS = {
   accent: ['#eac0a4', '#d1421e', '#710b0b'],
   glow: ['#f3dcb8', '#f84114'],
   gold: ['#f2d98a', '#c4922c', '#5e3b12'],
+  venom: ['#c9e69a', '#4f9a3a', '#1e4a24'],
 } as const;

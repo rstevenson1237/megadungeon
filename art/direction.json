@@ -74,14 +74,16 @@
       "accent": "accent",
       "gold": "gold",
       "glow": "glow",
-      "fx": "glow"
+      "fx": "glow",
+      "venom": "venom"
     },
     "perKindMax": {
       "character": 19,
       "creature": 19,
       "prop": 21,
       "tile": 21,
-      "effect": 9
+      "effect": 12,
+      "ui-icon": 21
     },
     "perKind": {
       "character": [
@@ -127,11 +129,23 @@
       "effect": [
         "accent",
         "glow",
-        "cloth"
+        "cloth",
+        "stone"
+      ],
+      "ui-icon": [
+        "accent",
+        "glow",
+        "cloth",
+        "metal",
+        "venom",
+        "skin",
+        "leather",
+        "stone",
+        "gold"
       ]
     },
     "source": "generated",
-    "maxColors": 35,
+    "maxColors": 38,
     "ramps": {
       "skin": [
         "#dfcfc4",
@@ -191,6 +205,11 @@
         "#f2d98a",
         "#c4922c",
         "#5e3b12"
+      ],
+      "venom": [
+        "#c9e69a",
+        "#4f9a3a",
+        "#1e4a24"
       ]
     },
     "outline": "#101918"

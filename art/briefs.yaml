@@ -602,7 +602,7 @@
   priority: 212
   importance: hero
   height: 1.8
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -1181,7 +1181,7 @@
   importance: standard
   height: 1.2
   body: flyer
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -1210,6 +1210,7 @@
         - 60
   notes: "glyph I: insect swarms (giant wasp swarm). Recoloured per row by its colour token, which stays the dominant hue.
     Uses no gold (the gold ramp is for bosses)"
+  pieces: 9
 - id: family-k-cap
   kind: creature
   batch: 2
@@ -1502,9 +1503,9 @@
   batch: 2
   priority: 256
   importance: standard
-  height: 2
+  height: 2.7
   size: large
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -1541,7 +1542,7 @@
   importance: standard
   height: 1.6
   body: quadruped
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -2211,7 +2212,7 @@
   priority: 281
   importance: standard
   height: 1.8
-  directions: 4
+  directions: 2
   states:
     - idle
     - walk
@@ -2395,6 +2396,8 @@
     - dormant
     - spent
   notes: a rune carved in the floor
+  review:
+    lineMin: 0.65
 - id: feature-sign
   kind: prop
   batch: 3
@@ -2430,6 +2433,8 @@
   size:
     - 32
     - 40
+  review:
+    lineMin: 0.65
 - id: feature-lever
   kind: prop
   batch: 3
@@ -2740,6 +2745,8 @@
   size:
     - 9
     - 9
+  review:
+    lineMin: 0.65
   notes: "status icon above the head: a dripping fang"
 - id: icon-slowed
   kind: ui-icon
@@ -2749,6 +2756,8 @@
   size:
     - 9
     - 9
+  review:
+    lineMin: 0.65
   notes: "status icon above the head: a snail shell"
 - id: icon-hasted
   kind: ui-icon
@@ -2758,6 +2767,8 @@
   size:
     - 9
     - 9
+  review:
+    lineMin: 0.65
   notes: "status icon above the head: a winged boot"
 - id: icon-asleep
   kind: ui-icon
@@ -2767,6 +2778,8 @@
   size:
     - 9
     - 9
+  review:
+    lineMin: 0.65
   notes: "status icon above the head: a closed eye"
 - id: icon-held
   kind: ui-icon
@@ -2776,6 +2789,8 @@
   size:
     - 9
     - 9
+  review:
+    lineMin: 0.65
   notes: "status icon above the head: a shackle"
 - id: icon-frightened
   kind: ui-icon
@@ -2785,6 +2800,8 @@
   size:
     - 9
     - 9
+  review:
+    lineMin: 0.65
   notes: "status icon above the head: a skull"
 - id: icon-blessed
   kind: ui-icon
@@ -2794,6 +2811,8 @@
   size:
     - 9
     - 9
+  review:
+    lineMin: 0.65
   notes: "status icon above the head: a sunburst"
 - id: icon-cursed
   kind: ui-icon
@@ -2803,6 +2822,8 @@
   size:
     - 9
     - 9
+  review:
+    lineMin: 0.65
   notes: "status icon above the head: a broken circle"
 - id: icon-shield
   kind: ui-icon
@@ -2812,6 +2833,8 @@
   size:
     - 9
     - 9
+  review:
+    lineMin: 0.65
   notes: "status icon above the head: a kite shield"
 - id: boss-grask-the-pale
   kind: creature

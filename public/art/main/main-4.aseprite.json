@@ -11091,7 +11091,7 @@
   ],
   "meta": {
     "app": "artgen",
-    "version": "artgen 0.14.0",
+    "version": "artgen 0.15.0",
     "image": "main-4.png",
     "format": "RGBA8888",
     "size": {
