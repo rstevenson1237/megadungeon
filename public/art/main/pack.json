@@ -100,8 +100,8 @@
         "v2",
         "v3"
       ],
-      "version": "finish.v5",
-      "sourceHash": "513b5ff06e4ae88b",
+      "version": "base.v8",
+      "sourceHash": "ce0d018a222136e2",
       "tile": 32,
       "normals": true
     },
@@ -387,8 +387,8 @@
       "variants": [
         "base"
       ],
-      "version": "finish.v3",
-      "sourceHash": "62d617ea1e8608ae",
+      "version": "base.v7",
+      "sourceHash": "71ed96d577e4cc70",
       "tile": 32,
       "normals": true
     },
@@ -506,8 +506,8 @@
       "variants": [
         "base"
       ],
-      "version": "base.v7",
-      "sourceHash": "c6f081a0bc990b59",
+      "version": "base.v8",
+      "sourceHash": "98ff320c5f92a94c",
       "tile": 32
     },
     "terrain-water-deep": {
@@ -581,8 +581,8 @@
       "variants": [
         "base"
       ],
-      "version": "finish.v3",
-      "sourceHash": "228f8be733df8148",
+      "version": "base.v8",
+      "sourceHash": "66628f71bc847d0b",
       "tile": 32,
       "normals": true
     },
@@ -799,8 +799,8 @@
         "v1",
         "v2"
       ],
-      "version": "finish.v3",
-      "sourceHash": "13b76eca05c7138a",
+      "version": "base.v9",
+      "sourceHash": "d464f8a2a1685e79",
       "normals": true
     },
     "class-warrior": {
